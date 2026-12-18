@@ -92,9 +92,12 @@ alphabet_upper = {
 
 indexheader["sv"] = {"Symboler", "Siffror"}
 folium["sv"] = {"f", "ff"}
-alphabet_uppercase_map["å"] = "Å"
-alphabet_uppercase_map["ä"] = "Ä"
-alphabet_uppercase_map["ö"] = "Ö"
-alphabet_uppercase_map["Å"] = "Å"
-alphabet_uppercase_map["Ä"] = "Ä"
-alphabet_uppercase_map["Ö"] = "Ö"
+-- I xindex 1.0+ används alltid Lua-UCA och alphabet_uppercase_map skapas inte.
+if alphabet_uppercase_map then
+    alphabet_uppercase_map["å"] = "Å"
+    alphabet_uppercase_map["ä"] = "Ä"
+    alphabet_uppercase_map["ö"] = "Ö"
+    alphabet_uppercase_map["Å"] = "Å"
+    alphabet_uppercase_map["Ä"] = "Ä"
+    alphabet_uppercase_map["Ö"] = "Ö"
+end

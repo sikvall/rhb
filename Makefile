@@ -1,9 +1,10 @@
 VERSION=12-RC1
+XINDEX_UCA:=$(shell xindex --help 2>&1 | grep -q -- '-u,' && echo -u)
 
 all:
 	pdflatex -jobname="rhb-${VERSION}" rhb
 	pdflatex -jobname="rhb-${VERSION}" rhb
-	xindex -c svenska -l sv -u -a -b rhb-${VERSION}
+	xindex -c svenska -l sv $(XINDEX_UCA) -a -b rhb-${VERSION}
 	pdflatex -jobname="rhb-${VERSION}" rhb
 	mkdir -p pdf
 	mv *.pdf pdf
