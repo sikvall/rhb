@@ -5,10 +5,10 @@
 \index{antenner}
 \index{antenn}
 
-Här ska vi diskutera några av de vanligaste förekommande antennerna
-och särskilt från perspektivet att få till antenner som man kan bygga
-själv på egen hand till sina radioapparater. Vi kommer främst titta på
-antenner för kortvåg, VHF och lite UHF (låga delen, typiskt 70 cm).
+Här går vi igenom de vanligaste antennerna, med tyngdpunkt på sådana
+man kan bygga själv. Vi tittar främst på kortvåg, VHF och den låga
+delen av UHF, typiskt 70\,cm.
+
 En antenn man bygger själv är tillåten även med instegscertifikat.
 Det som inte är tillåtet då är en hemmabyggd eller modifierad sändare,
 se avsnitt~\ref{sec:insteg-restriktioner}.
@@ -18,10 +18,12 @@ se avsnitt~\ref{sec:insteg-restriktioner}.
 \clearpage
 
 \section{Antenntyper}
+\index{antenntyp}
+\index{antenn!typ}
 
-Här beskriver vi några av de vanliga antenntyperna. Fokus är på
-enkelhet och sådana man kan bygga själv även om också mer komplexa
-antenner som Yagi-Uda omnämns.
+Här beskriver vi några vanliga antenntyper. Tyngdpunkten ligger på
+enkla antenner som man kan bygga själv, men även mer sammansatta
+antenner som Yagi-Uda tas upp.
 
 \subsection{Dipolen}
 \index{dipol}
@@ -73,10 +75,10 @@ Den mer exakta längden står i teknikkapitlet, under antennlängd. En
 tråddipol blir i praktiken kortare än den fria halvvågen, cirka
 $142/f$ till $143/f$ meter när frekvensen är i MHz. Man klipper den
 lite för lång och kortar den efter att man mätt stående våg. Ändarna
-ska inte gå att nudda för människor eller djur eftersom där blir
-spänningen hög när man sänder. Håll också tråden väl borta från
-elledningar, undvik absolut att låta den gå över en väg eller gata och
-tänk efter lite hur du placerar den.
+ska sitta så att varken människor eller djur når dem, eftersom
+spänningen blir hög där när man sänder. Håll också tråden väl borta
+från elledningar, låt den inte gå över en väg eller gata, och tänk
+efter hur den placeras.
 
     \begin{figure}[H]
     \centering
@@ -222,9 +224,9 @@ Impedansen sjunker när benen vinklas ner, och hamnar ofta närmare de
 50\,$\Omega$ som koaxen vill se än vad den raka dipolen gör. Åttamönstret
 finns kvar men är mjukare, så en inverterad V är snällare om man inte
 kan välja riktning. Ändarna ska fortfarande upp från marken. Ligger de i
-gräset försvinner effekt, och frekvensen drar iväg. En höjd där ingen
-når dem räcker. Med ett spö eller ett träd i mitten är den en av de
-antenner som är enklast att ta med ut.
+gräset försvinner effekt, och frekvensen drar iväg. Det räcker att de
+hänger så högt att ingen når dem. Med ett spö eller ett träd i mitten
+är den en av de antenner som är enklast att ta med ut.
 
 \begin{figure}[H]
 \centering
@@ -340,6 +342,123 @@ rundstrålande. Ändarna ska hållas fritt över marken.}
 \label{fig:inv-v}
 \end{figure}
 
+\subsubsection{Fan dipole, solfjäder}
+\index{fläktdipol}
+\index{antenn!fläktdipol}
+\index{dipol!fläkt}
+
+En fan dipole är flera dipoler från samma matningspunkt, en tråd per
+band. Varje tråd klipps för sitt band, och de andra hänger bredvid
+utan att matas. Man slipper tuner på de band trådarna är gjorda för,
+och koaxen kan gå hela vägen till radion. En strömbalun 1:1 hör till,
+som på en vanlig dipol.
+
+Trådarna påverkar varandra, så man trimmar en i taget och mäter om de
+andra efteråt. Börja med det lägsta bandet. Denna dipol vill ha två höga
+fästen, precis som den raka dipolen, och den blir tyngre att få upp
+än en enda tråd.
+
+%%%%% UPPDATERAT %%%%%
+\begin{figure}[H]
+\centering
+\begin{tikzpicture}[
+  x=1cm, y=1cm,
+  antenn/.style={rhbrav, line width=1.35pt, line cap=round},
+  koax/.style={black!80, line width=1.1pt, line cap=round},
+  lina/.style={black!45, line width=0.6pt, dash pattern=on 2pt off 1.5pt},
+  isolator/.style={fill=white, draw=black!75, line width=0.65pt, rounded corners=1pt},
+  nod/.style={fill=rhbrav, circle, inner sep=1.2pt}
+]
+
+  % ====================================================================
+  % VÄNSTER DEL: FAN DIPOLE FRAMIFRÅN
+  % ====================================================================
+  \begin{scope}[shift={(-2.55, 0)}]
+    \node[etikett, font=\footnotesize\bfseries] at (0, 3.15) {Fan dipole framifrån};
+
+    \fill[rhbjord] (-4.55, -2.35) rectangle (4.55, -1.95);
+    \draw[marklinje] (-4.55, -1.95) -- (4.55, -1.95);
+
+    \draw[black!70, line width=1.4pt, line cap=round] (-4.20, -1.95) -- (-4.20, 1.85);
+    \draw[black!70, line width=1.4pt, line cap=round] ( 4.20, -1.95) -- ( 4.20, 1.85);
+
+    % Längsta bandet, nästan vågrätt
+    \draw[lina] (-4.20, 1.55) -- (-3.45, 1.28);
+    \draw[lina] ( 4.20, 1.55) -- ( 3.45, 1.28);
+    \filldraw[isolator] (-3.45, 1.18) rectangle (-3.15, 1.38);
+    \filldraw[isolator] ( 3.15, 1.18) rectangle ( 3.45, 1.38);
+    \draw[antenn] (-3.15, 1.28) -- (-0.28, 1.28);
+    \draw[antenn] ( 0.28, 1.28) -- ( 3.15, 1.28);
+    \node[etikett, text=rhbrav, anchor=south] at (-2.15, 1.36) {40\,m};
+
+    % Mellanbandet, samma matningspunkt
+    \draw[antenn] (-0.28, 1.28) -- (-2.18, 0.55);
+    \draw[antenn] ( 0.28, 1.28) -- ( 2.18, 0.55);
+    \filldraw[isolator, rotate around={21:(-2.33,0.49)}] (-2.48, 0.40) rectangle (-2.18, 0.58);
+    \filldraw[isolator, rotate around={-21:( 2.33,0.49)}] ( 2.18, 0.40) rectangle ( 2.48, 0.58);
+    \draw[lina] (-4.20, 0.88) -- (-2.46, 0.44);
+    \draw[lina] ( 4.20, 0.88) -- ( 2.46, 0.44);
+    \node[etikett, text=rhbrav, anchor=north] at (-1.55, 0.68) {20\,m};
+
+    % Kortaste bandet
+    \draw[antenn] (-0.28, 1.28) -- (-1.48, 0.02);
+    \draw[antenn] ( 0.28, 1.28) -- ( 1.48, 0.02);
+    \filldraw[isolator, rotate around={46:(-1.64,-0.12)}] (-1.80, -0.22) rectangle (-1.50, -0.04);
+    \filldraw[isolator, rotate around={-46:( 1.64,-0.12)}] ( 1.50, -0.22) rectangle ( 1.80, -0.04);
+    \draw[lina] (-4.20, 0.22) -- (-1.76, -0.18);
+    \draw[lina] ( 4.20, 0.22) -- ( 1.76, -0.18);
+    \node[etikett, text=rhbrav, anchor=north] at (-1.20, -0.28) {10\,m};
+
+    \filldraw[isolator] (-0.28, 1.08) rectangle (0.28, 1.40);
+    \node[nod] at (-0.28, 1.28) {};
+    \node[nod] at ( 0.28, 1.28) {};
+    \filldraw[fill=rhbjord!85, draw=black!75, line width=0.6pt, rounded corners=1pt]
+      (-0.32, 0.42) rectangle (0.32, 0.92);
+    \draw[black!75, line width=0.65pt] (-0.16, 1.08) -- (-0.12, 0.92);
+    \draw[black!75, line width=0.65pt] ( 0.16, 1.08) -- ( 0.12, 0.92);
+    \node[etikett, anchor=west] at (0.18, -0.62) {1:1-balun};
+
+    \draw[koax] (0, 0.42) -- (0, -1.95);
+    \node[etikett, anchor=west] at (0.18, -1.28) {Koax $50\,\Omega$};
+  \end{scope}
+
+  % ====================================================================
+  % HÖGER DEL: FAN DIPOLE OVANIFRÅN
+  % ====================================================================
+  \begin{scope}[shift={(4.35, 0.05)}]
+    \node[etikett, font=\footnotesize\bfseries] at (0, 3.05) {Ovanifrån};
+
+    \draw[black!20, line width=0.5pt] (0,0) circle[radius=2.05];
+
+    \draw[antenn, line width=1.5pt] (-1.85, 0) -- (-0.16, 0);
+    \draw[antenn, line width=1.5pt] ( 0.16, 0) -- ( 1.85, 0);
+    \draw[antenn, line width=1.35pt] (-1.42, 0.52) -- (-0.14, 0.06);
+    \draw[antenn, line width=1.35pt] ( 1.42, 0.52) -- ( 0.14, 0.06);
+    \draw[antenn, line width=1.35pt] (-1.42,-0.52) -- (-0.14,-0.06);
+    \draw[antenn, line width=1.35pt] ( 1.42,-0.52) -- ( 0.14,-0.06);
+    \draw[antenn, line width=1.2pt] (-0.92, 0.78) -- (-0.10, 0.10);
+    \draw[antenn, line width=1.2pt] ( 0.92, 0.78) -- ( 0.10, 0.10);
+    \draw[antenn, line width=1.2pt] (-0.92,-0.78) -- (-0.10,-0.10);
+    \draw[antenn, line width=1.2pt] ( 0.92,-0.78) -- ( 0.10,-0.10);
+
+    \filldraw[isolator] (-0.16, -0.10) rectangle (0.16, 0.10);
+    \fill[rhbrav] (-1.85, 0) circle[radius=0.045];
+    \fill[rhbrav] ( 1.85, 0) circle[radius=0.045];
+
+    \node[etikett, text=rhbrav, anchor=west] at ( 1.98, -0.16) {40\,m};
+    \node[etikett, text=rhbrav, anchor=south west] at ( 1.28, 0.66) {20\,m};
+    \node[etikett, text=rhbrav, anchor=south] at ( 0.55, 1.02) {10\,m};
+    \node[etikett, anchor=north] at (0, -2.18) {Samma matningspunkt};
+  \end{scope}
+
+\end{tikzpicture}
+\caption{Fan dipole. Flera dipoler, en per band, möts i samma
+matningspunkt och matas via en strömbalun 1:1. Den längsta tråden hör
+till det lägsta bandet. Ovanifrån syns hur trådarna sprids som en solfjäder.}
+\label{fig:fandipol}
+\end{figure}
+%%%%% %%%%%
+
 \subsubsection{Off-center-matad dipol}
 \index{off-center}
 \index{antenn!off-center}
@@ -415,10 +534,11 @@ Höjden följer den vanliga dipolen. Lågt blir det NVIS, högre blir
 loben flackare. Åttamönstret är lite snett eftersom benen är olika
 långa, och på de högre banden delar loben sig.
 
-Förutom obalansen i antennen är den fantastisk när man enkelt behöver
-en antenn som snabbt kan köras på flera band. Den är dock inte
-särskilt kompakt men den ger ofta mycket bra resultat och den är lätt
-att bygga.
+%%%%% UPPDATERAT %%%%%
+Trots obalansen är den ett bra val när man behöver en antenn som
+snabbt kan köras på flera band. Den är inte särskilt kompakt, men den
+ger ofta bra resultat och är lätt att bygga.
+%%%%% %%%%%
 
 \begin{figure}[H]
 \centering
@@ -562,7 +682,9 @@ där den kostar lite. Håll stegen fri från metall. Lindas den längs en
 mast eller tejpas mot en ränna börjar den uppföra sig som en koax, och
 då är den låga förlusten borta.
 
-Därför ska tråden ligga mellan resonanserna på de band man vill köra.
+%%%%% UPPDATERAT %%%%%
+Tråden ska ligga mellan resonanserna på de band man vill köra.
+%%%%% %%%%%
 Inte på en halvvåg, inte på en helvåg, och inte på en multipel av dem.
 Vid halvvåg och vid udda multiplar, tre halvvågor och så vidare,
 ligger matningen i ett strömmaximum. Impedansen blir låg, ofta under
@@ -583,11 +705,13 @@ den längd man lämnar här. Bandgränserna är de svenska, och WARC-banden
 tråden klen. Då hjälper inte stegen, för mer av effekten fastnar i
 tunern.
 
+%%%%% UPPDATERAT %%%%%
 En halvmeters skillnad kan räcka för att hamna på en resonans,
-särskilt på 10\,m där bandet är brett. 27,5\,m ska hållas nära det
-talet.  28\,m landar på 60\,m. 32,5\,m tål ett par
-decimeter. Längderna för 160\,m tål ungefär en meter, och 13 samt
+särskilt på 10\,m där bandet är brett. Håll 27,5\,m nära det talet.
+Redan 28\,m blir ungefär en halvvåg på 60\,m. 32,5\,m tål ett par
+decimeter. Längderna för 160\,m tål ungefär en meter, och 13\,m samt
 18,5\,m tål några decimeter.
+%%%%% %%%%%
 
 \begin{table}[H]
 \centering
@@ -751,10 +875,12 @@ band där tråden är längre än en våglängd delar sig strålningsloben.}
 \index{vertikalantenn!radial}
 \index{vertikalantenn!portabel}
 
+%%%%% UPPDATERAT %%%%%
 En kvartsvåg som står upp strålar runt om, och lågt över horisonten
-när den har något att arbeta mot. Det låga skottet är det man vill ha
-för DX på de högre kortvågsbanden. Längden är cirka $71/f$ meter,
-samma tumregel som i teknikkapitlet.
+när den har något att arbeta mot. Den låga strålningsvinkeln är det
+man vill ha för DX på de högre kortvågsbanden. Längden är cirka
+$71/f$ meter, samma tumregel som i teknikkapitlet.
+%%%%% %%%%%
 
 Den behöver ett jordplan. Står den på marken är radialerna det som
 avgör hur mycket av effekten som blir radio i stället för värme i
@@ -770,13 +896,14 @@ svårslagen. Där finns jordplanet redan. På ett öppet fält, med tre
 eller fyra radialer och ett spö, är den ett bra val för portabelt när
 en dipol inte får plats.
 
-En enklare sådan kan konstrueras av ett fiskespö. Den matade tråden
-ska vara ungefär 1/4 av våglängden (beräkna som ena benet på en
-halvvåg). På marken lägger man sedan ut en motvikt med ungefär samma
-längd i den riktning man vill ha bästa verkan av antennen, eller så
-har man flera motvikter, exempelvis 3 stycken arrangerade som ett Y
-och får den då ganska rundstrålande. Motvikterna kan vara kortare än
-det vertikala men är de ungefär lika långa får man bästa effekten.
+%%%%% UPPDATERAT %%%%%
+En enkel vertikal kan byggas på ett fiskespö. Den matade tråden ska
+vara ungefär en kvarts våglängd, samma längd som ena benet på en
+halvvåg. På marken lägger man ut en motvikt med ungefär samma längd i
+den riktning man vill ha bäst verkan, eller tre motvikter som ett Y
+om den ska vara rundstrålande. Motvikterna kan vara kortare än
+vertikalen, men bäst effekt får man när de är ungefär lika långa.
+%%%%% %%%%%
 
 \begin{figure}[H]
 \centering
@@ -891,82 +1018,79 @@ ett fiskespö) med radialer/motvikter på marken. Till höger: upphöjd vertikal
 \index{longwire}
 \index{EFRW}
 \index{antenn!longwire}
-\index{endmatad}
-\index{antenn!endmatad}
+%%%%% UPPDATERAT %%%%%
+\index{ändmatad}
+%%%%% %%%%%
+%%%%% UPPDATERAT %%%%%
+\index{antenn!ändmatad}
+%%%%% %%%%%
 \index{EFHW}
-\index{endmatad!halvvåg}
+%%%%% UPPDATERAT %%%%%
+\index{ändmatad!halvvåg}
+%%%%% %%%%%
 \index{motvikt}
 \index{överton}
 \index{49:1}
-\index{transformator!endmatad}
+%%%%% UPPDATERAT %%%%%
+\index{transformator!ändmatad}
+%%%%% %%%%%
 
-Vi börjar med att reda ut några begrepp. Det finns i huvudsak två
-sorters ändmatade antenner med två olika filosofier och dessa är EFHW
-som är en resonant antenn med mycket hög matningsimpedans, kräver en
-unun med högt omsättningstal (49:1 är vanligt) och fungerar på band
-som är resonanta mot halvvågen samt helvågen för dess längd.
+%%%%% UPPDATERAT %%%%%
+Det finns två sorters ändmatade antenner. EFHW är en resonant
+halvvåg med mycket hög matningsimpedans. Den kräver en unun med högt
+omsättningstal, ofta 49:1, och fungerar på de band där tråden är en
+halvvåg eller en helvåg.
 
-Den andra sorten är det som ibland kallas ``random wire'' men den är
-inte så random, tvärt om är det rätt viktigt att klippa till den så
-den inte kommer i resonans. Den får lägre matningsimpedans, klarar sig
-med en unun på runt 9:1 i omsättningstal och kan med fördel köras med
-tuner och får relativt goda egenskaper. Den fungerar bra på alla
-frekvenser som den INTE är resonant på.
+Den andra sorten kallas ibland random wire, men den är inte
+slumpmässig. Längden ska klippas så att tråden inte hamnar i resonans
+på de band man vill köra. Impedansen blir lägre, en unun på omkring
+9:1 räcker ofta, och en tuner tar resten. Den fungerar på de
+frekvenser där den inte är resonant.
 
-En tråd som är flera våglängder lång strålar i lober längs tråden och
-inte tvärs den som den vanliga dipolen när man kör den på frekvenser
-som ligger över den lägsta frekvensen den är konstruerad för (där den
-är ungefär en halv våglängd eller kortare) och riktningen följer hur
-tråden ligger. En longwire mot sydväst gynnar sydväst, med flera lober
-snarare än en enda. Antalet lober blir mer och mer markerat ju högre
-frekvens man använder antennen på och ju längre den är i förhållande
-till våglängden desto större blir riktverkan i trådens riktning.
-
-Vanligare i dag är den ändmatade halvvågen. Samma längd som en dipol,
+Vanligast i dag är den ändmatade halvvågen. Samma längd som en dipol,
 men matad i änden där fästet sitter. Impedansen där är hög, några
-tusen $\Omega$, så den går inte rakt in i radion utan behöver en unun,
-en transformator ofta 49:1 som tar ner impedansen mot
-50\,$\Omega$. Det behövs också en motvikt. Ibland räcker koaxens skärm
-om en strömbalun sitter en bit ner på kabeln, annars en kort tråd vid
-matningspunkten.
+tusen $\Omega$, så den går inte rakt in i radion. Den behöver en unun,
+ofta 49:1, som tar ner impedansen mot 50\,$\Omega$. Det behövs också
+en motvikt. Ibland räcker koaxens skärm om en strömbalun sitter en bit
+ner på kabeln, annars en kort tråd vid matningspunkten.
 
 Till skillnad från en mittmatad dipol tar den även de jämna
-övertonerna. En halvvåg på 40\,m går alltså också på 20, 15 och 10\,m.
-Den är för kort för 80 och 160\,m. 30, 17 och 12\,m ligger inte i den
-kedjan. Där får man ta en annan tråd, eller en tuner. En tråd som inte
-ens är en halvvåg på bandet kräver tuner och en motvikt. Annars blir
-radion själv en del av antennen, och det märks som radiofrekvens i
-rummet. För portabelt är den ändmatade halvvågen ofta det enklaste.
-Tråden väger lite, fästet sitter i ena änden och radion står där man
-matar.
+övertonerna. En halvvåg på 40\,m går alltså också på 20, 15 och
+10\,m. Den är för kort för 80 och 160\,m. 30, 17 och 12\,m ligger
+inte i den kedjan. Där får man ta en annan tråd, eller en tuner. En
+tråd som inte ens är en halvvåg på bandet kräver tuner och en
+motvikt. Annars blir radion själv en del av antennen, och det märks
+som radiofrekvens i rummet. För portabelt är den ändmatade halvvågen
+ofta det enklaste. Tråden väger lite, fästet sitter i ena änden och
+radion står där man matar.
 
-Fördelen med den ändmatade halvvågen är att den fungerar på alla
-resonanta band och rätt utförd behövs inte heller någon
-antennanpassare annat än en unun. Nackdelen är att en unun med
-omsättningstalet 49:1 också har en del förluster eftersom den är svår
-att linda med lite grövre tråd så den blir bra. Omsättningen är ju
-alltså 7 gånger så många varv till den ändmatade tråden som till den
-drivande delen från radion.
+Fördelen är att den fungerar på de resonanta banden och, rätt utförd,
+inte behöver någon antennanpassare utöver ununen. Nackdelen är att en
+unun på 49:1 har en del förluster. Den är svår att linda med grövre
+tråd. Varvtalet på antennsidan är sju gånger varvtalet på radiosidan,
+eftersom 7 i kvadrat är 49.
 
-Här finns dock en variant som är väldigt trevlig och det är en så
-kallad {\it end fed random wire} eller EFRW som inte alls är så random
-som det låter. Jag ska försöka förklara -- om vi väljer en trådlängd
-som är icke-resonant på de band vi vill använda den på och samtidigt i
-närheten av säg 40\,\% av längden av en halv våglängd så sjunker
-matningsimpedansen ordentligt i änden. Nu räcker det ofta med 9:1 i
-stället och då blir unun enklare att linda (3 ggr så många varv på
-antennsidan som på radiosidan) och vi klarar oss ofta med radions
-inbyggda tuner (eller en enkel extern tuner) på många band.
+En variant är EFRW, \textit{end-fed random wire}, som inte är så
+slumpmässig som namnet säger. Väljer man en längd som inte är resonant
+på de band man vill köra, och som ligger kring 40\,\% av en halvvåg på
+det lägsta bandet, sjunker impedansen i änden till några hundra ohm.
+Då räcker ofta 9:1. Ununen blir enklare att linda, tre gånger så
+många varv på antennsidan som på radiosidan, och radions inbyggda
+tuner klarar många band.
 
-Nu blir impedansen i änden några hundra~$\Omega$ i stället för flera
-tusen som tidigare. Det finns en myt om att antenner som inte är i
-resonans inte är effektiva men det är trams, det handlar i princip
-bara om antennens längd i förhållande till den våglängd man vill
-köra. Matematiskt är den bästa dipolen med högst antennvinst den som
-är 1,25 våglängder lång.
+Att en antenn inte är i resonans betyder inte att den är ineffektiv.
+Det som avgör är längden i förhållande till våglängden. En mittmatad
+dipol på 1,25 våglängder har högre vinst än en halvvåg, men det är en
+annan antenn än den här tråden. EFRW är en bra portabelantenn: en
+unun, en motvikt och en rulle tråd.
 
-Detta är en utmärkt portabelantenn eftersom den består av en unun, en
-motvikt och en rulle tråd man kan kasta ut där man vill köra.
+En tråd som är flera våglängder lång strålar i lober längs tråden,
+inte tvärs den som en vanlig dipol. Det gäller när man kör den över
+den frekvens där den är ungefär en halv våglängd. En longwire mot
+sydväst gynnar sydväst, med flera lober snarare än en enda. Ju högre
+frekvens, och ju längre tråden är i förhållande till våglängden,
+desto tydligare blir loberna och desto mer pekar de längs tråden.
+%%%%% %%%%%
 
 \begin{figure}[H]
 \centering
@@ -1103,14 +1227,16 @@ och förlustsnålare 9:1-unun ($1{:}3$) tillsammans med motvikt och antenntuner.
 \index{riktantenner}
 \index{antennvinst!Yagi}
 
-En yagi-uda är en dipol med gott sällskap. Bakom den drivna dipolen
+%%%%% UPPDATERAT %%%%%
+En Yagi-Uda är en dipol med gott sällskap. Bakom den drivna dipolen
 sitter en reflektor, något längre. Framför sitter en eller flera
-direktorer, något kortare. Reflektorn trycker energin
-framåt. Direktorerna samlar den.  Fler element ger mer antennvinst och
-smalare lob. Hur vinsten räknas, i dBd och dBi, står i
-teknikkapitlet. Dipolen är där 0\,dBd och 2,15\,dBi. Yagin har oftast
-mycket högre antennvinster. Framför allt på VHF och UHF kan det bli 10
-dBi eller mer. På ännu högre frekvenser kan det bli mer än så.
+direktorer, något kortare. Reflektorn trycker energin framåt.
+Direktorerna samlar den. Fler element ger mer antennvinst och smalare
+lob. Hur vinsten räknas, i dBd och dBi, står i teknikkapitlet.
+Dipolen är där 0\,dBd och 2,15\,dBi. Yagin har oftast högre
+antennvinst. På VHF och UHF kan det bli 10\,dBi eller mer, och på
+ännu högre frekvenser mer än så.
+%%%%% %%%%%
 
 På kortvåg blir en yagi dock väldigt stor. Tre element på 20\,m har
 element kring tio meter och en bom på flera meter. På 15 och 10\,m
@@ -1231,11 +1357,13 @@ samlar strålningen i en smal huvudlob med hög antennvinst (mätt i dBd eller d
 \index{polarisation!fri sikt}
 \index{repeater!polarisation}
 
+%%%%% UPPDATERAT %%%%%
 En horisontell tråd ger horisontell polarisation. Ett stående spröt
 ger vertikal. På rymdvåg genom jonosfären blandas polarisationen, så
 en dipol och en vertikal kan ändå höra varandra. På markvåg och på fri
-sikt stannar den. Där ska båda köra samma, annars försvinner en stor
-del av signalen, uppåt 20\,dB i värsta fall.
+sikt stannar polarisationen kvar. Där ska båda köra samma, annars
+försvinner en stor del av signalen, uppåt 20\,dB i värsta fall.
+%%%%% %%%%%
 
 FM, repeatertrafik och det mesta mobila är vertikalt. SSB och CW på
 6\,m, 2\,m och 70\,cm är som regel horisontellt. En yagi monteras
@@ -1278,19 +1406,45 @@ Hur det räknas står i avsnitt~\ref{sec:insteg-restriktioner}. Vilka
 band som är öppna för instegscertifikat står i
 avsnitt~\ref{sec:instegsband}.
 
+%%%%% UPPDATERAT %%%%%
+
+\subsection{J-pole}
+\index{J-pole}
+\index{antenn!J-pole}
+\index{J-pole!VHF}
+
+J-polen är en halvvågsantenn som matas i änden via en kvartsvågsstub.
+Den behöver inga radialer och går att hänga i ett träd eller på en
+mast. Den är ett tydligt steg upp från gummiantennen på en
+handapparat.
+
+Den strålande delen är en halv våglängd och stubben en kvarts. Räkna
+med samma tumregler som för dipol och vertikal, lämna några
+centimeter extra och korta sedan efter uppmätt stående våg. På
+70\,cm blir stubben kort och måtten kinkiga. Där är en kvartsvåg med
+jordplan ofta enklare att få bra.
+
+Håll matarkabeln vinkelrätt ut från stubben den första metern. Annars
+bildas common mode och avstämningen vandrar.
+%%%%% %%%%%
+
 \subsection{Portabelt}
 \label{sec:portabelt}
 \index{portabel}
 \index{antenn!portabel}
-\index{portabel!endmatad}
+%%%%% UPPDATERAT %%%%%
+\index{portabel!ändmatad}
+%%%%% %%%%%
 \index{portabel!inverterad V}
 \index{portabel!vertikal}
 \index{portabel!VHF}
 \index{portabel!yagi}
 \index{portabel!kvartsvåg}
 
-Ute räknas vikt, ett fäste och hur fort tråden är i luften. Tre
+%%%%% UPPDATERAT %%%%%
+Ute räknas vikt, ett fäste och hur fort tråden kommer i luften. Tre
 antenner klarar det bättre än de andra.
+%%%%% %%%%%
 
 Den ändmatade halvvågen är den man oftast tar med. En rulle tråd, en
 transformator 49:1 och ett rep i ett träd eller ett spö. Matningen
@@ -1362,9 +1516,12 @@ missanpassning.
 \index{spänningsbalun}
 \index{strömbalun}
 
-En BALUN {\it Balanced-Unbalanced} sitter mellan en symmetrisk antenn
-och den osymmetriska koaxen. En unun {\it Unbalanced-Unbalanced}
-sitter mellan två osymmetriska sidor med gemensam jord, och den finns
+%%%%% UPPDATERAT %%%%%
+En balun, \textit{balanced to unbalanced}, sitter mellan en symmetrisk
+antenn och den osymmetriska koaxen. En unun, \textit{unbalanced to
+unbalanced}, sitter mellan två osymmetriska sidor med gemensam jord,
+och den finns
+%%%%% %%%%%
 till för att ändra impedansen. När omsättningen inte är 1:1 står
 antennens impedans före kolon och de 50\,$\Omega$ som koaxen vill se
 efter, samma sätt att skriva som redan används för 4:1, 9:1 och 49:1 i
@@ -1390,16 +1547,25 @@ tråden en unun.
 	Ruthroff & 1:1  & 50\,$\Omega$ mot 50\,$\Omega$       & Symmetrisk dipol (spänningsbalun)                 \\
 	Ruthroff & 4:1  & 200\,$\Omega$ mot 50\,$\Omega$      & 200\,$\Omega$-matning (helst med 1:1-drossel)     \\
 	Ruthroff & 6:1  & 300\,$\Omega$ mot 50\,$\Omega$      & Vikt dipol eller 300\,$\Omega$-ledning            \\
-	Guanella & 4:1  & 200\,$\Omega$ mot 50\,$\Omega$      & OCFD, linda på två kärnor, inte en                \\
+%%%%% UPPDATERAT %%%%%
+	Guanella & 4:1  & 200\,$\Omega$ mot 50\,$\Omega$      & OCF, linda på två kärnor, inte en                 \\
+%%%%% %%%%%
 	UNUN     & 9:1  & 450\,$\Omega$ mot 50\,$\Omega$      & Ändmatad icke-resonant tråd, EFRW                 \\
 	UNUN     & 49:1 & ca 2\,500 $\Omega$ mot 50\,$\Omega$ & Ändmatad resonant tråd, EFHW                      \\
 \end{tabular}
-\caption{Översikt över olika typer och deras användningsområden}
+%%%%% UPPDATERAT %%%%%
+\caption{Översikt över anpassare och var de hör hemma}
+%%%%% %%%%%
 \label{tab:balunval}
 \end{table}
 
+%%%%% UPPDATERAT %%%%%
 \subsection{Balun}
 \label{sec:balun}
+\index{balun}
+\index{balun!ström}
+\index{balun!spänning}
+%%%%% %%%%%
 
 \subsubsection{Strömbalun 1:1, Guanella}
 \label{sec:guanella-11}
@@ -2367,9 +2533,11 @@ en ensam 4:1 inte håller skärmen tyst.
 \index{unun}
 \index{transformator}
 
-Unun är engelska för \textit{unbalanced to unbalanced}. Båda sidorna har
-jord gemensam, så det finns ingen symmetrisk port att hålla, och
+%%%%% UPPDATERAT %%%%%
+Unun är engelska för \textit{unbalanced to unbalanced}. Båda sidorna
+har gemensam jord, så det finns ingen symmetrisk port att hålla, och
 omsättningen är hela vitsen. Mantelströmmen stoppas inte här. Den får en
+%%%%% %%%%%
 strömbalun 1:1 längre ner på koaxen ta, på samma sätt som redan är sagt
 för den ändmatade halvvågen.
 
@@ -2571,7 +2739,9 @@ Utan motvikt blir radion själv den andra halvan av antennen.
 \index{unun!49:1}
 \index{49:1}
 \index{transformator!49:1}
-\index{endmatad!49:1}
+%%%%% UPPDATERAT %%%%%
+\index{ändmatad!49:1}
+%%%%% %%%%%
 
 Här är det en enda lindning med ett uttag, inte tre lika delar.
 Antenntråden ser sju gånger så många varv som den del radion ligger

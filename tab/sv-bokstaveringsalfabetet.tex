@@ -1,6 +1,8 @@
+%%%%% GRANSKA %%%%%
+% tidigare: longtable inuti table, vilket hoppade över ett tabellnummer.
 \begin{table}[H]
 	\centering
-\begin{longtable}{cl|cl|cl }
+\begin{tabular}{cl|cl|cl}
 	A & Adam   & O & Olof    & 1 & Ett        \\
 	B & Bertil & P & Petter  & 2 & Tvåa       \\
 	C & Cesar  & Q & Qvintus & 3 & Trea       \\
@@ -16,7 +18,6 @@
 	M & Martin & Å & Åke     & - & Minus      \\
 	N & Niklas & Ä & Ärlig   & + & Plus       \\
 	  &        & Ö & Östen   &   & Mellanslag \\
-\end{longtable}
+\end{tabular}
 \caption{Svenska bokstaveringsalfabetet}
 \end{table}
-
