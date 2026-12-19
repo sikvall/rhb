@@ -2,13 +2,15 @@
 % !TeX spellcheck = sv_SE
 
 \chapter{Frekvenser}
+\index{frekvens}
+\index{frekvenslista}
 
 Här hittar du frekvenslistor för ett stort gäng olika radioanvändare från
 Marin VHF och MF/HF till kanaler för jakt och kortdistansradio,
 amatörradiobandplaner, amatörradiofyrar, med mera.
 
 Uppdelningen är gjort mellan så kallade ''allmänna frekvenser'' som inte
-kräver certifikat eller andra tillstånd samt ''amatörradio'' som kräver
+kräver certifikat eller andra tillstånd\footnote{PTSFS 2025:1. \href{https://pts.se/contentassets/b05c8a7d01a64783aafc6a19e1b78590/ptsfs-2025-1-foreskrifter-om-undantag-fran-tillstandsplikt-for-anvandning-av-vissa-radiosandare.pdf}{Föreskriften (pdf)} och \href{https://pts.se/regelbibliotek/foreskrifter-ptsfs-20251-om-undantag-fran-tillstandsplikt-for-anvandning-av-vissa-radiosandare/}{översikt hos PTS}.} samt ''amatörradio'' som kräver
 amatörradiolicens. Vissa frekvenser listas dock trots de kräver tillstånd som
 exempel marin VHF och MF/HF då dessa kan tänkas ses som av stort
 allmänintresse.
@@ -18,9 +20,18 @@ allmänintresse.
 \clearpage
 
 \section{Övergripande frekvensplan}
+\index{frekvensplan}
+\index{frekvensband}
+\index{ITU!frekvensband}
 
 \subsection{Indelning efter frekvens och våglängd}
 \label{frekvens-vaglangd}
+\index{frekvens!indelning}
+\index{våglängd}
+\index{frekvensband!benämning}
+\index{HF}
+\index{VHF}
+\index{UHF}
 \begin{table}[H]
 \centering
 \begin{tabular}{llrlrl}
@@ -36,12 +47,12 @@ allmänintresse.
 	UHF            & Ultrahög frekvens    &         300--3000 & MHz &         100--1000 & mm \\
 	SHF            & Superhög frekvens    &             3--30 & GHz &           10--100 & mm \\
 	EHF            & Extremt hög frekvens &           30--300 & GHz &             1--10 & mm \\
-	THF            & Terahertsfrekvens    &          300-3000 & GHz &         100--1000 & µm
+	THF            & Terahertsfrekvens    &          300--3000 & GHz &         100--1000 & µm
 \end{tabular}
 \caption{Frekvens och våglängd övergripande}
 \end{table}
 
-Benämningarna HF, MF och LF har också andra betydelser. Exempelvis an\-vänd\-s
+Benämningarna HF, MF och LF har också andra betydelser.\footnote{Rekommendation ITU-R V.431-9, nomenklatur för frekvens- och våglängdsband. \href{https://www.itu.int/dms_pubrec/itu-r/rec/v/R-REC-V.431-9-202510-I!!PDF-E.pdf}{V.431-9 (pdf)}.} Exempelvis an\-vänd\-s
 HF som beteckning av den signal en antenn tar mot eller sänder oavsett
 frekvensband, MF kan vara mellansignalen oavsett frekvens efter omvandling i
 en superheterodynmottagare och LF, ibland benämnt AF (audiofrekvens) är det
@@ -56,33 +67,41 @@ Amatörradioband finns inom de flesta av dessa frekvensband utom de högsta och
 lägsta frekvenserna.
 
 \subsection{Radarband och benämningar enligt ITU}
+\index{radarband}
+\index{frekvensband!radar}
+\index{IEEE!radarband}
 
 \begin{table}[H]
 \centering
 
 \begin{tabular}{lrl}
-	\textbf{Band} & \textbf{Frekvens} & \textbf{Benämning}          \\ \hline
-	HF            &   0.003--0.03 GHz & High frequency              \\
-	VHF           &     0.03--0.3 GHz & Very high frequency          \\
-	UHF           &        0.3--1 GHz & Ultra high frequency        \\
-	L             &          1--2 GHz & Long wave                   \\
-	S             &          2--4 GHz & Short wave                  \\
-	C             &          4--8 GHz &  \\
-	X             &         8--12 GHz & Anv. under 2:a världskriget \\
-	Ku            &        12--18 GHz & ''Kurz under''              \\
-	K             &        18--27 GHz & Tyska ''Kurz'' (kortvåg)    \\
-	Ka            &        27--40 GHz & Kurz-above (över)           \\
-	V             &        40--75 GHz &  \\
-	W             &       75--110 GHz &  \\
-	mm            &      110--300 GHz & Millimetervågor
+	\textbf{Band} & \textbf{Frekvens [GHz]} & \textbf{Benämning}          \\ \hline
+	HF            &             0.003--0.03 & High frequency              \\
+	VHF           &               0.03--0.3 & Very high frequency         \\
+	UHF           &                  0.3--1 & Ultra high frequency        \\
+	L             &                    1--2 &                             \\
+	S             &                    2--4 &                             \\
+	C             &                    4--8 &                             \\
+	X             &                   8--12 & Anv. under 2:a världskriget \\
+	Ku            &                  12--18 & ''Kurz under''              \\
+	K             &                  18--27 & Tyska ''Kurz'' (kortvåg)    \\
+	Ka            &                  27--40 & Kurz-above (över)           \\
+	V             &                  40--75 &                             \\
+	W             &                 75--110 &                             \\
+	mm            &                110--300 & Millimetervågor
 \end{tabular}
-\caption{ITU-benämningar på radarband mm}
+\caption[IEEE 521-benämningar på radarband mm]{IEEE-benämningar på radarband mm\protect\footnotemark}
 \end{table}
+\footnotetext{IEEE Std 521-2026, bokstavsbenämningar för radarfrekvensband, publicerad 30 november 2026. \href{https://standards.ieee.org/ieee/521/11683/}{IEEE 521}.}
 
 \subsection{IEEE-benämningar på frekvensband}
 \label{sec:IEEE-benamningar}
+\index{IEEE!frekvensband}
+\index{frekvensband!IEEE}
+\index{bokstavsband}
 
 \subsubsection{Nuvarande benämningar}
+\index{NATO!frekvensband}
 
 \begin{table}[H]
 	\centering
@@ -90,42 +109,50 @@ lägsta frekvenserna.
 		\textbf{Band} & \textbf{Frekvens} & \bf Band & \bf Frekvens \\ \hline
 		      A       &        0--250 MHz &    I     &    8--10 GHz \\
 		      B       &      250--500 MHz &    J     &   10--20 GHz \\
-		      C       &     100--1000 MHz &    K     &   20--45 GHz \\
-		      D       &          1--2 GHz &    L     &   40--60 GHz \\
+		      C       &     500--1000 MHz &    K     &   20--40 GHz \\
+		      D       &      200--300 GHz &    L     &   40--60 GHz \\
 		      E       &          2--3 GHz &    M     &  60--100 GHz \\
 		      F       &          3--4 GHz &    N     & 100--200 GHz \\
-		      G       &          4--6 GHz &    O     & 100--200 GHz \\
+		      G       &          4--6 GHz &    O     & 200--300 GHz \\
 		      H       &          6--8 GHz &          &
 	\end{tabular}
-	\caption{Moderniserade IEEE-benämningar på frekvensband}
+	\caption[Moderniserade IEEE-benämningar på frekvensband]{Moderniserade IEEE-benämningar på frekvensband\protect\footnotemark}
 \end{table}
+\footnotetext{IEEE Std 521 gäller bokstavsbenämningar för radarband. \href{https://standards.ieee.org/ieee/521/11683/}{IEEE 521}.}
 
 \subsubsection{Äldre benämningar}
+\index{IEEE!äldre benämningar}
+\index{radarband!äldre}
 
 \begin{table}[H]
 	\centering
 	\begin{tabular}{cr|cr}
-		\textbf{Band} & \textbf{Frekvens} &    &                \\ \hline
-		      I       &      100--150 MHz & K  & 18,0--25,6 GHz \\
-		      G       &      250--500 MHz & Ka &     20--36 GHz \\
-		      P       &      225--390 MHz & Q  &     36--46 GHz \\
-		      L       &     390--1550 MHz & V  &     46--56 GHz \\
-		      S       &    1550--3900 MHz & E  &     60--90 GHz \\
-		      C       &    3900--6200 MHz & W  &    56--100 GHz \\
-		      X       &   6200--10900 MHz & F  &     90-140 GHz \\
-		     Ku       &    10,9--20,0 GHz & D  &   110--170 GHz \\
-		              &                   & Y  &   325--500 GHz
+		\textbf{Band} & \textbf{Frekvens} & \textbf{Band} & \textbf{Frekvens} \\ \hline
+		      I       &      100--150 MHz &       K       &    18,0--25,6 GHz \\
+		      G       &      150--225 MHz &      Ka       &        20--36 GHz \\
+		      P       &      225--390 MHz &       Q       &        36--46 GHz \\
+		      L       &     390--1550 MHz &       V       &        46--56 GHz \\
+		      S       &    1550--3900 MHz &       E       &        60--90 GHz \\
+		      C       &    3900--6200 MHz &       W       &       56--100 GHz \\
+		      X       &   6200--10900 MHz &       F       &        90-140 GHz \\
+		     Ku       &    10,9--20,0 GHz &       D       &      110--170 GHz \\
+		              &                   &       Y       &      325--500 GHz
 	\end{tabular}
-	\caption{Äldre IEEE-benämningar som fortfarande används}
+	\caption[Äldre IEEE-benämningar som fortfarande används]{Äldre IEEE-benämningar som fortfarande används\protect\footnotemark}
 \end{table}
+\footnotetext{IEEE Std 521, \href{https://standards.ieee.org/ieee/521/11683/}{IEEE 521}.}
 
 \section{Egenskaper olika frekvensband}
+\index{frekvensband!egenskaper}
+\index{utbredning!frekvensband}
 
 För radioamatörer delar man in frekvensbanden i långvåg, mellanvåg, kortvåg,
 VHF, UHF och SHF beroende på frekvens, se tabellen under avsnitt
 \ref{frekvens-vaglangd}. Dessa har olika utbredningsegenskaper.
 
 \subsection{Långvåg}
+\index{långvåg}
+\index{LF}
 
 Mycket god Markvågsutbredning, relativt höga sändareffekter, tillförlitliga
 för\-bind\-el\-ser men i övre delen av frekvensbandet kortare förbindelser
@@ -136,6 +163,9 @@ t.ex. malmprospektering, kommunikation med ubåtar i undervattensläge.
 Det blir seriöst stora antenner för långvågssändare.
 
 \subsection{Mellanvåg}
+\index{mellanvåg}
+\index{MF}
+\index{fädning}
 
 Kombinerar egenskaperna hos angränsande delar av lång- och kortvåg, kan ge
 kraftig interferens mellan rymd- och markvåg som då ofta upplevs som markerad
@@ -157,6 +187,9 @@ mellan 100--300\,km är möjliga även dagtid också under perioder med högre
 solaktivitet.
 
 \subsection{Kortvåg}
+\index{kortvåg}
+\index{HF!kortvåg}
+\index{skipzon}
 
 God rymdvågsutbredning med mycket lång räckvidd redan med låg effekt men
 samtidigt starkt avhängigt radiokonditionerna som styrs i väldigt hög grad av
@@ -175,6 +208,9 @@ för BBC i UK och även tyskland men det är tveksamt om de lever kvar ens om
 några år. I stället har ju Internet tagit över som nyhetsförmedlare.
 
 \subsection{Ultrakortvåg (UKV) eller väldigt hög frekvens (VHF)}
+\index{ultrakortvåg}
+\index{UKV}
+\index{VHF!egenskaper}
 
 Förbindelser med låg effekt och små antenner, oberoende av jonosfären men då
 endast i form av frirumsutbredning, dvs fram till horisonten och under
@@ -189,20 +225,22 @@ Amatörradiobandet på 144--146\,MHz (2-metersbandet) har en avdelning
 frekvenser vikta för rymdkommunikaton.
 
 \subsection{Ultrahög frekvens (UHF)}
+\index{UHF!egenskaper}
+\index{landmobil radio}
+\index{70 cm}
 
 Bandet är ett av de mest populära för landmobil radio. I dag rymms i detta
 band mellan 300--3000\- \,MHz nära nog all landmobil professionell
 kommunikation då mycket har lämnat VHF-bandet till förmån för 400\,MHz-bandet.
 I skrivande stund ryms även alla mobiltelefoniband inom UHF, det gäller 700,
-800, 900, 1800, 2100 och 2600. I framtiden kan det komma frekvensband som
-ligger högre, exempelvis 3,5\,GHz eller 5\,GHz.
+800, 900, 1800, 2100 och 2600. Sedan några år tillbaka har vi även frekvensband som
+ligger högre, exempelvis 3,5\,GHz eller 5\,GHz, liksom millimetervåg på 26\,GHz och ännu högre.
 
 Bandet är utmärkt för kommunikation mellan fordon, särskilt i urban miljö
 fungerar den kortare våglängden bra. Den reflekteras också bättre mellan husen
 och frekvenser på främst 400\,MHz har en fantastisk förmåga att leta sig in
-fast man befinner sig i radioskugga. Tillsammans med 6-meter, 4-meter och
-2-meter i glesbygden fyller 70\,cm-bandet en nisch för landmobil kommunikation
-som få andra frekvenser fungerar.
+fast man befinner sig i radioskugga. Tillsammans med 6-meter (50\,MHz amatörradio), 4-meter (69\,MHz radio) och
+2-meter (145\,MHz amatörradio) i glesbygden fyller 70\,cm-bandet (433\,MHz amatörradio) en nisch för landmobil kommunikation som få andra frekvenser klarar lika bra.
 
 Radioamatörer har också ett av sina större tilldelningar i detta band, mellan
 432--438\,MHz. Här finns också en LPD\footnote{Low Power Devices, små
@@ -215,28 +253,36 @@ för man kan enkelt bygga antenner med ganska rejält med förstärkning.
 Det är också ett populärt band för satellitkommunikation.
 
 \section{Rundradio}
+\index{rundradio}
+\index{DRM}
+\index{AM!rundradio}
 
 För rundradio på AM-banden, dvs långvåg, mellanvåg och kortvåg används 10
 eller 9\,kHz breda kanaler med AM-modulation. Digital rundradio finns på några
 håll och använder då ett digitalt sändarsystem som kallas för DRM, Digital
-Radio Mondiale.
+Radio Mondiale.\footnote{ITU, frekvensband för marksänd rundradio. \href{https://www.itu.int/en/ITU-R/terrestrial/broadcast/Pages/Bands.aspx}{ITU, rundradioband}.}
 
 \subsection{Rundradiobenämningar på frekvensband}
 \label{rundradioband}
+\index{rundradio!frekvensband}
+\index{rundradioband}
 
 \begin{table}[H]
 \centering
 \begin{tabular}{llrl}
-	\textbf{Förk.} & \textbf{Namn} & \textbf{Frekvens Rundradio} &     \\ \hline
-	LW/LV          & Långvåg       &                  148,5--285 & kHz \\
-	MW/MV          & Mellanvåg     &               526,5--1606,5 & kHz \\
-	SW/KV          & Kortvåg       &                     4,3--30 & MHz \\
-	UKV/VHF        & Ultrakortvåg  &                     88--108 & MHz
+	\textbf{Förk.} & \textbf{Namn}        & \textbf{Frekvens} &     \\ \hline
+	LW/LV          & Långvåg              &        148,5--285 & kHz \\
+	MW/MV          & Mellanvåg            &     526,5--1606,5 & kHz \\
+	SW/KV          & Kortvåg              &           4,3--30 & MHz \\
+	GV             & Gränsvåg, Tropikband &          2,4--4,3 & MHz \\
+	UKV/VHF        & Ultrakortvåg         &         87,5--108 & MHz
 \end{tabular}
 \caption{Rundradiobanden}
 \end{table}
 
 \subsection{Långvåg}
+\index{rundradio!långvåg}
+\index{långvåg!rundradio}
 
 Långvåg används i princip bara inom ITU region 1, det vill säga Europa,
 Nordafrika och Mongoliet. Utbredningen är vanligtvis mycket god nattetid och
@@ -248,6 +294,8 @@ Långvåg saknas normalt på de flesta radiomottagare i dag.
 
 \subsection{Mellanvåg}
 \label{rundradio-frekvenser-mellanvåg}
+\index{rundradio!mellanvåg}
+\index{mellanvåg!rundradio}
 
 I dag används mellanvågsbanden mycket sparsamt i Europa. Det finns fortfarande
 kvar rundradiostationer på några ställen och i Asien är det ibland väl använt.
@@ -262,6 +310,7 @@ licensierade radiostationer på mellanvågsbandet.
 	Australien            & 531--1701 kHz &           9 kHz &         131 \\
 	Nord- och Sydamerika  & 530--1700 kHz &          10 kHz &         118
 \end{tabular}
+\caption{Mellanvågsbanden för rundradio.}
 \end{table}
 
 Mellanvågsbandet har liknande frekvenser i hela världen men start- och
@@ -274,6 +323,8 @@ flitigt bland annat i USA.
 
 \subsection{Kortvåg}
 \label{rundradio-frekvenser-kortvåg}
+\index{rundradio!kortvåg}
+\index{kortvåg!rundradio}
 
 Det finns ganska många kortvågsband för rundradio. En del delas med andra
 tjänster som t.ex. amatörradio och ibland skiljer sig frekvenserna åt i olika
@@ -286,17 +337,17 @@ delar.
 	 \bf [m] &        \bf [kHz] & \bf                                                                                                     \\ \hline
 	     120 &       2300--2495 & Mestadels använt i tropikerna, tidsangivelse på 2500 kHz.                                               \\
 	      90 &       3200--3400 & Tropikband, begränsad utbredning nattetid. Tidsstation i Kanada på 3330 kHz.                            \\
-	      75 &       3900--4000 & Mestadels östra halvklotet mörka timmar. Delas med amerikanska 80 m amatörradiobandet.                  \\
+	      75 &       3950--4000 & Mestadels östra halvklotet mörka timmar. Delas med amerikanska 80 m amatörradiobandet.                  \\
 	      60 &       4750--4995 & Tropikband. särskilt använt i Brasilien. Tidsreferenser använder 5000 kHz.                              \\
 	      49 &       5900--6200 & Bra åretruntband men sämre mottagning dagtid.                                                           \\
-	      41 &       7200--7450 & Mottagning varierar per region. God nattmottagning, särskilt vintertid. Delas med radioamatörer         \\
+	      41 &       7200--7450 & Mottagning varierar per region. God nattmottagning, särskilt vintertid. Delas med radioamatörer.         \\
 	      31 &       9400--9900 & Det mest använda bandet. Hyggligt året runt, bra på vintern, tidsreferenser ca 10 MHz.                  \\
 	      25 & 11\,600--12\,100 & Bättre på sommaren än på vintern samt vid ''greyline'' precis före och efter solens upp- och nedgång.   \\
 	      22 & 13\,570--13\,870 & Tidigare väl använt inom Europa och Asien                                                               \\
-	      19 & 15\,100--15\,830 & Varierande mottagning över dygnet, bäst sommartid, Tidsstationer använder 15 MHz.                       \\
+	      19 & 15\,100--15\,800 & Varierande mottagning över dygnet, bäst sommartid, Tidsstationer använder 15 MHz.                       \\
 	      16 & 17\,480--17\,900 & Dagtid bra, nattetid varierar kraftigt med årstiden, bäst på sommaren.                                  \\
 	      15 & 18\,900--19\,020 & Samma egenskaper som 16\,m. Kan bli ett DRM-band. Används ganska sällan just nu.                        \\
-	      13 & 21\,450--21\,850 & Sämre mottagning dagtid, kraftigt varierande med ryndvädret både dag och natt. Mycket likt 11\,m.       \\
+	      13 & 21\,450--21\,850 & Sämre mottagning dagtid, kraftigt varierande med rymdvädret både dag och natt. Mycket likt 11\,m.       \\
 	      11 & 25\,670--26\,100 & Sällan använt. Dagtid dåligt vid låg solcykelaktivitet men kan fullständigt briljera vid hög aktivitet. \\
 	         &                  & Nattlig aktivitet oftast mycket dålig förutom markvågsutbredningen. Ligger nära PR-radiobandet.
 \end{tabular}}
@@ -306,6 +357,10 @@ delar.
 Kortvåg saknas oftast på moderna rundradiomottagare.
 
 \subsection{VHF/UKV}
+\index{rundradio!VHF}
+\index{FM-radio}
+\index{DAB}
+\index{band II}
 
 I dag används rundradio på VHF i stort sett bara i band II (FM-radio) och i band III (DAB-radio).
 
@@ -319,7 +374,7 @@ I dag används rundradio på VHF i stort sett bara i band II (FM-radio) och i ba
 		Band IV       &      470--582 MHz & I dag refarmerat till främst landmobil radio \\
 		Band V        &      582--862 MHz & Marksänd TV
 	\end{tabular}
-	\caption{IEEE-benämningar på rundradioband}
+	\caption{Rundradiobenämningar på frekvensband}
 \end{table}
 
 Alla radiomottagare för rundradio har Band II. De som har DAB har även band
@@ -327,20 +382,28 @@ III och ibland även band IV.
 
 
 \subsection{UHF}
+\index{rundradio!UHF}
+\index{TV-band}
 
 Mycket sällan använt för rundradio.
 I föregående tabell ligger band IV och band V inom gränserna för UHF.
 
 \section{Allmänna Frekvenser HF}
+\index{allmänna frekvenser}
+\index{HF!allmänna frekvenser}
 
 \subsection{PR-bandet 27 MHz}
+\index{privatradio}
+\index{PR-bandet}
+\index{27 MHz}
+\index{privatradio!kanaler}
 
 Detta är det enda bandet som allmänheten kan använda på HF-bandet. Det delar
 många egenskaper med 31\,MHz jaktradiobandet men är ett band som är äldre och
 mer etablerat.
 
-Maximal uteffekt på bandet är 4~W RMS ERP dvs antennvinst överstigande en
-1/2-vågs dipol (0 dBd, 2.12 dBi) måste inräknas i effekten efter avdrag för
+Maximal uteffekt på bandet är 4~W RMS ERP\footnote{PTSFS 2025:1. \href{https://pts.se/contentassets/b05c8a7d01a64783aafc6a19e1b78590/ptsfs-2025-1-foreskrifter-om-undantag-fran-tillstandsplikt-for-anvandning-av-vissa-radiosandare.pdf}{Föreskriften (pdf)} och \href{https://pts.se/regelbibliotek/foreskrifter-ptsfs-20251-om-undantag-fran-tillstandsplikt-for-anvandning-av-vissa-radiosandare/}{översikt hos PTS}.} dvs antennvinst överstigande en
+1/2-vågs dipol (0 dBd, 2,15 dBi) måste inräknas i effekten efter avdrag för
 matningsförlust. Modulationsslag AM, FM och SSB (primärt används USB) är
 tillåtet på alla kanaler i dag. Traditionellt används kanal 24 för USB men i
 dag får vilken kanal som helst användas. För just SSB tillåts 12~W ERP.
@@ -382,6 +445,7 @@ frekvens såvitt jag har kunnat utröna.
 	  27,205 &      20 &                &          &         &
 \end{longtable}
 
+
 Många apparater är endast FM i dag men det finns de som också har SSB. Äldre
 apparater hade oftast AM och FM och ibland även SSB. Telegrafi körs i princip
 inte på PR-bandet, troligen för att det aldrig varit några krav på det och de
@@ -396,9 +460,12 @@ Kom ihåg att inte överskrida effektbegränsningarna bara.
 \clearpage
 
 \section{Allmänna frekvenser VHF--UHF}
+\index{allmänna frekvenser!VHF}
+\index{undantag från tillståndsplikt}
+\index{PTSFS 2025:1}
 
 Dessa frekvenser är avsedda för allmänhet eller för de specifika ända\-mål som
-anges i PTS undantagsföreskrift. Det innebär att de kan brukas för de ändamål
+anges i PTS undantagsföreskrift.\footnote{PTSFS 2025:1. \href{https://pts.se/contentassets/b05c8a7d01a64783aafc6a19e1b78590/ptsfs-2025-1-foreskrifter-om-undantag-fran-tillstandsplikt-for-anvandning-av-vissa-radiosandare.pdf}{Föreskriften (pdf)} och \href{https://pts.se/regelbibliotek/foreskrifter-ptsfs-20251-om-undantag-fran-tillstandsplikt-for-anvandning-av-vissa-radiosandare/}{översikt hos PTS}.} Det innebär att de kan brukas för de ändamål
 som anges i PTS för\-fatt\-nings\-sam\-ling\-ar och sammanställning över ej
 tillståndspliktiga frekvenser. Observera att du är skyldig att själv
 kontrollera bestämmelserna innan en frekvens brukas.
@@ -406,19 +473,20 @@ kontrollera bestämmelserna innan en frekvens brukas.
 Effekten i tabellen är utstrålad effekt PEP om inte annat anges.
 
 \subsection{Jaktfrekvenser 31 MHz}
+\index{jakt!radio}
+\index{31 MHz}
+\index{jaktfrekvens}
 % Frekvenser uppdaterade 250428
 
 Frekvenserna på detta band var tidigare till för enbart jakt. I dag är de
 öppna för övrig landmobil trafik och kan nyttjas till fritidskommunikation av
 annat slag.
 
-Högsta effekt är 5\,W och maximal sändningscykel är 10\% vilket betyder att
+Högsta effekt är 5\,W\footnote{PTSFS 2025:1. \href{https://pts.se/contentassets/b05c8a7d01a64783aafc6a19e1b78590/ptsfs-2025-1-foreskrifter-om-undantag-fran-tillstandsplikt-for-anvandning-av-vissa-radiosandare.pdf}{Föreskriften (pdf)} och \href{https://pts.se/regelbibliotek/foreskrifter-ptsfs-20251-om-undantag-fran-tillstandsplikt-for-anvandning-av-vissa-radiosandare/}{översikt hos PTS}.} och maximal sändningscykel är 10\% vilket betyder att
 under en timme får man sända maximalt 6 minuter.
 
-I oktober 2012 utökades de gamla jaktkanalerna med ett antal nya kanaler
-vilket skedde i oktober 2012. De har ingen officiell kanalnumrering eller
-egentlig benämning men jag har valt att numrera upp dem efter de traditionella
-numren med början på 25.
+
+I oktober 2012 utökades de gamla jaktkanalerna med ett antal nya kanaler. De har ingen officiell kanalnumrering eller egentlig benämning men jag har valt att numrera upp dem efter de traditionella numren med början på 25.
 
 Kanal 24 har dock tidigare haft en frekvens som inte längre är i bruk, så det
 vore förvirrande att använda den -- den saknas därför i listan. Nya kanaler är
@@ -455,6 +523,9 @@ efter frekvens. Detta gör att listan blir en smula oordnad.
 
 \subsection{Åkeribandet 69 MHz}
 \label{69-MHz}
+\index{åkeriradio}
+\index{69 MHz}
+\index{PMR!69 MHz}
 
 Sedan några år tillbaka finns nu ett nytt band som kan användas för privat
 landmobil radio (PMR). Bandet kallas allmänt för 69\,MHz-bandet och har blivit
@@ -479,7 +550,7 @@ störd, däremot syns det ju på S-metern om man har störningar. Bandet lider
 något av störningar i urbana miljöer men på landsbygden brukar det vara tyst
 och fint.
 
-Användningen av bandet regleras i PTS föreskrift Undantag från Tillståndsplikt
+Användningen av bandet regleras i PTS föreskrift Undantag från Tillståndsplikt\footnote{PTSFS 2025:1. \href{https://pts.se/contentassets/b05c8a7d01a64783aafc6a19e1b78590/ptsfs-2025-1-foreskrifter-om-undantag-fran-tillstandsplikt-for-anvandning-av-vissa-radiosandare.pdf}{Föreskriften (pdf)} och \href{https://pts.se/regelbibliotek/foreskrifter-ptsfs-20251-om-undantag-fran-tillstandsplikt-for-anvandning-av-vissa-radiosandare/}{översikt hos PTS}.}
 och innebär att man får använda max 25\,W ERP (dvs för en dipolantenn), max
 10\% sändningscykel (dvs 6 min/timme), en kanalbredd om 25\,kHz och det finns
 8 stycken kanaler upplåtna för landmobil radio. I strikt mening är inte
@@ -501,11 +572,16 @@ inom Västra Götaland och Hallands län.
 	        8 &      69,1875 & Anv. som anropskanal
 \end{tabular}
 \caption{Frekvenser 69 MHz}
+
 \end{table}
 
 \subsection{Jakt och jordbruksfrekvenser 155 MHz}
 \label{155-MHz}
+\index{jakt!155 MHz}
+\index{jordbruk!radio}
+\index{155 MHz}
 
+\label{jakt-territorialvatten}
 Observera att kanalnumren som är traditionella och frekvenserna inte
 kommer helt i ordning. Fyra kanaler är markerade med $^R$ och har
 särskilda restriktioner på svenskt innanvatten och territorialvatten.
@@ -532,14 +608,17 @@ särskilda restriktioner på svenskt innanvatten och territorialvatten.
 	\item[$^R$] Dessa kanaler \textit{får ej användas} på svenskt
           territorialvatten eller svenskt inre vatten. Se
           \href{https://pts.se/globalassets/startpage/dokument/legala-dokument/foreskrifter/radio/beslutade_ptsfs-2018-3-undantagsforeskrifter.pdf}{PTSFS2018:3}
-          för mer information.
+          för mer information.\footnote{PTSFS 2025:1. \href{https://pts.se/contentassets/b05c8a7d01a64783aafc6a19e1b78590/ptsfs-2025-1-foreskrifter-om-undantag-fran-tillstandsplikt-for-anvandning-av-vissa-radiosandare.pdf}{Föreskriften (pdf)} och \href{https://pts.se/regelbibliotek/foreskrifter-ptsfs-20251-om-undantag-fran-tillstandsplikt-for-anvandning-av-vissa-radiosandare/}{översikt hos PTS}.}
 \end{itemize}
 \normalsize
 
 \subsection{Öppna PMR-bandet på 446 MHz}
 \label{446-MHz}
+\index{PMR446}
+\index{446 MHz}
+\index{PMR}
 I nya författningssamlingen står det uttryckligen att
-repeateranvändning är förbjuden. De exakta kanalerna har också inte
+repeateranvändning är förbjuden.\footnote{PTSFS 2025:1. \href{https://pts.se/contentassets/b05c8a7d01a64783aafc6a19e1b78590/ptsfs-2025-1-foreskrifter-om-undantag-fran-tillstandsplikt-for-anvandning-av-vissa-radiosandare.pdf}{Föreskriften (pdf)} och \href{https://pts.se/regelbibliotek/foreskrifter-ptsfs-20251-om-undantag-fran-tillstandsplikt-for-anvandning-av-vissa-radiosandare/}{översikt hos PTS}.} De exakta kanalerna har också inte
 heller bestämts utan bandet är upplåtet
 446,0--446,2\,MHz. Traditionellt används nedanstående kanaler. Max
 effekt är 500\,mW och antennen får ej vara av löstagbar
@@ -551,7 +630,7 @@ rekommendationen är att använda K1--K8 för analogt och K9--K16 för
 digitalt eftersom äldre apparater inte kan gå på de nya kanalerna
 medan alla digitala kan det.
 
-Vi vissa numreringar numreras de digitala kanalerna med start på
+Vid vissa numreringar numreras de digitala kanalerna med start på
 kanalnummer 1 på K9. I listan står de som D1--D8 där D står för
 digitalt.
 
@@ -580,6 +659,10 @@ användas för att inte störa närliggande kanaler. Kanalrastret är
 \label{444-MHz}
 \label{KDR}
 \label{SRBR}
+\index{kortdistansradio}
+\index{SRBR}
+\index{KDR}
+\index{444 MHz}
 
 Kallas även SRBR för {\it Short Range Business Radio}.  Den traditionella
 frekvenslistan ser ut som följer. En ny variant med frekvenser för 12,5\,kHz
@@ -602,19 +685,17 @@ samt 6,25\,kHz kanaler finns också ute nu och kan ses i tabell
 \caption{Frekvenser för SRBR}
 \end{table}
 
-SRBR är ett ej tillståndspliktigt frekvenssegment som används för
+SRBR är ett ej tillståndspliktigt frekvenssegment\footnote{PTSFS 2025:1. \href{https://pts.se/contentassets/b05c8a7d01a64783aafc6a19e1b78590/ptsfs-2025-1-foreskrifter-om-undantag-fran-tillstandsplikt-for-anvandning-av-vissa-radiosandare.pdf}{Föreskriften (pdf)} och \href{https://pts.se/regelbibliotek/foreskrifter-ptsfs-20251-om-undantag-fran-tillstandsplikt-for-anvandning-av-vissa-radiosandare/}{översikt hos PTS}.} som används för
 yrkesmässig radiotrafik.
 
 Rekommendationen är att man skall använda CTCSS eller motsvarande för
 att undvika störa och bli störd av andra stationer som delar
 frekvenserna.
 
-Från PTSFS2018:3 så har bandet fått nya bärvågsfrekvenser och det har
+Från PTSFS2018:3 så har bandet fått nya bärvågsfrekvenser\footnote{PTSFS 2025:1. \href{https://pts.se/contentassets/b05c8a7d01a64783aafc6a19e1b78590/ptsfs-2025-1-foreskrifter-om-undantag-fran-tillstandsplikt-for-anvandning-av-vissa-radiosandare.pdf}{Föreskriften (pdf)} och \href{https://pts.se/regelbibliotek/foreskrifter-ptsfs-20251-om-undantag-fran-tillstandsplikt-for-anvandning-av-vissa-radiosandare/}{översikt hos PTS}.} och det har
 blivit öppet för att köra med 25, 12,5 eller 6,25\,kHz
 Kanalraster. Denna frekvenstabell blir lite mer komplicerad.
 
-% Please add the following required packages to your document preamble:
-% \usepackage{multirow}
 \begin{table}[H]
 	\centering
 	\begin{tabular}{|l|l|l|l|l|l|}
@@ -632,10 +713,10 @@ Kanalraster. Denna frekvenstabell blir lite mer komplicerad.
 		                                               &                                                 & 444,671875                      & \multicolumn{1}{l|}{}                         & \multicolumn{1}{l|}{}                           & \multicolumn{1}{l|}{444,921875} \\ \cline{2-3}\cline{5-6}
 		                                               & \multirow{2}{*}{444,68125}                      & 444,678125                      & \multicolumn{1}{l|}{}                         & \multicolumn{1}{l|}{\multirow{2}{*}{444,93125}} & \multicolumn{1}{l|}{444,928125} \\ \cline{3-3}\cline{6-6}
 		                                               &                                                 & 444,684375                      & \multicolumn{1}{l|}{}                         & \multicolumn{1}{l|}{}                           & \multicolumn{1}{l|}{444,934375} \\ \hline
-		\multirow{4}{*}{444,800}                       & \multirow{2}{*}{444,79375}                      & 444,790625                      & \multicolumn{1}{l|}{\multirow{4}{*}{444,975}} & \multicolumn{1}{l|}{\multirow{2}{*}{444,91875}} & \multicolumn{1}{l|}{444,915625} \\ \cline{3-3}\cline{6-6}
-		                                               &                                                 & 444,796875                      & \multicolumn{1}{l|}{}                         & \multicolumn{1}{l|}{}                           & \multicolumn{1}{l|}{444,921875} \\ \cline{2-3}\cline{5-6}
-		                                               & \multirow{2}{*}{444,80625}                      & 444,803125                      & \multicolumn{1}{l|}{}                         & \multicolumn{1}{l|}{\multirow{2}{*}{444,93125}} & \multicolumn{1}{l|}{444,928125} \\ \cline{3-3}\cline{6-6}
-		                                               &                                                 & 444,809375                      & \multicolumn{1}{l|}{}                         & \multicolumn{1}{l|}{}                           & \multicolumn{1}{l|}{444,934375} \\ \hline
+		\multirow{4}{*}{444,800}                       & \multirow{2}{*}{444,79375}                      & 444,790625                      & \multicolumn{1}{l|}{\multirow{4}{*}{444,975}} & \multicolumn{1}{l|}{\multirow{2}{*}{444,96875}} & \multicolumn{1}{l|}{444,965625} \\ \cline{3-3}\cline{6-6}
+		                                               &                                                 & 444,796875                      & \multicolumn{1}{l|}{}                         & \multicolumn{1}{l|}{}                           & \multicolumn{1}{l|}{444,971875} \\ \cline{2-3}\cline{5-6}
+		                                               & \multirow{2}{*}{444,80625}                      & 444,803125                      & \multicolumn{1}{l|}{}                         & \multicolumn{1}{l|}{\multirow{2}{*}{444,98125}} & \multicolumn{1}{l|}{444,978125} \\ \cline{3-3}\cline{6-6}
+		                                               &                                                 & 444,809375                      & \multicolumn{1}{l|}{}                         & \multicolumn{1}{l|}{}                           & \multicolumn{1}{l|}{444,984375} \\ \hline
 		\multirow{4}{*}{444,825}                       & \multirow{2}{*}{444,81875}                      & 444,815625                      & \multicolumn{3}{l}{\multirow{4}{*}{}}                                                                                             \\ \cline{3-3}
 		                                               &                                                 & 444,821875                      & \multicolumn{3}{l}{}                                                                                                              \\ \cline{2-3}
 		                                               & \multirow{2}{*}{444,83125}                      & 444,828125                      & \multicolumn{3}{l}{}                                                                                                              \\ \cline{3-3}
@@ -646,14 +727,18 @@ Kanalraster. Denna frekvenstabell blir lite mer komplicerad.
 \end{table}
 
 \section{Marina VHF-frekvenser (SRC)}
+\index{marinradio}
+\index{VHF!marin}
+\index{SRC}
+\index{båtradio}
 
 För användning av marin VHF krävs tillstånd efter att man genomgått en kurs och
 klarat en examinering för ett kompetensbevis. All tillståndshantering sker via
-PTS hemsida. SRC betyder \textit{short range communication} till skillnad från
+PTS hemsida.\footnote{PTS, \href{https://pts.se/tillstand-och-anmalan/radio/batradio-vhf/}{båtradio VHF}. Kanalplanen står i ITU, \href{https://search.itu.int/history/HistoryDigitalCollectionDocLibrary/1.49.48.en.102.pdf}{Radio Regulations 2024, bilagorna (pdf)}, Appendix 18.} SRC betyder \textit{short range communication} till skillnad från
 marin HF/MF som benämns som LRC, \textit{long range communication}.
 
 För att ta provet kan man kontakta NFB, nämnden för båtlivsutbildning. De har
-kurser och digital examinering för kompetensbeviset.
+kurser och digital examinering för kompetensbeviset.\footnote{Nämnden för båtlivsutbildning, \href{https://batlivsutbildning.se/product/src-intyg/}{SRC-intyg}.}
 
 På de marina frekvenserna använder man det internationella (ITU)
 bokstaveringsalfabetet oavsett vilket språk man sedan kommunicerar på. Det
@@ -667,13 +752,21 @@ navigationsvarningar och annan information t.ex. säkerhetsvarningar som är
 viktiga för sjöfarten.
 
 \subsection{Kanalerna 75 och 76}
+\index{kanal 75}
+\index{kanal 76}
+\index{AIS!kanal 75 och 76}
 
-Dessa två kanaler används även för AIS och talad trafik bör undvikas på dem, de
-ligger också frekvensmässigt nära kanal 16 och överhörning är en risk särskilt
-vid högre sändareffekter. Därför är rekommendationen att inte sända med mer än
-1\,W på dessa frekvenser när man sänder telefoni.
+Dessa två kanaler används som skyddskanaler till kanal 16 och talad trafik 
+bör undvikas på dem. De ligger frekvensmässigt nära kanal 16 och överhörning 
+är en risk särskilt vid högre sändareffekter. 
+Därför är rekommendationen att inte sända med mer än 1\,W på dessa frekvenser 
+när man sänder telefoni.\footnote{ITU, \href{https://search.itu.int/history/HistoryDigitalCollectionDocLibrary/1.49.48.en.102.pdf}{Radio Regulations 2024, bilagorna (pdf)}, Appendix 18, noterna n och s. Utom AIS ska användningen vara navigationsanknuten och effekten högst 1 W. Kanalerna används också för långräckvidds-AIS, meddelande 27. Stockholm Radio, \href{https://stockholmradio.se/frekvenstabeller/}{frekvenstabeller}.}
 
 \subsection{Kanalnummer och frekvens marina VHF-kanaler}
+\index{marinkanel}
+\index{kanal 16}
+\index{DSC}
+\index{marinradio!kanaler}
 
 \begin{longtable}{rrr|rrr}
 \caption{Marin VHF, frekvenslista} \\
@@ -694,9 +787,9 @@ vid högre sändareffekter. Därför är rekommendationen att inte sända med me
 12  & 156,600 &               & 71  & 156,575 &         \\
 13  & 156,650 &               & 72  & 156,625 &         \\
 14  & 156,700 &               & 73  & 156,675 &         \\
-15  & 156,750 &               & 74  & 156,725 &         \\
+15  & 156,750 & Max 1 W       & 74  & 156,725 &         \\
 16  & 156,800 & \bf Anrop/Nöd & 75  & 156,775 &         \\
-17  & 156,850 &               & 76  & 156,825 &         \\
+17  & 156,850 & Max 1 W       & 76  & 156,825 &         \\
 18  & 156,900 & 161,500       & 77  & 156,875 &         \\
 19  & 156,950 & 161,550       & 78  & 156,925 & 161,525 \\
 20  & 157,000 & 161,600       & 79  & 156,975 & 161,575 \\
@@ -716,7 +809,7 @@ L2  & 155,525 & Leisure       & F2  & 155,775 & Fishing \\
 
 \end{longtable}
 
-I tabellen listas de kanaler som gäller i svenska farvatten. Andra
+I tabellen listas de kanaler som gäller i svenska farvatten.\footnote{ITU, \href{https://search.itu.int/history/HistoryDigitalCollectionDocLibrary/1.49.48.en.102.pdf}{Radio Regulations 2024, bilagorna (pdf)}, Appendix 18, och rekommendation ITU-R M.1084-5. \href{https://www.itu.int/dms_pubrec/itu-r/rec/m/R-REC-M.1084-5-201203-I!!PDF-E.pdf}{M.1084-5 (pdf)}. Svenska trafikkanaler: Stockholm Radio, \href{https://stockholmradio.se/frekvenstabeller/}{frekvenstabeller}.} Andra
 länder kan ha andra kanaler eller för olika ändamål. Det krävs en
 särskild licens från PTS för att få nyttja dessa frekvenser och
 radiooperatören skall ha ett SRC-certifikat (Short Range
@@ -724,7 +817,8 @@ Communication).
 
 Anropskanal och nödkanal är kanal 16.
 
-Vid duplextrafik är skiftet -4,6\,MHz.
+Vid duplextrafik är skiftet -4,6\,MHz. Kuststastionen sänder 4,6 MHz över den frekvens
+som skeppet sänder med.
 
 I tabellen är kanaler som saknar kustfrekvens alltså
 simplexkanaler. DSC står för ''Digital Selective Call'' ett sätt att
@@ -740,6 +834,8 @@ frekvenserna F1--F3 osv är avsedda för yrkesfiske. L1 och L2 delas med
 kanal 3 och 4 på jaktradion vilket kan vara bra att känna till.
 
 \subsection{Förändringar i kanaltilldelningen}
+\index{VDES!kanaler}
+\index{marinradio!kanaländring}
 
 Det finns ett nytt system i drift som kallas VDES som står för VHF Data Exchange
 System och är nästa generation av det marina kommunikationssystemet AIS
@@ -754,7 +850,7 @@ dessa är kanalerna 24--26 samt kanalerna 84--86. Detta har medfört ett antal
 uppdatera frekvenstabellerna. Förändringarna gjordes successivt under 2022 utmed
 sveriges kuster och inre territorialvatten.
 
-Dessa kanaler är markerade med asterisk (*) i tabellen.
+Dessa kanaler är markerade med asterisk (*) i tabellen.\footnote{ITU, \href{https://search.itu.int/history/HistoryDigitalCollectionDocLibrary/1.49.48.en.102.pdf}{Radio Regulations 2024, bilagorna (pdf)}, Appendix 18, not w, om VDES på kanalerna 24--26 och 84--86. Stockholm Radio, \href{https://stockholmradio.se/frekvenstabeller/}{frekvenstabeller}.}
 
 \begin{longtable}{rrrrr}
 \caption{Splittade duplexkanaler} \\
@@ -771,6 +867,8 @@ Dessa kanaler är markerade med asterisk (*) i tabellen.
 \end{longtable}
 
 \subsection{Transponderkanaler}
+\index{AIS}
+\index{transponder!AIS}
 
 \begin{table}[h]
 \centering
@@ -779,17 +877,22 @@ Dessa kanaler är markerade med asterisk (*) i tabellen.
 	AIS1           &        161,975 & Digital trafik, transponder \\
 	AIS2           &        162,025 & Digital trafik, transponder
 \end{tabular}
-\caption{AIS-frekvenser marin}
+\caption[AIS-frekvenser marin]{AIS-frekvenser marin\protect\footnotemark}
 \end{table}
+\footnotetext{Rekommendation ITU-R M.1371-6. \href{https://www.itu.int/dms_pubrec/itu-r/rec/m/R-REC-M.1371-6-202602-I!!PDF-E.pdf}{M.1371-6 (pdf)}.}
 
 \subsection{Stockholm radio}
+\index{Stockholm Radio}
+\index{kustradio}
+\index{radiohorisont}
 % Frekvenser kontrollerade 250428
-% Ett antal felaktigheter fixade
 
-Radiohorisonten är beräknad i nautiska mil, skeppet lägger till sin egen
+Radiohorisonten är beräknad i nautiska mil, skeppet lägger till sin egen\footnote{Stockholm Radio, \href{https://stockholmradio.se/frekvenstabeller/}{frekvenstabeller}. Sjöfartsverket, \href{https://www.sjofartsverket.se/sv/tjanster/transporter-och-farleder2/bygg-och-teknik/svensk-kustradio/}{svensk kustradio}.}
 radiohorisont för att bestämma om det går att nå kuststationen eller ej.
 
 \subsubsection{Ostkusten}
+\index{Stockholm Radio!ostkusten}
+\index{kustradio!ostkusten}
 
 \begin{table}[H]
 \centering
@@ -817,6 +920,8 @@ Karlshamn      & 62 & 48 & Kivik         & 21 & 39\\
 *) Sänder ej väder, varningar eller andra listor
 
 \subsubsection{Västkusten}
+\index{Stockholm Radio!västkusten}
+\index{kustradio!västkusten}
 
 \begin{table}[H]
 \centering
@@ -834,6 +939,8 @@ Helsingborg & 60 & 28 & Malmö      & 65 & 25 \\
 \end{table}
 
 \subsubsection{Insjöarna}
+\index{Stockholm Radio!insjöarna}
+\index{kustradio!insjöarna}
 
 \begin{table}[H]
 \centering
@@ -851,15 +958,20 @@ Motala    & 62 & 47 & Hjälmaren     & $\dagger$  &    \\
 
 $\dagger$) Hjälmaren är permanent tagen ur drift.
 
-
 \subsection{VDES}
+\index{VDES}
+\index{VHF Data Exchange System}
 
-VHF Data Exchange System är nästa generations system efter AIS. Det är ett
+VHF Data Exchange System är nästa generations system efter AIS.\footnote{IALA, \href{https://www.iala.int/technical/connectivity/vdes-vhf-data-exchange-system/}{VDES}. Tekniska egenskaper: rekommendation ITU-R M.2092-2, \href{https://www.itu.int/dms_pubrec/itu-r/rec/m/R-REC-M.2092-2-202602-I!!PDF-E.pdf}{M.2092-2 (pdf)}.} Det är ett
 digital system för kommunikation i det maritima VHF-bandet som gör det
 möjligt att skicka betydligt mer data mellan fartyg, kuststationer och
 även via satellit.
 
 \subsubsection{Beståndsdelar}
+\index{VDES!beståndsdelar}
+\index{ASM}
+\index{VDE-TER}
+\index{VDE-SAT}
 
 \begin{itemize}
 \item AIS -- den vanliga automatiska identifieringssystemet som också
@@ -871,12 +983,14 @@ möjligt att skicka betydligt mer data mellan fartyg, kuststationer och
   AIS-kanalerna för att fler fartyg ska kunna positionera sig oftare.
 \item VDE-TER -- VHF Data Exchange terrestrial -- den snabbare
   datalänken mellan fartyg och land samt mellan fartyg. Här används de
-  kanaler som tidigare var kanalnummer 24--26 samt 84--85.
-\item CTE-SAT -- samma typ av datautbyte men via satellit, vilket ger
+  kanaler som tidigare var kanalnummer 24--26 samt 84--86.
+\item VDE-SAT -- samma typ av datautbyte men via satellit, vilket ger
   god täckning även utanför kustradions räckvidd.
 \end{itemize}
 
 \subsubsection{Funktion}
+\index{VDES!funktion}
+\index{TDMA}
 
 Systemet använder sig av TDMA (time divition multiple access) dvs man
 har tidluckor där olika fartyug kan sända i, precis som AIS men här är
@@ -884,7 +998,7 @@ tidluckorna kortare. Skillnaden mot AIS är bland annat:
 
 \begin{itemize}
   \item mer avancerad modulation bland annat $\pi$/4-QPSK, 8PSK och
-    16QAM i stället för GSMK som AIS använder sig av
+    16QAM i stället för GMSK som AIS använder sig av
   \item kanalerna kan slås samman till bredare kanaler och ligger
     därför som de ligger, det innebär man kan ta i anspråk 25--150 kHz
     kanalbandbredd beroende på vad som behövs och detta ger förstås
@@ -903,10 +1017,14 @@ med på ett hörn med den svenskbygda YMIR-1 som skjöts upp i november
 2023.
 
 \section{Marina MF/HF-frekvenser (LRC)}
+\index{LRC}
+\index{marinradio!MF}
+\index{marinradio!HF}
+\index{gränsvåg}
 
 Tillträde till marina banden på MF och HF kräver ett godkänt kompetensprov och
-licens från PTS. LRC {\textit long range communication} inkluderar även marin
-VHF, dvs SRC.
+licens från PTS.\footnote{PTS, \href{https://pts.se/tillstand-och-anmalan/radio/maritim-radio/}{maritim radio}.} 
+LRC {\textit long range communication} inkluderar även marin VHF, dvs SRC.
 
 På de marina frekvenserna använder man det internationella (ITU)
 bokstaveringsalfabetet oavsett vilket språk man sedan kommunicerar på. Det
@@ -922,14 +1040,16 @@ används som den var en gång i tiden. Nedan listas de frekvenser som
 används i Sverige.
 
 \subsection{Svenska MF-kanaler}
+\index{MF!marina kanaler}
+\index{gränsvåg!kanaler}
+\index{Stockholm Radio!MF}
 
 Eftersom trafiken på gränsvåg och HF minskat kraftigt har man inte längre
-passning annat än efter överenskommelse på dessa kanaler från Stockholm radio.
+passning annat än efter överenskommelse på dessa kanaler från Stockholm radio.\footnote{Stockholm Radio, \href{https://stockholmradio.se/gransvag-mf/}{gränsvåg MF}.}
 
 \begin{longtable}{llrr}
 \textbf{Kanal} & \textbf{Placering} & \textbf{Skepp} & \textbf{Kust}  \\ \hline
 \endhead
-
 MF1 & Gotland       & 2\,099 & 1\,674 \\
 MF2 & ---           & ---  & ---   \\
 MF3 & Gislövshammar & 2\,060 & 1\,797  \\
@@ -938,7 +1058,10 @@ MF5 & Bjuröklubb    & 2\,123 & 1\,779  \\
 MF6 & Grimeton      & 2\,135 & 1\,710
 \end{longtable}
 
-\subsection{Nödfrekvenser}
+\subsection[Nödfrekvenser]{Nödfrekvenser\protect\footnotemark}
+\index{nödfrekvens}
+\index{GMDSS}
+\index{2182 kHz}
 
 \begin{longtable}{lrr}
 \textbf{Band} & \textbf{Frekvens} & \textbf{DSC Frekvens}\\ \hline \endhead
@@ -948,10 +1071,14 @@ HF4  & 4 125  & 4 207.5  \\
 HF6  & 6 215  & 6 312.0  \\
 HF8  & 8 291  & 8 414.5  \\
 HF12 & 12 290 & 12 577.0 \\
-HF16 & 16 429 & 16 804.5 \\
+HF16 & 16 420 & 16 804.5 \\
 \end{longtable}
+\footnotetext{IMO, MSC.1/Circ.1656, GMDSS-nödfrekvenser. \href{https://wwwcdn.imo.org/localresources/en/OurWork/Safety/Documents/Documents\%20relevant\%20to\%20SAR/MSC.1-Circ.1656.pdf}{MSC.1/Circ.1656 (pdf)}. ITU, \href{https://search.itu.int/history/HistoryDigitalCollectionDocLibrary/1.49.48.en.102.pdf}{Radio Regulations 2024, bilagorna (pdf)}, Appendix 15.}
 
-\subsection{Primära HF skepp-till-skepp}
+\subsection[Primära HF skepp-till-skepp]{Primära HF skepp-till-skepp\protect\footnotemark}
+\index{skepp-till-skepp}
+\index{marinradio!skepp-till-skepp}
+\footnotetext{ITU, \href{https://search.itu.int/history/HistoryDigitalCollectionDocLibrary/1.49.48.en.102.pdf}{Radio Regulations 2024, bilagorna (pdf)}, Appendix 17, simplexfrekvenser för skepp-till-skepp.}
 
 \begin{longtable}{lrrrrrrrr}
 \textbf{Kanal} & \textbf{HF4} & \textbf{HF6} & \textbf{HF8} &
@@ -969,16 +1096,16 @@ F &       &       &       &        & 16 543 & 18 840 & 22 174 & 25 115 \\
 G &       &       &       &        & 16 546 & 18 843 & 22 177 & 25 118 \\
 \end{longtable}
 
-
-
 \newpage
 
 \section{Flyg VHF}
-
+\index{flygradio}
+\index{flyg!VHF}
+\index{AM!flygradio}
 Flygets VHF använder amplitudmodulation AM och har lite olika
 bandbredd beroende på vilken tillämpning man har och vilket syfte
 kanalen har. Det förekommer alltså både 25~kHz, 12,5~kHz samt 8,33~kHz
-som kanske är lite udda men det är när man delat en 25~kHz kanal i 3.
+som kanske är lite udda men det är när man delat en 25~kHz kanal i 3.\footnote{LFV, IAIP. Aktuell utgåva vid kontrollen var AIRAC AIP AMDT 7/2026, gällande från 26 november 2026. \href{https://aro.lfv.se/Editorial/View/IAIP/}{IAIP}.}
 
 Användningen av AM är egentligen av två skäl, dels av historiska skäl
 eftersom flygradion är en av de äldsta tillämpningarna av
@@ -1113,9 +1240,12 @@ säkerheten.
 
 
 \section{Flyg HF}
+\index{flyg!HF}
+\index{VOLMET}
+\index{MWARA}
 
 Även kortvåg används för flyget och här är några exempel, det finns
-dock fler frekvenser än dessa som är i bruk.
+dock fler frekvenser än dessa som är i bruk.\footnote{ICAO, NAT Doc 003, version 4.1.1, januari 2026. Shannon VOLMET: 3413, 5505, 8957 och 13264 kHz. \href{https://www.icao.int/sites/default/files/EURNAT/Documents/EUR\%20and\%20Nat\%20Docs/NAT\%20Documents/NAT\%20Documents/NAT\%20Doc\%20003/NAT-Doc-003-HF-Guidance-EN-Edition-4.1-Amd-1.pdf}{NAT Doc 003 (pdf)}. ITU, \href{https://www.itu.int/net/ITU-R/terrestrial/docs/fixedmobile/fxm-ap27.pdf}{Appendix 27 (pdf)}.}
 
 HN = natt, HJ = dagtid, H24 alltid. Primära frekvenser markerade med *.
 
@@ -1126,15 +1256,16 @@ HN = natt, HJ = dagtid, H24 alltid. Primära frekvenser markerade med *.
 \small
 \begin{tabular}{@{}llll@{}}
 \hline
-\textbf{Station} & \textbf{HN} & \textbf{H24} & \textbf{HJ} \\
+\textbf{Station} & \textbf{HN (kHz)} & \textbf{H24 (kHz)} & \textbf{HJ (kHz)} \\
 \hline
 Shannon VOLMET
   & 3413 & 5505, 8957 & 13264 \\
-New York / Gander VOLMET
-  & 3485 & 6604, 10051 & 13270 \\
 \hline
 \end{tabular}
 \end{table}
+
+Gander VOLMET på 3485, 6604, 10051 och 13\,270\,kHz lades ned 12 juni 2025.\footnote{NAV CANADA, \href{https://www.navcanada.ca/en/flight-planning/service-notices/2025-06-12-gander.aspx}{meddelande 12 juni 2025}. ICAO, NAT Doc 003, version 4.1.1.}
+USA anger att man inte sänder HF-VOLMET. Väder till flygplan i luften går i stället via D-VOLMET och CPDLC.\footnote{FAA AIP, skillnader mot ICAO Annex 3. \href{https://www.faa.gov/air_traffic/publications/media/AIP_Basic_w_Amd_1_dtd_7-9-26.pdf}{AIP (pdf)}.}
 
 
 \begin{table}[H]
@@ -1185,6 +1316,9 @@ Exakt passning styrs av Shanwick/Gander efter utbredning, inte av fasta stjärnm
 
 
 \subsection{Stockholm Radio HF flygfrekvenser}
+\index{Stockholm Radio!flyg}
+\index{STORADIO}
+\index{flyg!HF-frekvenser}
 
 \begin{longtable}{rcll}
   \textbf{Frekv. [kHz]} &
@@ -1200,18 +1334,24 @@ Exakt passning styrs av Shanwick/Gander efter utbredning, inte av fasta stjärnm
 13342 & USB & H24     & Medellång/lång räckvidd             \\
 17916 & USB & H24/Dag & Lång räckvidd                       \\
 23210 & USB & Dag     & Mycket lång räckvidd                \\
-  \caption{Stockholm Radio (STORADIO) HF-frekvenser}                                   \\
+  \caption[Stockholm Radio (STORADIO) HF-frekvenser]{Stockholm Radio (STORADIO) HF-frekvenser\protect\footnotemark}         \\
 \end{longtable}
+\footnotetext{STORADIO, \href{https://storadio.aero/propagation/}{frekvenser och prognoser}.}
 
 
 \section{Amatörradiofrekvenser LF--HF}
+\index{amatörradio!HF}
+\index{bandplan!HF}
+\index{amatörradiofrekvens}
 
-Alla frekvenser i kHz, bandbredder i Hz.
+Alla frekvenser i kHz, bandbredder i Hz.\footnote{IARU Region 1, HF-bandplan gällande från 16 oktober 2020. \href{https://www.iaru-r1.org/wp-content/uploads/2021/06/hf_r1_bandplan.pdf}{HF-bandplan (pdf)}. SSA, \href{https://www.ssa.se/ssa/dokument/bandplaner/}{HF-bandplaner}. Effektgränser: PTSFS 2025:1.}
 
 \input{tab/bandplaner-amator-hf}
 
-
 \section{Amatörradiofrekvenser VHF och uppåt}
+\index{amatörradio!VHF}
+\index{bandplan!VHF}
+\index{IARU!bandplan}
 
 I denna skrift försöker vi omfatta de viktigaste VHF och UHF-banden
 för amatörradio vilket inkluderar 6\,m-bandet, 2\,m-bandet,
@@ -1219,9 +1359,11 @@ för amatörradio vilket inkluderar 6\,m-bandet, 2\,m-bandet,
 
 Följande bandplaner gäller amatörradio och bygger på både nationella och
 internationella överenskommelse via olika amatörradioföreningar (i Sverige
-representerade av SSA) samt delar av IARU mm.
+representerade av SSA) samt delar av IARU mm.\footnote{IARU Region 1, VHF-handbok V10.03, februari 2026. \href{https://www.iaru-r1.org/wp-content/uploads/2026/02/VHF_Handbook_V10_03_final.pdf}{VHF-handbok (pdf)}. SSA, \href{https://www.ssa.se/ssa/dokument/bandplaner-vhf-shf/}{bandplaner VHF--SHF}.}
 
 \subsection{Kanalnumrering VHF/UHF}
+\index{kanalnumrering}
+\index{amatörradio!kanalnummer}
 
 Denna typ av kanalnumrering är överenskommen inom IARU region 1 för
 6\,m, 2\,m och 70\,cm banden på
@@ -1239,12 +1381,12 @@ mobilstationen lyssnar på. Exempel: RV48.
 \centering
 \begin{tabular}{crrlll}
 	\textbf{Band} & \textbf{Startfrekvens} & \textbf{Kanalraster} & \textbf{Duplex} & \textbf{Första kanal} & \textbf{Beräknas}    \\ \hline
-	    6\,m      &            51.000\,MHz &            10.0\,kHz & -100\,kHz       & F00                   & $f=51+k\cdot0.01$    \\
-	              &                        &                      &                 &                       & $k=(f-51)/0,01$      \\ \hline
-	    2\,m      &           145.000\,MHz &            12.5\,kHz & -600\,kHz       & V00                   & $f=145+k\cdot0.0125$ \\
+	    6\,m      &            51.000\,MHz &            10.0\,kHz & -600\,kHz       & F00                   & $f=51+k\cdot0,06$    \\
+	              &                        &                      &                 &                       & $k=(f-51)/0,06$      \\ \hline
+	    2\,m      &           145.000\,MHz &            12.5\,kHz & -600\,kHz       & V00                   & $f=145+k\cdot0,0125$ \\
 	              &                        &                      &                 &                       & $k=(f-145)/0,0125$   \\ \hline
-	   70\,cm     &           430.000\,MHz &            12.5\,kHz & -2000\,kHz      & U000                  & $f=430+k\cdot0.0125$ \\
-	                                       &                      &                 &                       & $k=(f-430)/0,0125$   \\ \hline
+	   70\,cm     &           430.000\,MHz &            12.5\,kHz & -2000\,kHz      & U000                  & $f=430+k\cdot0,0125$ \\
+	              &                        &                      &                 &                       & $k=(f-430)/0,0125$   \\ \hline
 \end{tabular}
 \caption{Kanalnumrering amatörradion VHF/UHF}
 \end{table}
@@ -1268,6 +1410,8 @@ bandplanen i IARU region 1.
 mot. Maila mig på anders@sikvall.se om du har korrekt information.}
 
 \subsection{Införande av 12,5 kHz kanalavstånd}
+\index{kanalavstånd}
+\index{12,5 kHz}
 
 För ett antal år sedan beslutade man sig att gå mot ett smalare kanalraster på
 VHF och UHF och införde härmed kanalavstånd på 12,5~kHz i bandplanerna.
@@ -1283,7 +1427,7 @@ för respektive 12,5~kHz steg och 10~kHz för kortvåg.
 	\bf Kod & \bf Basfrekvens & \bf Kanalavstånd & \bf Repeaterskift \\
 	        &      \bf  [MHz] &        \bf [kHz] &         \bf [kHz] \\ \hline
 	      H &          29,500 &             10,0 &              -100 \\
-	      F &          51,000 &             10,0 &              -600 \\
+	      F &          51,000 &             10,0 &              -100 \\
 	      V &         145,000 &             12,5 &              -600 \\
 	      U &         430,000 &             12,5 &             -2000 \\
 	      M &        1240,000 &               25 &             -6000
@@ -1293,11 +1437,14 @@ för respektive 12,5~kHz steg och 10~kHz för kortvåg.
 \end{table}
 
 \subsection{FM-kanaler 6m-bandet}
+\index{6 m}
+\index{FM!6 m}
+\index{amatörradio!6 m}
 
 \begin{longtable}{rrl|rrl}
 \caption{FM-kanaler 6-metersbandet}\\
-\textbf{Kanal} & \textbf{Tidigare} & \textbf{Anm}
-&  \textbf{Kanal} & \textbf{Tidigare} & \textbf{Anm} \\ \hline
+\textbf{Frek [MHz]} & \textbf{Tidigare} & \textbf{Anm}
+&  \textbf{Frek [MHz]} & \textbf{Tidigare} & \textbf{Anm} \\ \hline
 	51,500 &      F50 &       & 51,750 &      F75 &  \\
 	51,510 &      F51 & Anrop & 51,760 &      F76 &  \\
 	51,520 &      F52 &       & 51,770 &      F77 &  \\
@@ -1327,6 +1474,9 @@ för respektive 12,5~kHz steg och 10~kHz för kortvåg.
 
 
 \subsection{FM-kanaler 2 m-bandet}
+\index{2 m}
+\index{FM!2 m}
+\index{amatörradio!2 m}
 
 \begin{longtable}{rrl|rrl}
 \caption{FM-kanaler 2\,m-bandet}\\
@@ -1369,6 +1519,9 @@ aktivitetscenter som det numera kallas).
 \clearpage
 
 \subsection{FM-kanaler 70 cm-bandet}
+\index{70 cm!FM}
+\index{FM!70 cm}
+\index{amatörradio!70 cm}
 
 \small
 
@@ -1407,8 +1560,8 @@ aktivitetscenter som det numera kallas).
 
 \begin{longtable}{rrl|rrl}
 \caption{Amatörradio repeaterkanaler 70 cm-bandet}\\
-\textbf{Frekvens} & \textbf{Kanal} & \textbf{Anm}
-&  \textbf{Frekvens} & \textbf{Kanal} & \textbf{Anm} \\ \hline
+\textbf{Frekv. [MHz]} & \textbf{Kanal} & \textbf{Anm}
+&  \textbf{Frekv. [MHZ]} & \textbf{Kanal} & \textbf{Anm} \\ \hline
 
 434,6000 & RU368 & RU0  & 434,8000 & RU384 & RU8   \\
 434,6125 & RU369 & RU0X & 434,8125 & RU385 & RU8X  \\
@@ -1426,25 +1579,19 @@ aktivitetscenter som det numera kallas).
 434,7625 & RU381 & RU6X & 434,9625 & RU397 & RU14X \\
 434,7750 & RU382 & RU7  & 434,9750 & RU398 & RU15  \\
 434,7875 & RU383 & RU7X & 434,9875 & RU399 & RU15X \\
-         &       &      & 435,0000 & RU400 &       \\
 \end{longtable}
 
 \normalsize
-
-%RU0X osv är här en efterkonstruktion. Egentligen så användes sällan
-%``X-frekvenserna'' på 70cm eftersom man dels hade nästan dubbla
-%antalet frekvenser för repeatrar och sedan gammalt ville man
-%egentligen inte ha ett smalare kanalraster, i tidernas begynnelse
-%körde många amatörer 70cm genom frekvenstrippling från 2m. $144,000
-%\cdot 3 = 432,000$\,MHz och $144,025 \cdot 3 = 432,075$\,MHz varför
-%man till och med hade bredare kanalraster de-facto.
 
 \clearpage
 
 \begin{landscape}
 
-\subsection{Repeatrar distrikt 0}
-\todo{Granska detta}
+\subsection[Repeatrar distrikt 0]{Repeatrar distrikt 0\protect\footnotemark}
+\index{repeater}
+\index{repeater!distrikt 0}
+\index{amatörradio!repeater}
+\footnotetext{SSA, sektion VUSHF, repeater- och fyrkarta. Listorna ändras. \href{https://www.ssa.se/vushf/repeatrar-fyrar/}{Repeatrar och fyrar}.}
 
 \begin{longtable}{llllrrlll}
 	\bf Typ  & \bf Mod     & \bf Call & \bf Ort         & \bf Frekvens & \bf Duplex & \bf Access & \bf Lokator & \bf QRV? \\ \hline
@@ -1495,7 +1642,7 @@ aktivitetscenter som det numera kallas).
 \clearpage
 
 \subsection{Repeatrar distrikt 1}
-\todo{Granska detta}
+\index{repeater!distrikt 1}
 
 \begin{longtable}{llllrrlll}
 	\bf Typ  & \bf Mod & \bf Call & \bf Ort & \bf Frekvens & \bf Duplex & \bf Access & \bf Lokator & \bf QRV? \\ \hline
@@ -1507,7 +1654,7 @@ aktivitetscenter som det numera kallas).
 
 
 \subsection{Repeatrar distrikt 2}
-\todo{Granska detta}
+\index{repeater!distrikt 2}
 
 \begin{longtable}{llllrrlll}
 	\bf Typ  & \bf Mod            & \bf Call  & \bf Ort              & \bf Frekvens & \bf Duplex & \bf Access & \bf Lokator & \bf QRV? \\ \hline
@@ -1549,7 +1696,7 @@ aktivitetscenter som det numera kallas).
 \clearpage
 
 \subsection{Repeatrar distrikt 3}
-\todo{Granska detta}
+\index{repeater!distrikt 3}
 
 \begin{longtable}{llllrrlll}
 	\bf Typ  & \bf Mod         & \bf Call & \bf Ort               & \bf Frekvens & \bf Duplex & \bf Access         & \bf Lokator & \bf QRV? \\ \hline
@@ -1604,7 +1751,7 @@ aktivitetscenter som det numera kallas).
 \clearpage
 
 \subsection{Repeatrar distrikt 4}
-\todo{Granska detta}
+\index{repeater!distrikt 4}
 
 \begin{longtable}{llllrrlll}
 	\bf Typ  & \bf Mod    & \bf Call & \bf Ort                & \bf Frekvens & \bf Duplex & \bf Access       & \bf Lokator & \bf QRV? \\ \hline
@@ -1660,7 +1807,7 @@ aktivitetscenter som det numera kallas).
 \clearpage
 
 \subsection{Repeatrar distrikt 5}
-\todo{Granska detta}
+\index{repeater!distrikt 5}
 
 \begin{longtable}{llllrrlll}
 	\bf Typ  & \bf Mod & \bf Call & \bf Ort              & \bf Frekvens & \bf Duplex & \bf Access        & \bf Lokator & \bf QRV? \\ \hline
@@ -1717,7 +1864,7 @@ aktivitetscenter som det numera kallas).
 \clearpage
 
 \subsection{Repeatrar distrikt 6}
-\todo{Granska detta}
+\index{repeater!distrikt 6}
 
 \begin{longtable}{llllrrlll}
 	\bf Typ  & \bf Mod         & \bf Call & \bf Ort               & \bf Frekvens & \bf Duplex & \bf Access        & \bf Lokator & \bf QRV? \\ \hline
@@ -1817,7 +1964,7 @@ aktivitetscenter som det numera kallas).
 \clearpage
 
 \subsection{Repeatrar distrikt 7}
-\todo{Granska detta}
+\index{repeater!distrikt 7}
 
 \begin{longtable}{llllrrlll}
 	\bf Typ  & \bf Mod         & \bf Call & \bf Ort              & \bf Frekvens & \bf Duplex & \bf Access        & \bf Lokator & \bf QRV? \\ \hline
@@ -1912,6 +2059,10 @@ aktivitetscenter som det numera kallas).
 \clearpage
 
 \subsection{Begrepp i amatörradiobandplanerna}
+\index{bandplan!begrepp}
+\index{QRP}
+\index{QRS}
+\index{QRSS}
 
 \begin{itemize}
 \item QRP: Aktivitetscentrum för låg effekt ($<$5W), svaga signaler
@@ -1924,6 +2075,10 @@ aktivitetscenter som det numera kallas).
 \end{itemize}
 
 \subsection{Trafik- och tumregler}
+\index{bandplan!tumregler}
+\index{LSB}
+\index{USB}
+\index{IBP}
 
 \begin{itemize}
 \item Vid SSB-telefoni används LSB på frekvenser under 10 MHz och USB
@@ -1937,7 +2092,7 @@ aktivitetscenter som det numera kallas).
       radiosignaler globalt. Fyrarna sänder anrop och fyra 1 s toner.
       Anropet och första tonen sänds med 100W, därefter sänds tonerna
       med 10W, 1W samt 100mW.
-\item Vid AM (A3J) skall hänsyn tas så att störningar på annan trafik ej fö\-re\-kom\-mer
+\item Vid AM (A3E) skall hänsyn tas så att störningar på annan trafik ej fö\-re\-kom\-mer
       med de sidband som då uppstår, det gäller då både övre och undre
       sidbandet.
 \item Ingen som helst sändning är tillåtet inom fyrsegmenten. Detta skall respekteras.
@@ -1952,6 +2107,8 @@ aktivitetscenter som det numera kallas).
 \end{itemize}
 
 \subsection{Bandplan 6 m 50--52 MHz}
+\index{bandplan!6 m}
+\index{6 m!bandplan}
 
 \resizebox{\textwidth}{!}{%
 \begin{tabular}{rrrll}
@@ -1969,6 +2126,8 @@ aktivitetscenter som det numera kallas).
 \end{tabular}}
 
 \subsection{Bandplan 2 m 144--146 MHz}
+\index{bandplan!2 m}
+\index{2 m!bandplan}
 \resizebox{\textwidth}{!}{%
 \begin{tabular}{rrrll}
 \textbf{Frekvens} &  & \textbf{BW} & \textbf{Trafik} & \textbf{Noteringar} \\ \hline
@@ -1999,6 +2158,8 @@ aktivitetscenter som det numera kallas).
 \end{tabular}}
 
 \subsection{Bandplan 70 cm 432--438 MHz}
+\index{bandplan!70 cm}
+\index{70 cm!bandplan}
 \resizebox{\textwidth}{!}{%
 \begin{tabular}{rrrll}
 	\textbf{Frekvens} &          & \textbf{BW} & \textbf{Trafik} & \textbf{Anmärkning}                               \\ \hline
@@ -2025,6 +2186,8 @@ aktivitetscenter som det numera kallas).
 \end{tabular}}
 
 \subsection{Bandplan 23 cm 1240--1300 MHz}
+\index{bandplan!23 cm}
+\index{23 cm}
 \resizebox{\textwidth}{!}{%
 \begin{tabular}{rrrll}
 	\textbf{Frekvens} &          & \textbf{BW} & \textbf{Trafik} & \textbf{Anmärkning}                           \\ \hline
@@ -2059,8 +2222,12 @@ aktivitetscenter som det numera kallas).
 
 \begin{landscape}
 \section{Amatörradiofyrar}
-\subsection{Svenska fyrar VHF/UHF/SHF}
-\todo{Granska detta avsnitt}
+\index{amatörradiofyr}
+\index{fyr}
+\subsection[Svenska fyrar VHF/UHF/SHF]{Svenska fyrar VHF/UHF/SHF\protect\footnotemark}
+\index{amatörradiofyr!Sverige}
+\index{fyr!Sverige}
+\footnotetext{SSA, sektion VUSHF, \href{https://www.ssa.se/vushf/repeatrar-fyrar/}{repeatrar och fyrar}.}
 \begin{longtable}{rlllrlrrl}
 	          \bf Dist & \bf Signal & \bf Mod & \bf Ort                & \bf Frekvens & \bf Lokator & \bf MASL & \bf MAGL & \bf Riktning \\ \hline
 	\endhead
@@ -2103,42 +2270,46 @@ aktivitetscenter som det numera kallas).
 \clearpage
 
 \subsection{IBP -- International Beacon Project}
+\index{IBP}
+\index{International Beacon Project}
+\index{NCDXF}
 
 Det finns flera olika typer av fyrar men för HF är IBP (International Beacon
 Project) intressant eftersom det ger operatören möjlighet att utröna hur
 utbredningen ser ut för stunden genom att lyssna efter fyrar. Fyrarna har
 gemensam hårdvara och synkroniseras mot tidsreferens. Fyrar kan vara offline
-av olika skäl, kontrollera mot IBP:s hemsida om du inte hör en fyr du brukar
+av olika skäl, kontrollera mot IBP:s hemsida\footnote{NCDXF/IARU, \href{https://ncdxf.org/beacon/beaconschedule.html}{IBP-sändningsschema}.} om du inte hör en fyr du brukar
 höra.
 
 Tabellen nedan visar anropssignaler och första sändningssloten som fyren
 sänder, dvs SCHED för olika fyrar och frekvenser.
 
 \subsection{Lista över IBP-fyrar}
+\index{IBP!fyrlista}
+\index{fyr!IBP}
 
 \begin{table}[H]
 \centering
 \begin{tabular}{llrrrrr}
-\textbf{Signal} & \textbf{QTH} & \textbf{14 100} & \textbf{18 110} &
-                \textbf{21 150} & \textbf{24 930} & \textbf{28 200} \\ \hline
-4U1UN  & United Nations & 00:00  & 00:10  & 00:20  & 00:30  & 00:40  \\
-VE8AT  & Canada         & 00:10  & 00:20  & 00:30  & 00:40  & 00:50  \\
-W6WX   & United States  & 00:20  & 00:30  & 00:40  & 00:50  & 01:00  \\
-KH6RS  & Hawaii         & 00:30  & 00:40  & 00:50  & 01:00  & 01:10  \\
-ZL6B   & New Zealand    & 00:40  & 00:50  & 01:00  & 01:10  & 01:20  \\
-VK6RBP & Australia      & 00:50  & 01:00  & 01:10  & 01:20  & 01:30  \\
-JA2IGY & Japan          & 01:00  & 01:10  & 01:20  & 01:30  & 01:40  \\
-RR9O   & Russia         & 01:10  & 01:20  & 01:30  & 01:40  & 01:50  \\
-VR2B   & Hong Kong      & 01:20  & 01:30  & 01:40  & 01:50  & 02:00  \\
-4S7B   & Sri Lanka      & 01:30  & 01:40  & 01:50  & 02:00  & 02:10  \\
-ZS6DN  & South Africa   & 01:40  & 01:50  & 02:00  & 02:10  & 02:20  \\
-5Z4B   & Kenya          & 01:50  & 02:00  & 02:10  & 02:20  & 02:30  \\
-4X6TU  & Israel         & 02:00  & 02:10  & 02:20  & 02:30  & 02:40  \\
-OH2B   & Finland        & 02:10  & 02:20  & 02:30  & 02:40  & 02:50  \\
-CS3B   & Madeira        & 02:20  & 02:30  & 02:40  & 02:50  & 00:00  \\
-LU4AA  & Argentina      & 02:30  & 02:40  & 02:50  & 00:00  & 00:10  \\
-OA4B   & Peru           & 02:40  & 02:50  & 00:00  & 00:10  & 00:20  \\
-YV5B   & Venezuela      & 02:50  & 00:00  & 00:10  & 00:20  & 00:30  \\
+	\textbf{Signal} & \textbf{QTH}    & \textbf{14 100} & \textbf{18 110} & \textbf{21 150} & \textbf{24 930} & \textbf{28 200} \\ \hline
+	4U1UN           & United Nations  &           00:00 &           00:10 &           00:20 &           00:30 &           00:40 \\
+	VE8AT           & Inuvik (Canada) &           00:10 &           00:20 &           00:30 &           00:40 &           00:50 \\
+	W6WX            & United States   &           00:20 &           00:30 &           00:40 &           00:50 &           01:00 \\
+	KH6RS           & Hawaii          &           00:30 &           00:40 &           00:50 &           01:00 &           01:10 \\
+	ZL6B            & New Zealand     &           00:40 &           00:50 &           01:00 &           01:10 &           01:20 \\
+	VK6RBP          & Australia       &           00:50 &           01:00 &           01:10 &           01:20 &           01:30 \\
+	JA2IGY          & Japan           &           01:00 &           01:10 &           01:20 &           01:30 &           01:40 \\
+	RR9O            & Russia          &           01:10 &           01:20 &           01:30 &           01:40 &           01:50 \\
+	VR2B            & Hong Kong       &           01:20 &           01:30 &           01:40 &           01:50 &           02:00 \\
+	4S7B            & Sri Lanka       &           01:30 &           01:40 &           01:50 &           02:00 &           02:10 \\
+	ZS6DN           & South Africa    &           01:40 &           01:50 &           02:00 &           02:10 &           02:20 \\
+	5Z4B            & Kenya           &           01:50 &           02:00 &           02:10 &           02:20 &           02:30 \\
+	4X6TU           & Israel          &           02:00 &           02:10 &           02:20 &           02:30 &           02:40 \\
+	OH2B            & Finland         &           02:10 &           02:20 &           02:30 &           02:40 &           02:50 \\
+	CS3B            & Madeira         &           02:20 &           02:30 &           02:40 &           02:50 &           00:00 \\
+	LU4AA           & Argentina       &           02:30 &           02:40 &           02:50 &           00:00 &           00:10 \\
+	OA4B            & Peru            &           02:40 &           02:50 &           00:00 &           00:10 &           00:20 \\
+	YV5B            & Venezuela       &           02:50 &           00:00 &           00:10 &           00:20 &           00:30
 \end{tabular}
 \caption{IBP-fyrar}
 \end{table}
@@ -2146,16 +2317,22 @@ YV5B   & Venezuela      & 02:50  & 00:00  & 00:10  & 00:20  & 00:30  \\
 \normalsize
 
 \section{JOTA -- Scouter på amatörradiobanden}
+\index{JOTA}
+\index{scout!radio}
+\index{Jamboree on the Air}
 
 Scouter finns ofta QRV under vissa helger, \textit{Jamboree On The Air, JOTA},
 förekommer några gånger per år. Här är en sammanställning av de
-standardfrekvenser scouter nyttjar om de inte kör repeatrar eller leta upp
-motstationer själva. Scouter kan antingen ha egna signaler, köra under
+standardfrekvenser scouter nyttjar\footnote{JOTA-JOTI, \href{https://jotajoti.info/jota}{Jamboree on the Air}. World Scout Bureau, Manual for amateur radio activity, 2024. \href{https://www.scout.or.jp/wp-content/uploads/2025/05/2024-Jota-Joti-Manual-for-amateur-radio-activity-ENG.pdf}{manualen (pdf)}. Nordiska frekvenser: \href{https://www.scouterna.se/scout-ledare-kar/internationellt/lager/jota-joti/}{Scouterna}.} om de inte kör repeatrar eller letar upp
+motstationer själva. % tidigare: eller leta upp motstationer själva.
+Scouter kan antingen ha egna signaler, köra under
 tillfälliga signaler eller vara second operator åt med någon klubbsignal.
 
 Scouterna har frekvenser på HF likväl som VHF/UHF som de aktiverar vid
-särskilda tillfällen ofta i tillsammans med en lokal amatörradioklubb eller
-vanliga amtörradioeldsjälar som inte sällan också är scouter. Här kommer en
+särskilda tillfällen ofta tillsammans med en lokal amatörradioklubb eller
+% tidigare: ofta i tillsammans
+% tidigare: amtörradioeldsjälar
+vanliga amatörradioeldsjälar som inte sällan också är scouter. Här kommer en
 lista på frekvenser som är vanligt förekommande i scoutsammanhang.
 
 Jotan hålls alltid den 3:e hela (lördag och söndag) helgen i oktober varje år.
@@ -2169,11 +2346,14 @@ enskilda sändaramatörer ut sina signaler och det finns också ganska många
 scouter som har eget amatörradiocertifikat. Många gånger är det också så
 kallade tillfälliga ''event-signaler'' som är i luften.
 
-Sändningarna sker dock alltid ske under direkt överinseende av en radioamatör
+% tidigare: Sändningarna sker dock alltid ske under direkt överinseende
+Sändningarna sker dock alltid under direkt överinseende av en radioamatör
 men var beredd på att det kommer vara en viss ovana och ske en del misstag.
 Strunta i det och ge scouterna en kul radioupplevelse.
 
 \subsection{Nordiska scoutfrekvenser VHF}
+\index{JOTA!VHF}
+\index{scout!VHF}
 
 \begin{table}[h]
 \centering
@@ -2187,14 +2367,17 @@ Strunta i det och ge scouterna en kul radioupplevelse.
 \end{table}
 
 \subsection{Scoutfrekvenser HF}
+\index{JOTA!HF}
+\index{scout!HF}
 
 \begin{table}[H]
 \centering
 \begin{tabular}{rrll}
-	\textbf{Band} & \textbf{Frekvens} & \textbf{Trafik} & \textbf{Not} \\ \hline
-               80 & 3 570  & CW  &             \\
-	              & 3 940  & SSB & Ej region 2 \\
-	              & 3 690  & SSB &             \\ \hline
+	\textbf{Band} & \textbf{Frekvens (kHz)} & \textbf{Trafik} & \textbf{Not} \\ \hline
+	           80 & 3 535--3 540 & CW  & Nordisk     \\
+	              & 3 570  & CW  &             \\
+	              & 3 690  & SSB &             \\
+	              & 3 940  & SSB & Region 2    \\ \hline
 	           40 & 7 030  & CW  &             \\
 	              & 7 190  & SSB &             \\
 	              & 7 090  & SSB &             \\ \hline
@@ -2208,10 +2391,10 @@ Strunta i det och ge scouterna en kul radioupplevelse.
 	              & 24 960 & SSB &             \\ \hline
 	           10 & 28 180 & CW  &             \\
 	              & 28 390 & SSB &             \\ \hline
-	            6 & 10 160 & CW  &             \\
+	            6 & 50 160 & CW  &             \\
 	              & 50 160 & SSB &             \\ \hline
 \end{tabular}
-\caption{Scouters JOTA-frekvenser på HF}
+\caption{Scouters JOTA-frekvenser på HF och 6\,m}
 \end{table}
 
 Normalt aktiveras dessa frekvenser tredje veckoslutet i oktober varje år,
@@ -2224,64 +2407,67 @@ använder.
 
 \section{Mobiltelefonifrekvenser}
 \label{mobiltelefoni}
+\index{mobiltelefoni}
+\index{mobilnät}
+\index{PTS!mobilfrekvenser}
 
-Frekvenser, bandbredd och duplexskift i MHz.
+Frekvenser, bandbredd och duplexskift i MHz.\footnote{PTS, \href{https://pts.se/radio/auktioner/genomforda-auktioner/}{genomförda auktioner}. Blockkanter för 900~MHz, 2,1~GHz och 2,6~GHz: PTS beslut 27 september 2023, dnr 21-10605, \href{https://web.archive.org/web/20231106154040id_/https://www.pts.se/globalassets/startpage/dokument/legala-dokument/beslut/2023/radio/900-2100-2600/beslut-om-tillstand-att-anvanda-radiosandare.pdf}{beslutet (pdf)}. MCF: \href{https://pts.se/radio/radiotillstand/beslut-om-tillstand-att-anvanda-radiosandare-i-delar-av-700-mhz-bandet/}{beslut 12 oktober 2026}. Block för 700, 800, 1800 och 3500~MHz: ECO, \href{https://docdb.cept.org/download/4989}{Report 03, 24 augusti 2026}. Inomhus 1800~MHz: PTSFS 2025:1. Lokala tillstånd: \href{https://pts.se/tillstand-och-anmalan/radio/lokala-tillstand-37-ghz--och-26-ghz-banden/}{PTS}.}
 
 \begin{longtable}{rlrrrr}
-	    \bf Band & \bf Nätoperatör    & \bf Frekv. UL & \bf Frekv. DL & \bf Bandbredd & \bf Duplex \\ \hline
-	    \endhead
+\caption{Mobiltelefonifrekvenser i Sverige} \\
+\textbf{Band} & \textbf{Nätoperatör} & \textbf{UL (MHz)} & \textbf{DL (MHz)} & \textbf{Bandbredd} & \textbf{Duplex} \\ \hline
+\endhead
 
-450     & Net1 Sverige AB & 452,0--457,0   & 462,5--467,5   & 5   & 10  \\ \hline
-700     & Telia           & 713,0--723,0   & 768,0--778,0   & 10  & 55  \\
-        & Net4Mobility    & 723,0--733,0   & 783,0--788,0   & 10  & 55  \\ \hline
-800     & Hi3G            & 832,0--842,0   & 791,0--801,0   & 10  & -41 \\
-        & TeliaSonera     & 842,0--852,0   & 801,0--811,0   & 10  & -41 \\
-        & Net4Mobility    & 852,0--862,0   & 811,0--821,0   & 10  & -41 \\ \hline
-E-GSM-R & Ej i bruk       & 873,0--876,0   & 918,0--921,0   & 3   & 45  \\
-GSM-R   & MobiSIR         & 876,0--880,0   & 921,0--925,0   & 4   & 45  \\ \hline
-900     & Hi3G            & 880,0--885,0   & 925,0--930,0   & 5   & 45  \\
-        & Net4Mobility    & 885,0--891,0   & 930,0--936,0   & 6   & 45  \\
-        & Tele2           & 891,0--900,0   & 936,0--945,0   & 9   & 45  \\
-        & Telenor         & 900,0--905,0   & 945,0--950,0   & 5   & 45  \\
-        & Telia           & 905,0--915,0   & 950,0--960,0   & 10  & 45  \\ \hline
-1800    & Telia           & 1710,0--1745,0 & 1805,0--1840,0 & 35  & 95  \\
-        & Net4Mobility    & 1745,0--1775,0 & 1840,0--1870,0 & 30  & 95  \\
-        & Tre             & 1775,0--1780,0 & 1870,0--1875,0 & 5   & 95  \\
-        & Priv. nät       & 1783,1--1784,9 & 1878,1--1879,9 & 2   & 95  \\ \hline
-2100    & SUNAB/SULAB     & 1905,0--1910,0 & 1905,0--1910,0 & 5   & TDD \\
-        & Hi3G            & 1910,0--1915,0 & 1910,0--1915,0 & 5   & TDD \\
-        & Telenor         & 1915,0--1920,0 & 1915,0--1920,0 & 5   & TDD \\
-        & Telenor         & 1920,3--1940,1 & 2110,3--2130,1 & 20  & 190 \\
-        & Hi3G            & 1940,1--1959,9 & 2130,1--2149,9 & 20  & 190 \\
-        & SUNAB/SULAB     & 1959,9--1979,7 & 2149,9--2169,7 & 20  & 190 \\ \hline
-2300 	& Teracom	  & 2300,0--2380,0 & 2300,0--2380,0 & 80  & TDD \\ \hline
-2600    & Net4Mobility    & 2500,0--2520,0 & 2620,0--2640,0 & 20  & 120 \\
-        & Hi3G            & 2520,0--2530,0 & 2640,0--2650,0 & 10  & 120 \\
-        & TeliaSonera     & 2530,0--2550,0 & 2650,0--2670,0 & 20  & 120 \\
-        & Net4Mobility    & 2550,0--2570,0 & 2670,0--2690,0 & 20  & 120 \\
-        & Hi3G            & 2570,0--2620,0 & 2570,0--2620,0 & 50  & TDD \\ \hline
-3500    & Hi3G            & 3400,0--3500,0 & 3400,0--3500,0 & 100 & TDD \\
-        & Telia           & 3500,0--3620,0 & 3500,0--3620,0 & 120 & TDD \\
-        & Net4Mobility    & 3620,0--3720,0 & 3620,0--3720,0 & 80  & TDD \\
-        & Priv. nät       & 3720,0--3800,0 & 3720,0--3800,0 & 80  & TDD \\ \hline
+450     & Teracom          & 452,5--457,5   & 462,5--467,5   & 5   & 10  \\ \hline
+700     & MCF              & 703,0--713,0   & 758,0--768,0   & 10  & 55  \\
+        & Telia            & 713,0--723,0   & 768,0--778,0   & 10  & 55  \\
+        & Net4Mobility     & 723,0--733,0   & 778,0--788,0   & 10  & 55  \\ \hline
+800     & Hi3G             & 832,0--842,0   & 791,0--801,0   & 10  & -41 \\
+        & Telia            & 842,0--852,0   & 801,0--811,0   & 10  & -41 \\
+        & Net4Mobility     & 852,0--862,0   & 811,0--821,0   & 10  & -41 \\ \hline
+E-GSM-R & Ej tilldelat     & 874,4--876,0   & 919,4--921,0   & 1,6 & 45  \\
+GSM-R   & MobiSIR          & 876,0--880,0   & 921,0--925,0   & 4   & 45  \\ \hline
+900     & Hi3G             & 880,0--890,0   & 925,0--935,0   & 10  & 45  \\
+        & Net4Mobility     & 890,0--900,0   & 935,0--945,0   & 10  & 45  \\
+        & Telia            & 900,0--915,0   & 945,0--960,0   & 15  & 45  \\ \hline
+1800    & Telia            & 1710,0--1745,0 & 1805,0--1840,0 & 35  & 95  \\
+        & Net4Mobility     & 1745,0--1775,0 & 1840,0--1870,0 & 30  & 95  \\
+        & Hi3G             & 1775,1--1780,1 & 1870,1--1875,1 & 5   & 95  \\
+        & Inomhus          & 1780,0--1785,0 & 1875,0--1880,0 & 5   & 95  \\ \hline
+2100    & Ej tilldelat     & 1900,0--1920,0 & 1900,0--1920,0 & 20  & TDD \\
+        & Net4Mobility     & 1920,0--1940,0 & 2110,0--2130,0 & 20  & 190 \\
+        & Hi3G             & 1940,0--1960,0 & 2130,0--2150,0 & 20  & 190 \\
+        & Telia            & 1960,0--1980,0 & 2150,0--2170,0 & 20  & 190 \\ \hline
+2300    & Teracom          & 2300,0--2380,0 & 2300,0--2380,0 & 80  & TDD \\ \hline
+2600    & Net4Mobility     & 2500,0--2530,0 & 2620,0--2650,0 & 30  & 120 \\
+        & Hi3G             & 2530,0--2540,0 & 2650,0--2660,0 & 10  & 120 \\
+        & Telia            & 2540,0--2570,0 & 2660,0--2690,0 & 30  & 120 \\
+        & Hi3G             & 2570,0--2620,0 & 2570,0--2620,0 & 50  & TDD \\ \hline
+3500    & Hi3G             & 3400,0--3500,0 & 3400,0--3500,0 & 100 & TDD \\
+        & Telia            & 3500,0--3620,0 & 3500,0--3620,0 & 120 & TDD \\
+        & Net4Mobility     & 3620,0--3720,0 & 3620,0--3720,0 & 100 & TDD \\ \hline
+3700    & Lokala tillstånd & 3720,0--3800,0 & 3720,0--3800,0 & 80  & TDD \\ \hline
+3800    & Lokala tillstånd & 3800,0--3920,0 & 3800,0--3920,0 & 120 & TDD \\
+        & Lokala tillstånd & 3990,0--4130,0 & 3990,0--4130,0 & 140 & TDD \\ \hline
 \end{longtable}
 
 MobiSIR är Trafikverkets system för GSM-R som används för
 kommunikation med tåg.
 
+% %%%%% GRANSKA %%%%%
+MCF har tillstånd för 703--713 och 758--768\,MHz för
+kommunikationssystemet SWEN.
+
 Nedlänk (DL) är signaler från basstation till mobiltelefon. Upplänk
 (UL) är signaler från mobiltelefon till radiobasstation. I de flesta
 band används en mix av signaler utom i 3500-bandet som i dag är
-exklusivt 5G NR. GSM förekommer endast på 900 och 1800 MHz banden.
+exklusivt 5G NR.
 
-Både 2G (GSM) och 3G (UMTS) är under avveckling, 3G avvecklas först
-pga dyraste systemet att underhålla. I stället har vi 4G (LTE) och 5G
-(NR).
+% %%%%% GRANSKA %%%%%
+Alla 3G-nät i Sverige är stängda. Tele2 och Telenor stängde sina
+2G-nät i december 2025. Telias 2G-nät är planerat att vara i drift
+till slutet av 2027. I stället används 4G (LTE) och 5G
+(NR).\footnote{PTS, \href{https://pts.se/internet-och-telefoni/teknikskifte/}{teknikskifte}.}
 
 TDD betyder att samma frekvenser används i upplänk och nedlänk (Time
 Division Duplex).
-
-
-
-
-

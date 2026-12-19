@@ -1,201 +1,319 @@
 % !TeX encoding = UTF-8
 % !TeX spellcheck = sv_SE
 
+
 \appendix
+
+\renewcommand{\thesection}{\arabic{section}} 
+%\renewcommand{\thesubsection}{\Roman{subsection}}
 
 \chapter{Prepping och radio}
 \label{sec:prepping}
 \index{prepping}
 \index{krislåda}
 \index{SHTF}
+\index{krisradio}
+\index{nödsituation}
 
-Det finns egentligen otroligt mycket man kan säga om prepping och
-radioanvändning. Det finns väldigt många olika åsikter men det finns också en
-del erfarenheter över vad som faktiskt fungerar. I denna bilaga ska vi titta
-lite på några goda råd angående just vad du ska ha för radio i krislådan och
-vad man ska ha det till.
+Det finns mycket att säga om prepping och radio. Åsikterna går isär, men det
+finns också erfarenhet av vad som fungerar. I den här bilagan tar vi upp
+vilken radio som hör hemma i krislådan och vad den ska användas till.
 
-Det här gäller också mest de som inte är radioamatörer, vi som är det har nog
-redan god koll på olika frekvensband och även
+Råden gäller främst den som inte är radioamatör. Den som redan har certifikat
+har i regel god koll på frekvensbanden och på hur de används i en kris.
+
+Det viktigaste så här långt är att se till att ha batterier till sin radio
+laddade, möjlighet att ladda dem även om det är strömavbrott (exempelvis i bilen
+eller ett resernvkraftaggregat). En vevradion har blivit populär men den är i
+min mening relativt värdelös utom just lyssna på radio. Att ladda mobilen från
+den är nästan omöjligt med en modern mobil som behöver runt 10\,W för att ladda
+på rimlig tid.
+
+Se till att ha extra batterier till din radio, pannlampa och så vidare som du
+snabbt kan byta till vid behov.
 
 \vfill \minitoc \clearpage
 
 \section{Radio till krislådan}
 \label{sec:krislada}
 \index{krislåda}
+\index{krislåda!radio}
+\index{handapparat}
 
-I krislådan kan man tänka sig en massa olika radioapparater, de flesta tänker
-förmodligen på en handapparat av något slag.
+I krislådan kan man tänka sig flera slags radioapparater. De flesta tänker nog
+på en handapparat. Men även mobilstationer och mindre 12\,V batterier som de som
+används på motorcyklar med 10--15\,Ah är fantastiskt att ha.
 
 \subsection{För de kortare avstånden}
+\index{VHF}
+\index{UHF}
+\index{2 m}
+\index{70 cm}
+\index{155 MHz}
+\index{444 MHz}
+\index{KDR}
+\index{jakt!radio}
+\index{PMR446}
 
-Är man inte radioamatör skulle jag skulle rekommendera en dual-band med VHF
-och UHF så att man kan använda sig av de fria kanalerna på respektive band,
-exempelvis jaktkanalerna på 155 MHz (se \ref{155-MHz})  samt KDR-kanalerna på
-444 MHz (se \ref{444-MHz}) är en riktigt bra början.
+Den som inte är radioamatör kan börja med en tvåbandsradio för VHF och UHF. Då
+går det att använda tillståndsfria kanaler på båda banden, till exempel
+jaktkanalerna på 155\,MHz (se avsnitt~\ref{155-MHz}) och KDR-kanalerna på
+444\,MHz (se avsnitt~\ref{444-MHz}). PMR446 på 446\,MHz är ett enklare
+alternativ för mycket korta avstånd, se avsnitt~\ref{446-MHz}.
 
-Om du är radioamatör är ju förstås 2-metersbandet och 70 cm banden givna att
-ha eftersom om du kan nå en repeater som har kraft är de ruggigt bra, se
-avsnitt~\ref{sec:vhf-antenn}. Vilka av banden som gäller för
-instegscertifikat står i avsnitt~\ref{sec:instegsband} och effektgränsen i
-avsnitt~\ref{sec:insteg-restriktioner}. Vissa
-radioapparater kan förstås också programmeras att använda sig av
-jaktfrekvenserna på 155 MHz eller KDR-kanalerna på 444 MHz.
+Kanalerna är undantagna från tillståndsplikt, men utrustningen ska vara avsedd
+för just den användningen.\footnote{PTSFS 2025:1, 3 kap.\ 109~\S\ för 155\,MHz,
+127~\S\ för 444\,MHz och 128~\S\ för PMR446.
+\href{https://pts.se/contentassets/b05c8a7d01a64783aafc6a19e1b78590/ptsfs-2025-1-foreskrifter-om-undantag-fran-tillstandsplikt-for-anvandning-av-vissa-radiosandare.pdf}{Föreskriften (pdf)} och \href{https://pts.se/regelbibliotek/foreskrifter-ptsfs-20251-om-undantag-fran-tillstandsplikt-for-anvandning-av-vissa-radiosandare/}{översikt hos PTS}.} En amatörradio som går att programmera om till 155 eller 444\,MHz är inte därmed godkänd för de banden. Villkoren står också i kapitlet om reglemente, avsnitt~\ref{sec:undantag}.
+
+För den som har amatörradiocertifikat är 2-metersbandet och 70-centimetersbandet
+givna. Når man en repeater som fortfarande har ström blir räckvidden betydligt
+längre, se avsnitt~\ref{sec:vhf-antenn}. Instegscertifikatet omfattar
+144--146\,MHz men inte 70\,cm. Vilka band som gäller för insteget står i
+avsnitt~\ref{sec:instegsband}, och effektgränsen i
+avsnitt~\ref{sec:insteg-restriktioner}.
+
+Tänk på att vissa av kanalerna i jaktbandet ska undvikas på svenskt inre vatten
+och terrotorialhav av olika skäl. Se mer om detta i frekvenskapitlet
+\ref{jakt-territorialvatten}.
 
 \subsection{För lite längre avstånd}
+% GRANSKA saknade index
+\index{27 MHz}
+\index{privatradio}
+\index{69 MHz}
+\index{80 m}
+\index{40 m}
+\index{NVIS}
 
-För lite längre avstånd är en basradio med antenn på taket för 27 MHz
-och/eller 69 MHz förmodligen ett riktigt gott val om man inte är radioamatör
-och har tillgång till fler kortvågsband då man nog kan tänka sig att
-80-metersbandet och 40-metersbanden kan vara väldigt användbara för att nå
-större delen av skandinavien beroende på tidpunkt och när på året det är,
-se avsnitt~\ref{sec:nvis}. Instegsbanden står i
+För lite längre avstånd är en basradio med antenn på taket för 27\,MHz
+och/eller 69\,MHz ett gott val för den som inte är radioamatör. Privatradion
+på 27\,MHz står i kapitlet om frekvenser, och kanalerna på 69\,MHz i
+avsnitt~\ref{69-MHz}.
+
+Den som har amatörradiocertifikat och fler kortvågsband kan använda 80, 60 och
+40\,m banden med enkla medel och NVIS-utbredning för att nå stora delar av
+Skandinavien, beroende på tid på dygnet och årstid, se avsnitt~\ref{sec:nvis}.
+Instegscertifikatet omfattar 40\,m men inte 60 eller 80\,m. Instegsbanden står i
 avsnitt~\ref{sec:instegsband}.
 
-\subsection{Fordonsmonterad radio}
+Även 31\,MHz jaktkanaler (som är tillåtna att användas för annat också) är
+tänkbara men ej lika populära. Bra frekvenser dock som kan gå långt rätt
+använda.
 
-Något av det mest smidiga som finns är fordonsmonterad radio som kan ställas
-upp där den behövs med antenn på taket eller externt riggade antenner efter
-behov. Genom att stå på lämplig höjd finns det möjlighet att nå riktigt lång
-med enkla medel. Antenner som går att få upp snabbt står i
-avsnitt~\ref{sec:portabelt}.
+\subsection{Fordonsmonterad radio}
+\index{fordonsradio}
+\index{mobilradio}
+\index{portabel}
+
+Fordonsmonterad radio är smidig. Bilen kan ställas där radion behövs, med antenn
+på taket eller med en antenn som sätts upp utanför fordonet. Från en lämplig
+höjd går det att nå långt med enkla medel. Antenner som går att få upp snabbt
+står i avsnitt~\ref{sec:portabelt}.
 
 \section{Lyssna och sänd enligt schema}
 \index{sched}
 \index{schema}
 \index{3-3-3}
+\index{anropskanal}
+\index{kanal 16}
+\index{145,500 MHz}
 
+Principen 3-3-3 är en enkel överenskommelse som går att följa oavsett
+kanalplan. Man lyssnar i tre minuter var tredje timme på kanal 3, eller på
+en annan given anropskanal. På marin VHF är det kanal 16. På amatörradions
+2-metersband är anropsfrekvensen 145,500\,MHz lämpligast.
 
-Principen ''3-3-3'' har framlagts som en princip vi kan följa lite oavsett vilken
-kanalplan vi använder. I princip betyder det att vi lyssnar tre minuter vid
-var tredje timme på kanal 3 (eller en annan given anropskanal, för VHF marin
-är det förstås kanal 16 som gäller och för amatörradions 2-metersband är det
-anropsfrekvensen 145,500 MHz som är lämpligast osv).
+Om alla lyssnar och sänder enligt samma schema blir det lättare att nå
+varandra under en kris. Var tredje timme betyder att man lyssnar minst tre
+minuter från klockan 00:00, 03:00, 06:00, 09:00, 12:00, 15:00, 18:00 och
+21:00, lokal tid.
 
-Men om alla sänder och lyssnar enligt detta schema så blir det lättare att få
-tag i varandra under en kris. Var tredje timme betyder alltså att du lyssnar
-minst 3 minuter med klockan 00:00, 03:00, 06:00, 09:00, 12:00, 15:00, 18:00
-samt 21:00.
-
-Naturligtvis är det bara om det passar och är lämpligt att passa alla
-tidpunkter och det kan vara viktigare att lyssna exempelvis på degtiderna
-exempelvis 09:00, 12:00, 15:00 och 18:00 än på natten. Sannolikheten att folk
-behöver vila är högre 03:00.
+Alla tidpunkter behöver inte passas. Det kan vara viktigare att lyssna på
+dagtid, till exempel 09:00, 12:00, 15:00 och 18:00, än mitt i natten. Fler
+behöver vila klockan 03:00.
 
 \subsection{En bra tidsreferens}
 \index{prepping!tidsreferens}
+\index{DCF77}
+\index{GNSS}
+\index{GPS}
+\index{klocka}
 
-Det är bra att ha en exakt klocka även om mobilnätet slutar att fungera.
-Mobiler med GNSS\footnote{Global Navigation Satellite System, exempelvis GPS,
-Galileo, Beidou och Glonass}-mottagare har som regel möjlighet att via appar
-visa exakt tid. Vanliga kvartsur är utmärkta tidhållare och behöver i regel
-bara justeras några sekunder på en månad.
+Det är bra att ha en exakt klocka även om mobilnätet slutar fungera. Mobiler med
+GNSS-mottagare\footnote{Global Navigation Satellite System, till exempel GPS,
+	Galileo, BeiDou och GLONASS.} kan som regel visa exakt tid i en app. Ett vanligt
+kvartsur håller tiden väl och behöver i regel bara ställas några sekunder i
+månaden.
 
-Klockor som baseras på den tyska radiosignalen DCF77\footnote{Sänder
-tidsreferens över långvåg från Mainflingen i Tyskland. DCF står för
-Deutschland, C för långvågssignal och F för frankfurt. 77 är frekvensen (eg.
-77,5 kHz).} är också ett utmärkt val, dessa fungerar ungefär upp till höjd med
-Gävle men inte i den norra änden av landet då vi hamnar utanför
-radiohorisonten.
+Klockor som tar emot den tyska tidssignalen DCF77 är också ett bra val. Sändaren
+står i Mainflingen och sänder på 77,5\,kHz.\footnote{Anropssignalen DCF77: D för
+	Deutschland, C för långvågssändare, F för närheten till Frankfurt och 77 för
+	frekvensen 77,5\,kHz. PTB anger att signalen normalt räcker omkring 2\,000\,km.
+	\href{https://www.ptb.de/cms/ptb/fachabteilungen/abt4/fb-44/ag-442/verbreitung-der-gesetzlichen-zeit/dcf77/reichweite/}{PTB om räckvidden}.} Mottagningen fungerar i stora delar av Sverige. Norr om ungefär Luleå blir den osäker, och även längre söderut kan elektronik i närheten störa.
 
-Har du möjlighet att lyssna på utländska radiostationer på AM-banden
-exempelvis över kortvåg så identifierar de sig normalt varje timme. Det finns
-dock inte så många AM-stationer kvar som vi hör längre men på natten kan vi
-höra långväga sådana på kortvågsbanden.
+Den som kan lyssna på utländska rundradiostationer på mellanvåg eller kortvåg
+hör dem ofta identifiera sig varje hel timme. Det finns inte så många
+AM-stationer kvar som hörs här, men på natten kan långväga stationer höras på
+kortvågsbanden.
 
 \section{Vad kan vi göra?}
+% GRANSKA saknade index
+\index{nödtrafik}
+\index{meddelandetrafik}
+\index{kris!samband}
 
-Färutom att själva söka kontakt med andra och förstå vad som sker, om vi ska
-ta oss till ett bättre ställe, hålla samband inom familjen et cetera så kan vi
-även bistå allmänheten.
+Förutom att själva söka kontakt, förstå vad som sker, ta oss till en bättre
+plats och hålla samband inom familjen kan vi också bistå allmänheten.
 
-Vid exempelvis ett längre avbrott på telefoni kan radio vara ett sätt att nå
-utanför området där avbrottet finns till någon annan som kan ta mot
-meddelanden och ringa in dem till släkt och vänner etc och få fram meddelanden
-trots att det inte går att ringa.
+Vid ett längre avbrott i telefonin kan radio nå någon utanför det drabbade
+området. Den personen kan ta emot meddelanden och ringa vidare till släkt
+och vänner, så att meddelandet kommer fram trots att det inte går att ringa.
 
-Här har radioamatörerna en fördel i att de kan välja frekvensband som är
-rimliga för att nå ett grannland dag- eller nattetid och söka samband med
-andra radioamatörer som då kan förmedla meddlenanden, se
-avsnitt~\ref{sec:nvis} och~\ref{sec:rymdvag}.
+Radioamatörer kan välja ett frekvensband som når ett grannland på dagen
+eller natten och söka samband med andra radioamatörer, som då kan förmedla
+meddelanden. Se avsnitt~\ref{sec:nvis} och~\ref{sec:rymdvag}.
 
-Vi kan hjälpa och bistå kommun och andra med teknisk kompetens och kunskap men
-även utrustning och möjligheter att kommunicera i en kris.
-
+Vi kan också hjälpa kommun och andra med teknisk kunskap, utrustning och
+möjlighet att kommunicera i en kris.
 
 \section{Vikten av övning}
 \index{prepping!övning}
+\index{övning}
+\index{generator}
+\index{ackumulator}
 
-Det kan inte understrykas nog hur viktigt övningar är för att upprätta
-radiosamband från olika platser och att prova och se till att man är redo
-innan en kris uppstår. Saker som generatorer och ackumulatorbatterier som kan
-laddas (exempelvis med startkablar från bilens generator) kommer man mycket
-långt med!
+\textbf{Det går knappast att understryka nog hur viktiga övningar är.} Prova att
+upprätta radiosamband från olika platser, och se till att utrustningen fungerar
+innan en kris uppstår. En generator och ackumulatorer (batterier) som kan
+laddas, till exempel från bilens generator, räcker långt.
+
+Öva ofta och i olika miljöer, väderlekar och årstider, på kända och okända
+platser. 
 
 \section{Frekvensband i en nödsituation eller kris}
 \label{sec:krisband}
 \index{prepping!frekvensband}
+% GRANSKA saknade index
+\index{frekvensband!kris}
+\index{nödfrekvens}
 
-För de som inte har amatörradiocertifikat är egentligen följande frekvensband de mest lämpliga att försöka använda. Villkoren står i avsnitt~\ref{sec:undantag}.
+För den som saknar amatörradiocertifikat är följande frekvensband de mest
+lämpliga att försöka använda. Villkoren står i kapitlet om reglemente,
+avsnitt~\ref{sec:undantag}.
 
 \begin{table}[H]
-\resizebox{\textwidth}{!}{%
-\begin{tabular}{rl}
-	  \bf Band & \bf Användningsområde                                                                             \\ \hline
-	    27 MHz & Vid gynnsamma förhållanden lång utbredning, men också risk för störningar                         \\
-	    69 MHz & Ett robust band men endast tillåtet i Sverige, bra markvågsutbredning                             \\
-	 VHF-Marin & För nödsamtal nära kusten, till sjöss, eller någon av de stora insjöarna. Kanal 16.               \\
-	   155 MHz & Jaktkanalerna, bra för lite kortare förbindelser och handapparater.                               \\
-	   444 MHz & Kortdistansradiokanalerna, begränsat med effekt men bra i urban miljö och mellan fordon.          \\
-	   446 MHz & Räckvidden är från några hundra meter till en km ungefär i terräng beroende på. Familjemedl.
-\end{tabular}}
-\caption{Lämpliga frekvensband landmobil radio.}
+	\resizebox{\textwidth}{!}{%
+		\begin{tabular}{rl}
+			 \bf Band & \bf Användningsområde                                                                                 \\ \hline
+			   27 MHz & Privatradio. Vid gynnsamma förhållanden lång utbredning, men också
+			risk för störningar.            \\
+			   69 MHz & Svenskt band för landmobil radio. Robust, med bra
+			markvågsutbredning.                              \\
+			VHF-marin & Nödsamtal nära kusten, till sjöss eller på de stora insjöarna.
+			Kanal 16. Kräver tillstånd och SRC. \\
+			  155 MHz & Jaktkanalerna. Bra för kortare förbindelser med handapparat.                                          \\
+			  444 MHz & Kortdistansradio. Begränsad effekt, men bra i stad och mellan
+			fordon.                              \\
+			  446 MHz & PMR446. Oftast några hundra meter till någon kilometer, beroende
+			på terrängen.
+		\end{tabular}}
+	\caption{Lämpliga frekvensband för den som saknar amatörradiocertifikat.}
 \end{table}
 
+% GRANSKA FÖRSLAG: \resizebox krymper texten när cellerna är långa. En
+% GRANSKA tabularx med en p-kolumn för användningsområdet blir lättare att läsa.
+% GRANSKA Marin VHF är inte landmobil radio, därför är bildtexten ändrad.
+% GRANSKA Påståendet att 69\,MHz bara är tillåtet i Sverige är struket. Bandet
+%är
+% GRANSKA ett svenskt undantag i PTSFS 2025:1, men andra länder kan ha egna
+%villkor
+% GRANSKA på närliggande frekvenser.
+
+% GRANSKA tidigare:
+% GRANSKA För den som har certifikat ser banden annorlunda ut. NVIS, skipzon,
+% GRANSKA rymdvåg och markvåg förklaras i avsnitt~\ref{sec:nvis},
+% GRANSKA \ref{sec:skipzon}, \ref{sec:rymdvag} och~\ref{sec:markvag}.
+% GRANSKA Instegscertifikatet har inte alla banden i tabellen nedan, se
+% GRANSKA avsnitt~\ref{sec:instegsband}.
 För den som har certifikat ser banden annorlunda ut. NVIS, skipzon,
 rymdvåg och markvåg förklaras i avsnitt~\ref{sec:nvis},
 \ref{sec:skipzon}, \ref{sec:rymdvag} och~\ref{sec:markvag}.
-Instegscertifikatet har inte alla banden i tabellen nedan, se
+Instegscertifikatet omfattar inte alla band i tabellen nedan, se
 avsnitt~\ref{sec:instegsband}.
 
-
 \begin{table}[H]
-\resizebox{\textwidth}{!}{%
-\begin{tabular}{rl}
-	\bf Band & \bf Användningsområde                                                                                             \\ \hline
-	   160 m & Mer sällan använt och blir stora antenner men dagtid på sommaren kan det vara riktigt bra för NVIS.               \\
-	    80 m & Dagtid utmärkt för kontakter runt hela skandinavien med NVIS. Nattetid ofta störningar österifrån.                \\
-	    60 m & Ett relativt nytt band men också få användare, utmärkt utbredning dag som natt.                                   \\
-	    40 m & Har många egenskaper från 80 meter, mer utpräglad skipzon NVIS.                                                   \\
-	    20 m & Fungerar ofta globalt med bra antenner. Stor skipzon.                                                             \\
-	    17 m & Liknande egenskaper som 20 m men betydligt färre användningar och ingen contest.                                  \\
-	    15 m & Stort och bra band, uttalad skipzon, vid perioder med låg solaktivitet kan det vara sämre rymdvåg                 \\
-	 12/10 m & Utmärkt vid hög solfläcksaktivitet, global utbredning med små medel men ofta osäkert.          \\
-	     6 m & Användbart för relativt god markvågsutbredning men få användare                                                   \\
-	     2 m & Repeatrar och direktkontakt, relativt enkelt bygga riktantenner. God utbredning i landsbygd. \\
-	   70 cm & Utmärkt i stad och bebyggelse, som kommunikation mellan fordon etc. Också många repeatrar
-\end{tabular}}
-\caption{Lämpliga frekvensband amatörradio.}
+	\resizebox{\textwidth}{!}{%
+		\begin{tabular}{rl}
+			\bf Band & \bf Användningsområde                                               
+			\\ \hline
+			% GRANSKA tidigare: 160 m / Mer sällan använt och blir stora antenner men dagtid
+			%på sommaren kan det vara riktigt bra för NVIS.
+			160 m & Mer sällan använt, och antennerna blir stora. Dagtid på sommaren kan
+			det ändå vara bra för NVIS.                  \\
+			% GRANSKA tidigare: 80 m / Dagtid utmärkt för kontakter runt hela skandinavien
+			%med NVIS. Nattetid ofta störningar österifrån.
+			80 m & Dagtid utmärkt för kontakter i hela Skandinavien med NVIS. Nattetid
+			ofta störningar österifrån.                   \\
+			% GRANSKA tidigare: 60 m / Ett relativt nytt band men också få användare,
+			%utmärkt utbredning dag som natt.
+			60 m & Relativt nytt band med få användare. Ofta användbart både dag och
+			natt. Ingår inte i instegscertifikatet. Begränsad effekt 15\,W EIRP         \\
+			% GRANSKA tidigare: 40 m / Har många egenskaper från 80 meter, mer utpräglad
+			%skipzon NVIS.
+			40 m & Liknar 80\,m, men skipzonen är mer utpräglad och NVIS är mindre
+			tillförlitligt.                                   \\
+			% GRANSKA tidigare: 20 m / Fungerar ofta globalt med bra antenner. Stor skipzon.
+			20 m & Fungerar ofta globalt med bra antenner. Stor skipzon.               
+			\\
+			% GRANSKA tidigare: 17 m / Liknande egenskaper som 20 m men betydligt färre
+			%användningar och ingen contest.
+			17 m & Liknar 20\,m, men har färre användare och används i regel inte för
+			contest.                                       \\
+			% GRANSKA tidigare: 15 m / Stort och bra band, uttalad skipzon, vid perioder med
+			%låg solaktivitet kan det vara sämre rymdvåg
+			15 m & Stort och bra band med uttalad skipzon. Vid låg solaktivitet kan
+			rymdvågen vara sämre.                            \\
+			% GRANSKA tidigare: 12/10 m / Utmärkt vid hög solfläcksaktivitet, global
+			%utbredning med små medel men ofta osäkert.
+			12/10 m & Utmärkt vid hög solfläcksaktivitet. Global utbredning med små medel,
+			men ofta osäkert.                            \\
+			% GRANSKA tidigare: 6 m / Användbart för relativt god markvågsutbredning men få
+			%användare
+			6 m & Användbart för relativt god markvågsutbredning, men få användare.   
+			\\
+			% GRANSKA tidigare: 2 m / Repeatrar och direktkontakt, relativt enkelt bygga
+			%riktantenner. God utbredning i landsbygd.
+			2 m & Repeatrar och direktkontakt. Riktantenner är relativt enkla att
+			bygga. God utbredning på landsbygden.             \\
+			% GRANSKA tidigare: 70 cm / Utmärkt i stad och bebyggelse, som kommunikation
+			%mellan fordon etc. Också många repeatrar
+			70 cm & Utmärkt i stad och bebyggelse, och för samband mellan fordon. Många
+			repeatrar. Ingår inte i instegscertifikatet. \\
+	\end{tabular}}
+	\caption{Lämpliga frekvensband amatörradio.}
 \end{table}
 
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 
 \chapter{Användbara webbappar}
+\index{webbappar}
 \index{webappar}
 \index{appar}
 \index{programvara}
 
-Jag har också skrivit några olika webbappar som kan vara bra att ha
-för den som kör radio och det vore roligt om fler kunde ha nytta av
-dem. I detta appendix ska jag beskriva var och en av dem hur de
-fungerar osv.
-
-Här finns två användbara webbappar som ger ledtrådar som behövs för
-att förstå hur utbredningen ser ut just nu och även som kan hjälpa
-till med att beräkna skymningsutbredning. Fenomenen står i
-kapitel~\ref{vågutbredning}.
+Jag har skrivit några webbappar för den som kör radio. Här beskriver jag
+hur var och en av dem fungerar.
 
 \section{Vågutbredning och rymdväder}
+% GRANSKA saknade index
+\index{vågutbredning}
+\index{rymdväder}
+\index{webbapp}
+
+Här finns två webbappar som visar hur utbredningen ser ut just nu och som
+hjälper till att bedöma skymningsutbredning. Fenomenen står i
+kapitel~\ref{vågutbredning}.
 
 \subsection{Rymdväder}
 \label{rymdväderapp}
@@ -301,7 +419,9 @@ status'' säger med ord hur det var i går, hur det är i dag och vad som
 väntar i morgon. Längst ned ligger den engelska WWV-bulletinen, för den
 som vill läsa originalet.
 
-I rutan ''MUF från Norra mellansverige'' står tre frekvenser. LUF är samma
+% GRANSKA tidigare: I rutan ''MUF från Norra mellansverige'' står tre
+%frekvenser.
+I rutan ''MUF från norra Mellansverige'' står tre frekvenser. LUF är samma
 lägsta DX-frekvens som på mätaren. F2-NVIS ligger nära den kritiska
 frekvensen och är taket för ett brant hopp, det regionala, oftast 160, 80,
 60 och ibland 40\,m. F2-MUF är taket för DX på 3\,000\,km. Ska man långt
@@ -401,6 +521,10 @@ gränslinjen.
 
 
 \section{Träning, bandplaner och övrigt}
+% GRANSKA saknade index
+\index{träning}
+\index{bandplan}
+\index{telegrafi}
 
 \subsection{Tempus}
 \index{Tempus}
@@ -411,13 +535,17 @@ gränslinjen.
 
 \url{https://tempus.avitec.se}
 
-Denna app är en enkel radiorumsklocka som visar vad klockan är i UTC
-samt även lokal tid med en extra timvisare i avvikande färg. Det är
-praktiskt när man behöver ha koll på tiden. Under finns också klockan
-även som digital för lättare avläsning. Den har även traditionella
-fält när radiotystnad ska råda maritimt för att lyssna efter
-nödsignaler på telegrafi och på telefoni.
-
+% GRANSKA tidigare:
+% GRANSKA Denna app är en enkel radiorumsklocka som visar vad klockan är i UTC
+% GRANSKA samt även lokal tid med en extra timvisare i avvikande färg. Det är
+% GRANSKA praktiskt när man behöver ha koll på tiden. Under finns också klockan
+% GRANSKA även som digital för lättare avläsning. Den har även traditionella
+% GRANSKA fält när radiotystnad ska råda maritimt för att lyssna efter
+% GRANSKA nödsignaler på telegrafi och på telefoni.
+Tempus är en enkel klocka för radiorummet. Den visar UTC och lokal tid,
+med en extra timvisare i avvikande färg. Under urtavlan visas tiden också
+digitalt. Appen markerar de traditionella tystnadsperioderna till sjöss,
+då man lyssnar efter nödsignaler på telegrafi och telefoni.
 
 \subsection{Tut}
 \index{Tut}
@@ -429,22 +557,23 @@ nödsignaler på telegrafi och på telefoni.
 
 \url{https://tut.avitec.se}
 
-En app för att öva sig på mottagning för radiotelegrafi genom den
-metod som använts bland annat inom svenska försvaret. Appen bygger på
-ett antal olika källor på webben (dessa finns redovisade i hjälpen)
-och börjar med att lära ut två stycken bokstäver vilket genom ett
-antal lektioner byggs upp mer och mer.
+Tut är en app för att öva mottagning av radiotelegrafi med den metod som
+bland annat använts inom svenska försvaret. Källorna står i hjälpen.
+Appen börjar med två bokstäver och bygger sedan på med fler genom ett
+antal lektioner.
 
-Inlärningen sker genom så kallad ''spärrad sändning'' vilket betyder
-att man har ett ökat teckenmellanrum till en början för att man ska
-hinna tänka efter lite och skriva ner.
+Inlärningen sker med så kallad spärrad sändning. Teckenmellanrummet är
+först längre, så att man hinner tänka efter och skriva ner tecknet.
 
-Träningen bör utföras i pass om max 20 minuter och lite varje
-dag. Tränar man på det viset kan man snart lära sig ta mot och sända
-morse i ca 80 tecken / minut vilket var det gamla kravet för
-A-certifikat. Det tar ungefär 4--6 månaders av nötning för att bli
-hygglig på mottagningen. Den som är musikalisk har en stor fördel men
-det är verkligen inte ett krav för den som ska bli telegrafist.
+Träna i pass om högst 20 minuter, lite varje dag. Då kan man så
+småningom ta emot och sända morse i cirka 80 tecken per minut, vilket
+var det gamla kravet för A-certifikat. Det tar ungefär 4--6 månader av
+regelbunden träning att bli hygglig på mottagningen. Den som är
+musikalisk har en fördel, men det är inget krav.
+
+Nuvarande amatörradiocertifikat har inget krav på morsekunskaper. Men det är ett
+utmärkt kommunikatonshjälpmedel i kris eftersom det fungerar under mycket svåra
+förhållanden.
 
 \subsection{Remsan}
 \index{Remsan}
@@ -455,14 +584,13 @@ det är verkligen inte ett krav för den som ska bli telegrafist.
 
 \url{https://remsa.avitec.se}
 
-Denna app visar en bandplan för amatörradio i Sverige baserad dels på
-internationella överenskommelser, lagstiftning men också SSA:s
-rekommendationer och den bandplan som är antagen i Sverige. Remsan
-visar var vilka effekter är tillåtna om Contest (radiotävnling) är
-tillåtet i bandet, vilka bandbredder som är tillgängliga för olika
-frekvenser och mycket mer.
+Remsan visar bandplanen för amatörradio i Sverige. Den bygger på
+internationella överenskommelser, lagstiftning, SSA:s rekommendationer
+och den bandplan som är antagen i Sverige. Appen visar vilka effekter
+som är tillåtna, om contest är tillåten i bandet, vilka bandbredder som
+gäller på olika frekvenser och mer därtill.
 
-Anpassad för mobiltelefon för enkel användning.
+Den är anpassad för mobiltelefon.
 
 \section{QSO-logg}
 \index{QSO-logg}
@@ -476,21 +604,18 @@ Anpassad för mobiltelefon för enkel användning.
 
 \url{https://qso.avitec.se}
 
-Ett loggprogram för amatörradioförbindelser. Loggar de vanliga datat
-som man vill ha, tidpunkt, frekvens, band, motstation,
-signalrapporter, lokator, QTH, namn och så vidare.
+QSO-logg är ett loggprogram för amatörradioförbindelser. Den sparar tidpunkt,
+frekvens, band, motstation, signalrapporter, lokator, QTH, namn och övriga
+vanliga uppgifter.
 
-Det som är unikt med denna är att all data ligger enbart i din
-webläsare vilket gör att du enkelt kan köra den på vilken maskin som
-helst. När du är klar tar du och laddar ner loggen i ADIF-formatet och
-sedan kan du ladda upp den till vilken onlinelogg du så önskar eller
-importera den till ett annat loggprogram.
+All data ligger i webbläsaren, så loggen går att köra på vilken dator
+som helst. När man är klar laddar man ner loggen i ADIF-format och kan
+sedan ladda upp den till en onlinelogg eller importera den i ett annat
+loggprogram.
 
-Det finns ett contestläge också och en avancerad inställningssida där
-du kan mata in diverse olika saker.
+Det finns ett contestläge och en inställningssida för egna uppgifter.
 
-Loggprogrammet har även uppslag på anropssignaler både i SM-Callbook
-från SSA samt QRZ.COM och integrerar även appen ''Remsa'' beskriven
-ovan liksom ett aktivt DX-kluster (Webspider) som du kan ansluta
-till. Matar du också in ditt QTH eller Lokator försöker den även
-beräkna avståndet mellan dig och motstationen.
+Loggen slår upp anropssignaler i SM-Callbook från SSA och på QRZ.com.
+Den har också Remsan inbyggd och kan ansluta till ett DX-kluster
+(Webspider). Om QTH eller lokator är ifyllt försöker den beräkna
+avståndet till motstationen.
