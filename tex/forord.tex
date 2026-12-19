@@ -5,15 +5,23 @@
 \index{förord}
 
 Det här är den tolfte utgåvan, och den är fortfarande preliminär. Det
+% tidigare: största som hänt sedan förra utgåvan är att vågutbredning, rymdväder
+% tidigare: och antenner har fått ett eget kapitel.
 största som hänt sedan förra utgåvan är att vågutbredning, rymdväder
-och antenner har fått ett eget kapitel. Varje kapitel har också fått
+och antenner har fått ett eget kapitel, se
+kapitel~\ref{vågutbredning} och~\ref{sec:antenner}. Varje kapitel har också fått
 en egen innehållsförteckning, så att det går lättare att hitta både
 på skärm och på läsplatta.
 
-Jag har fyllt på med flygets frekvenser på VHF och HF, med DTMF, och
-med en förklaring av ändringarna i den marina VHF-kanalplanen,
-inklusive VDES. En del tabeller är uppdaterade och en del stavfel är
-rättade. Hittar du något som är fel, eller som saknas, så hör av dig.
+% tidigare: Jag har fyllt på med flygets frekvenser på VHF och HF, med DTMF, och
+% tidigare: med en förklaring av ändringarna i den marina VHF-kanalplanen,
+% tidigare: inklusive VDES.
+Jag har fyllt på med flygets frekvenser på VHF och HF,
+avsnitt~\ref{sec:flyg-vhf} och~\ref{sec:flyg-hf}, med DTMF,
+avsnitt~\ref{DTMF}, och med en förklaring av ändringarna i den marina
+VHF-kanalplanen, avsnitt~\ref{sec:marin-vhf}, inklusive VDES. En del
+tabeller är uppdaterade och en del stavfel är rättade. Hittar du något
+som är fel, eller som saknas, så hör av dig.
 
 Detta är den 12:e utgåvan av min radiohandbokt, projektet som började
 i en liten timmerstuga i Sorunda för 11 år sedan när jag fick lite
@@ -27,9 +35,14 @@ hörde av sig och sade att de hade nytta av den vilket var
 roligt. Efter det har jag uppdaterat boken ungefär en gång per år med
 nyheter och förbättringar, och så även denna gång.
 
+% tidigare: kapitlet om radioberäkningar har utökats med en del nytt även där
 Det finns ganska mycket nytt material i denna utgåva som handlar om
-bland annat vågutbredning på kortvåg, gränsvåg och VHF, kapitlet om
-radioberäkningar har utökats med en del nytt även där och jag hoppas
+% tidigare: bland annat vågutbredning på kortvåg, gränsvåg och VHF, avsnittet om
+% tidigare: radioberäkningar, avsnitt~\ref{sec:radioberakningar}, har utökats med
+bland annat vågutbredning på kortvåg, gränsvåg och VHF,
+kapitel~\ref{vågutbredning}, och avsnittet om
+radioberäkningar, avsnitt~\ref{sec:radioberakningar}, har utökats med
+en del nytt även där och jag hoppas
 att du som läsare kommer finna mycket intressant och nöjaktigt i
 boken.
 
@@ -89,11 +102,15 @@ alla utdrag ur den.
 \index{upplaga}
 
 \begin{itemize}%[label={\\--}]
-        \item Flygfrekvenser, VHF inom landet och HF över Atlanten.
+        % tidigare: Flygfrekvenser, VHF inom landet och HF över Atlanten.
+        \item Flygfrekvenser, VHF inom landet och HF över Atlanten,
+	      avsnitt~\ref{sec:flyg-vhf} och~\ref{sec:flyg-hf}.
 
 	\item DTMF-toner, avsnitt \ref{DTMF}.
 
-	\item Marin VHF: kanalplanen från 2022 samt VDES / VDE-SAT nu uppdaterad.
+	% tidigare: Marin VHF: kanalplanen från 2022 samt VDES / VDE-SAT nu uppdaterad.
+	\item Marin VHF: kanalplanen från 2022 samt VDES / VDE-SAT nu uppdaterad,
+	      avsnitt~\ref{sec:marin-vhf}.
 
 	\item \todo{Granska detta}
 	      Vågutbredning omarbetad, kapitel \ref{vågutbredning}:
@@ -101,22 +118,28 @@ alla utdrag ur den.
 	      tropo, meteorscatter och greyline. Band för band från
 	      160\,m till 2\,m, med gränsvåg och 60\,m.
 
-	    \item Rymdväder utbyggt: solfackla, PCA, CME, koronahål, norrsken
+	    % tidigare: Rymdväder utbyggt: solfackla, PCA, CME, koronahål, norrsken
+	    % tidigare: och bandval. Hör ihop med Rymdväderappen.
+	    \item Rymdväder utbyggt, avsnitt~\ref{sec:rymdvader}: solfackla, PCA, CME, koronahål, norrsken
 	      och bandval. Hör ihop med Rymdväderappen.
 
-	    \item Antenner att bygga själv: dipol, doublet,
+	    % tidigare: Antenner att bygga själv: dipol, doublet,
+	    \item Antenner att bygga själv, kapitel~\ref{sec:antenner}: dipol, doublet,
               off-center, vertikal, ändmatad halvvåg, yagi,
               polarisation, VHF/70\,cm, portabelt samt matning och
               anpassning.
 
-	    \item Radioberäkningar för VHF/UHF: Fresnelzon, tvåstråleutbredning,
+	    % tidigare: Radioberäkningar för VHF/UHF: Fresnelzon, tvåstråleutbredning,
+	    \item Radioberäkningar för VHF/UHF, avsnitt~\ref{sec:radioberakningar}: Fresnelzon, tvåstråleutbredning,
 	      länkbudget med exempel, avstånd och bäring ur lokator,
 	      antennlängd.
 
-	    \item Webbappar: Rymdväder (\ref{rymdväderapp}), greyline/termin
+	    % tidigare: Webbappar: Rymdväder (\ref{rymdväderapp}), greyline/termin
+	    \item Webbappar, bilaga~\ref{sec:webbappar}: Rymdväder (\ref{rymdväderapp}), greyline/termin
 	      (\ref{termin}), Tempus, Tut, Remsan och QSO-logg.
 
-	    \item Instegscert informationen uppdaterad
+	    % tidigare: Instegscert informationen uppdaterad
+	    \item Instegscertifikatet, avsnitt~\ref{sec:instegscertifikat}, är uppdaterat.
 
 	    \item SWEN i testfas med kommersiella operatörer. RAKEL planeras
 	      avvecklas 2030. Ansvarig myndighet är MCF.

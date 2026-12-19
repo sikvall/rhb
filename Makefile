@@ -1,4 +1,4 @@
-VERSION=12-RC1
+VERSION=12-RC2
 XINDEX_UCA:=$(shell xindex --help 2>&1 | grep -q -- '-u,' && echo -u)
 
 all:

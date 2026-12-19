@@ -2,6 +2,7 @@
 % !TeX spellcheck = sv_SE
 
 \chapter{Frekvenser}
+\label{sec:frekvenser}
 \index{frekvens}
 \index{frekvenslista}
 
@@ -147,8 +148,10 @@ lägsta frekvenserna.
 \index{utbredning!frekvensband}
 
 För radioamatörer delar man in frekvensbanden i långvåg, mellanvåg, kortvåg,
+% tidigare: Dessa har olika utbredningsegenskaper.
 VHF, UHF och SHF beroende på frekvens, se tabellen under avsnitt
-\ref{frekvens-vaglangd}. Dessa har olika utbredningsegenskaper.
+\ref{frekvens-vaglangd}. Dessa har olika utbredningsegenskaper, se
+kapitel~\ref{vågutbredning}.
 
 \subsection{Långvåg}
 \index{långvåg}
@@ -177,7 +180,7 @@ vara ungefär 2-5 sekunder.
 
 Det finns även andra typer av fädning som kan uppstå genom reflexer eller
 andra utbredningsfenomen men de är mer sällsynta på mellanvåg och ses främst
-på VHF/UHF.}.
+på VHF/UHF. Se avsnitt~\ref{sec:fadning}.}.
 
 Särskilt utmärkande för mellanvågen är den i det närmaste avsaknanden av
 skipzon eftersom mark- och rymdvåg kompletterar och i regel överlappar
@@ -393,6 +396,7 @@ I föregående tabell ligger band IV och band V inom gränserna för UHF.
 \index{HF!allmänna frekvenser}
 
 \subsection{PR-bandet 27 MHz}
+\label{sec:pr-bandet}
 \index{privatradio}
 \index{PR-bandet}
 \index{27 MHz}
@@ -403,8 +407,9 @@ många egenskaper med 31\,MHz jaktradiobandet men är ett band som är äldre oc
 mer etablerat.
 
 Maximal uteffekt på bandet är 4~W RMS ERP\footnote{PTSFS 2025:1. \href{https://pts.se/contentassets/b05c8a7d01a64783aafc6a19e1b78590/ptsfs-2025-1-foreskrifter-om-undantag-fran-tillstandsplikt-for-anvandning-av-vissa-radiosandare.pdf}{Föreskriften (pdf)} och \href{https://pts.se/regelbibliotek/foreskrifter-ptsfs-20251-om-undantag-fran-tillstandsplikt-for-anvandning-av-vissa-radiosandare/}{översikt hos PTS}.} dvs antennvinst överstigande en
+% tidigare: 1/2-vågs dipol (0 dBd, 2,15 dBi) måste inräknas i effekten
 1/2-vågs dipol (0 dBd, 2,15 dBi) måste inräknas i effekten efter avdrag för
-matningsförlust. Modulationsslag AM, FM och SSB (primärt används USB) är
+matningsförlust, se avsnitt~\ref{sec:eirp}. Modulationsslag AM, FM och SSB (primärt används USB) är
 tillåtet på alla kanaler i dag. Traditionellt används kanal 24 för USB men i
 dag får vilken kanal som helst användas. För just SSB tillåts 12~W ERP.
 
@@ -473,6 +478,7 @@ kontrollera bestämmelserna innan en frekvens brukas.
 Effekten i tabellen är utstrålad effekt PEP om inte annat anges.
 
 \subsection{Jaktfrekvenser 31 MHz}
+\label{sec:jakt-31}
 \index{jakt!radio}
 \index{31 MHz}
 \index{jaktfrekvens}
@@ -546,12 +552,16 @@ fungerar det bra. Antennerna är dock betydligt mindre skrymmande än de för
 
 På bandet kör man FM uteslutande och det rekommenderas att man skaffar en
 radio med signalstyrkemätare då man på FM inte kan höra lika väl om man är
-störd, däremot syns det ju på S-metern om man har störningar. Bandet lider
+% tidigare: däremot syns det ju på S-metern om man har störningar.
+störd, däremot syns det ju på S-metern, se avsnitt~\ref{sec:s-varden},
+om man har störningar. Bandet lider
 något av störningar i urbana miljöer men på landsbygden brukar det vara tyst
 och fint.
 
 Användningen av bandet regleras i PTS föreskrift Undantag från Tillståndsplikt\footnote{PTSFS 2025:1. \href{https://pts.se/contentassets/b05c8a7d01a64783aafc6a19e1b78590/ptsfs-2025-1-foreskrifter-om-undantag-fran-tillstandsplikt-for-anvandning-av-vissa-radiosandare.pdf}{Föreskriften (pdf)} och \href{https://pts.se/regelbibliotek/foreskrifter-ptsfs-20251-om-undantag-fran-tillstandsplikt-for-anvandning-av-vissa-radiosandare/}{översikt hos PTS}.}
-och innebär att man får använda max 25\,W ERP (dvs för en dipolantenn), max
+% tidigare: max 25\,W ERP (dvs för en dipolantenn)
+och innebär att man får använda max 25\,W ERP (dvs för en dipolantenn),
+se avsnitt~\ref{sec:eirp}, max
 10\% sändningscykel (dvs 6 min/timme), en kanalbredd om 25\,kHz och det finns
 8 stycken kanaler upplåtna för landmobil radio. I strikt mening är inte
 kommunikation bas-bas egentligen tillåten eftersom det är landmobil trafik som
@@ -688,7 +698,9 @@ samt 6,25\,kHz kanaler finns också ute nu och kan ses i tabell
 SRBR är ett ej tillståndspliktigt frekvenssegment\footnote{PTSFS 2025:1. \href{https://pts.se/contentassets/b05c8a7d01a64783aafc6a19e1b78590/ptsfs-2025-1-foreskrifter-om-undantag-fran-tillstandsplikt-for-anvandning-av-vissa-radiosandare.pdf}{Föreskriften (pdf)} och \href{https://pts.se/regelbibliotek/foreskrifter-ptsfs-20251-om-undantag-fran-tillstandsplikt-for-anvandning-av-vissa-radiosandare/}{översikt hos PTS}.} som används för
 yrkesmässig radiotrafik.
 
-Rekommendationen är att man skall använda CTCSS eller motsvarande för
+% tidigare: Rekommendationen är att man skall använda CTCSS eller motsvarande för
+Rekommendationen är att man skall använda CTCSS, se
+avsnitt~\ref{sec:ctcss}, eller motsvarande för
 att undvika störa och bli störd av andra stationer som delar
 frekvenserna.
 
@@ -727,6 +739,7 @@ Kanalraster. Denna frekvenstabell blir lite mer komplicerad.
 \end{table}
 
 \section{Marina VHF-frekvenser (SRC)}
+\label{sec:marin-vhf}
 \index{marinradio}
 \index{VHF!marin}
 \index{SRC}
@@ -740,8 +753,10 @@ marin HF/MF som benämns som LRC, \textit{long range communication}.
 För att ta provet kan man kontakta NFB, nämnden för båtlivsutbildning. De har
 kurser och digital examinering för kompetensbeviset.\footnote{Nämnden för båtlivsutbildning, \href{https://batlivsutbildning.se/product/src-intyg/}{SRC-intyg}.}
 
+% tidigare: det internationella (ITU) bokstaveringsalfabetet
 På de marina frekvenserna använder man det internationella (ITU)
-bokstaveringsalfabetet oavsett vilket språk man sedan kommunicerar på. Det
+bokstaveringsalfabetet oavsett vilket språk man sedan kommunicerar på,
+se avsnitt~\ref{sec:bokstavering-itu}. Det
 gäller SRC såväl som LRC.
 
 Marinbandet på VHF består både av duplex- och simplexkanaler. Simplexkanalerna
@@ -887,7 +902,9 @@ Dessa kanaler är markerade med asterisk (*) i tabellen.\footnote{ITU, \href{htt
 \index{radiohorisont}
 % Frekvenser kontrollerade 250428
 
-Radiohorisonten är beräknad i nautiska mil, skeppet lägger till sin egen\footnote{Stockholm Radio, \href{https://stockholmradio.se/frekvenstabeller/}{frekvenstabeller}. Sjöfartsverket, \href{https://www.sjofartsverket.se/sv/tjanster/transporter-och-farleder2/bygg-och-teknik/svensk-kustradio/}{svensk kustradio}.}
+% tidigare: Radiohorisonten är beräknad i nautiska mil
+Radiohorisonten, se avsnitt~\ref{sec:radiohorisont}, är beräknad i
+nautiska mil, skeppet lägger till sin egen\footnote{Stockholm Radio, \href{https://stockholmradio.se/frekvenstabeller/}{frekvenstabeller}. Sjöfartsverket, \href{https://www.sjofartsverket.se/sv/tjanster/transporter-och-farleder2/bygg-och-teknik/svensk-kustradio/}{svensk kustradio}.}
 radiohorisont för att bestämma om det går att nå kuststationen eller ej.
 
 \subsubsection{Ostkusten}
@@ -1026,8 +1043,10 @@ Tillträde till marina banden på MF och HF kräver ett godkänt kompetensprov o
 licens från PTS.\footnote{PTS, \href{https://pts.se/tillstand-och-anmalan/radio/maritim-radio/}{maritim radio}.} 
 LRC {\textit long range communication} inkluderar även marin VHF, dvs SRC.
 
+% tidigare: det internationella (ITU) bokstaveringsalfabetet
 På de marina frekvenserna använder man det internationella (ITU)
-bokstaveringsalfabetet oavsett vilket språk man sedan kommunicerar på. Det
+bokstaveringsalfabetet oavsett vilket språk man sedan kommunicerar på,
+se avsnitt~\ref{sec:bokstavering-itu}. Det
 gäller SRC såväl som LRC.
 
 De marina HF-banden är uppdelade på ett antal band. Det finns en
@@ -1099,6 +1118,7 @@ G &       &       &       &        & 16 546 & 18 843 & 22 177 & 25 118 \\
 \newpage
 
 \section{Flyg VHF}
+\label{sec:flyg-vhf}
 \index{flygradio}
 \index{flyg!VHF}
 \index{AM!flygradio}
@@ -1240,6 +1260,7 @@ säkerheten.
 
 
 \section{Flyg HF}
+\label{sec:flyg-hf}
 \index{flyg!HF}
 \index{VOLMET}
 \index{MWARA}
@@ -1340,6 +1361,7 @@ Exakt passning styrs av Shanwick/Gander efter utbredning, inte av fasta stjärnm
 
 
 \section{Amatörradiofrekvenser LF--HF}
+\label{sec:bandplaner-hf}
 \index{amatörradio!HF}
 \index{bandplan!HF}
 \index{amatörradiofrekvens}
@@ -1474,6 +1496,7 @@ för respektive 12,5~kHz steg och 10~kHz för kortvåg.
 
 
 \subsection{FM-kanaler 2 m-bandet}
+\label{sec:fm-2m}
 \index{2 m}
 \index{FM!2 m}
 \index{amatörradio!2 m}
@@ -1588,6 +1611,7 @@ aktivitetscenter som det numera kallas).
 \begin{landscape}
 
 \subsection[Repeatrar distrikt 0]{Repeatrar distrikt 0\protect\footnotemark}
+\label{sec:repeaterlistor}
 \index{repeater}
 \index{repeater!distrikt 0}
 \index{amatörradio!repeater}

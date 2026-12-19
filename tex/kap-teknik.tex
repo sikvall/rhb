@@ -2,6 +2,7 @@
 % !TeX spellcheck = sv_SE
 
 \chapter{Teknik}
+\label{sec:teknik}
 \index{teknik}
 \index{decibel}
 \index{modulation}
@@ -17,8 +18,9 @@
 I det här kapitlet går vi igenom begrepp som behövs när man räknar på
 en radioförbindelse: decibel, effekt, antennvinst, S-värden, modulation,
 brus, subtoner, lokator och missanpassning. Sist kommer beräkningar för
+% tidigare: står i kapitlet om vågutbredning, och antennerna i
 VHF och UHF, från radiohorisont till länkbudget. Vågutbredningen i sig
-står i kapitlet om vågutbredning, och antennerna i
+står i kapitel~\ref{vågutbredning}, och antennerna i
 avsnitt~\ref{sec:antenner}.
 
 \vfill \minitoc
@@ -115,6 +117,7 @@ Tabellen nedan ger några vanliga effekter i båda måtten.
 \end{table}
 
 \subsection{Antennvinst i dBi och dBd}
+\label{sec:antennvinst}
 \index{decibel!dBi}
 \index{decibel!dBd}
 \index{antennvinst}
@@ -203,8 +206,11 @@ kort och i stort sett förlustfri matarledning får radion då ge högst
 $15/1{,}64 \approx 9$\,W till antennen. Har kabeln dämpning får radion
 ge mer, så länge effekten som lämnar antennen, omräknad till EIRP, inte
 överstiger 15\,W. En verklig dipols vinst beror på höjd och mark, så
-9\,W är det teoretiska fallet. 60\,m ingår inte i instegscertifikatet.
-För SSB rekommenderar bandplanen USB.
+% tidigare: 60\,m ingår inte i instegscertifikatet.
+% tidigare: För SSB rekommenderar bandplanen USB.
+9\,W är det teoretiska fallet. 60\,m ingår inte i instegscertifikatet,
+se avsnitt~\ref{sec:instegsband}.
+För SSB rekommenderar bandplanen USB, se avsnitt~\ref{sec:bandplan-60m}.
 
 \clearpage
 
@@ -289,8 +295,9 @@ tonfrekvens. Bandbredden blir då omkring 180\,kHz, inte 75\,kHz.
 
 För SSB ligger den utsända signalen på ena sidan om den inställda
 frekvensen $f$, som är den undertryckta bärvågen. Med 3\,kHz bandbredd
+% tidigare: Bandplanen för 80\,m anger 2700\,Hz och telefoni från 3600\,kHz.
 når USB upp till $f+3$\,kHz, och LSB ned till $f-3$\,kHz. Bandplanen
-för 80\,m anger 2700\,Hz och telefoni från 3600\,kHz. Med LSB i den
+för 80\,m, avsnitt~\ref{sec:bandplan-80m}, anger 2700\,Hz och telefoni från 3600\,kHz. Med LSB i den
 undre kanten ska radion därför stå på ungefär 3603\,kHz. Ta gärna lite
 marginal och använd till exempel 3605\,kHz.
 
@@ -469,8 +476,11 @@ Enkelt sidband förkortas ESB eller SSB, {\it single sideband}. På
 amatörband under 10\,MHz används LSB, det lägre sidbandet. Över
 10\,MHz används USB, det övre sidbandet. Det är en tradition, men den
 följs så allmänt att fel sidband gör talet obegripligt. Rytmen kan
-ändå höras som mänskligt tal. Ett undantag är 60\,m, där bandplanen
-rekommenderar USB trots att bandet ligger under 10\,MHz.
+% tidigare: Ett undantag är 60\,m, där bandplanen
+% tidigare: rekommenderar USB trots att bandet ligger under 10\,MHz.
+ändå höras som mänskligt tal. Ett undantag är 60\,m, där bandplanen,
+avsnitt~\ref{sec:bandplan-60m}, rekommenderar USB trots att bandet
+ligger under 10\,MHz.
 
 Figur~\ref{fig:ssb} visar de två sidbanden var för sig. Bärvågen är
 undertryckt och ritad streckad. Vid LSB ligger talet under den
@@ -747,6 +757,7 @@ lägre brus i mottagaren.
 
 
 \section{CTCSS-subtoner}
+\label{sec:ctcss}
 \index{CTCSS}
 \index{CTCSS!frekvenser}
 \index{frekvenser!CTCSS}
@@ -757,7 +768,9 @@ lägre brus i mottagaren.
 Inom amatörradio används ofta subtoner, CTCSS,\footnote{CTCSS betyder
 {\it Continuous Tone-Coded Squelch System}. Tonen ligger under
 talbandet och används för att öppna en mottagare eller en repeater.}
-för att öppna repeatrar. På PMR446 används subtoner för att skilja
+% tidigare: för att öppna repeatrar. På PMR446 används subtoner för att skilja
+för att öppna repeatrar, se avsnitt~\ref{sec:repeatrar}. På PMR446
+används subtoner för att skilja
 grupper åt på samma kanal. De vanliga tonerna är:
 
 \begin{table}[H]
@@ -876,8 +889,9 @@ latitud. Fler tecken kan läggas till när positionen behöver anges
 noggrannare. Systemet används i loggprogram och tävlingar, och det
 fungerar internationellt utan lokala ortsnamn.
 
+% tidigare: avsnittet om radioberäkningar för VHF och UHF.
 Avstånd och bäring mellan två lokatorer räknas i
-avsnittet om radioberäkningar för VHF och UHF.
+avsnitt~\ref{sec:radioberakningar}.
 
 \begin{figure}[h]
 	\centering
@@ -886,7 +900,9 @@ avsnittet om radioberäkningar för VHF och UHF.
 	Bild: Mysid, Wikimedia Commons, public domain.}
 \end{figure}
 
-Ett fält är ett stort område. I trafik används därför oftast minst de
+% tidigare: Ett fält är ett stort område. I trafik används därför oftast minst de
+Ett fält är ett stort område. I trafik, kapitel~\ref{sec:trafik},
+används därför oftast minst de
 fyra första tecknen. Då blir rutan ungefär så stor som en kommun.
 Oftast används också smårutan, de två sista tecknen. Den är ungefär
 så stor som en mindre tätort. JP80TM är en sådan ruta vid
@@ -950,8 +966,9 @@ med den karakteristiska impedansen 50\,$\Omega$.
 Om impedanserna inte stämmer reflekteras en del av signalen. Det ger
 sämre verkningsgrad. Vid sändning kan den reflekterade effekten värma
 slutsteget, och impedansen som slutsteget ser kan hamna i ett
+% tidigare: avsnittet om länkbudget.
 ogynnsamt läge. Hur stor den förlusten blir i decibel räknas i
-avsnittet om länkbudget. Vid måttlig missanpassning är kabeldämpningen
+avsnitt~\ref{sec:lankbudget}. Vid måttlig missanpassning är kabeldämpningen
 ofta större än reflektionsförlusten.
 
 \subsection{Stående våg}
@@ -1020,6 +1037,7 @@ Där RL är return loss i dB och VSWR är ståendevågförhållandet, exempelvis
 \end{table}
 
 \section{Radioberäkningar för VHF och UHF}
+\label{sec:radioberakningar}
 \index{VHF}
 \index{UHF}
 \index{radiohorisont}
@@ -1074,6 +1092,7 @@ Optisk sikt, utan den extra refraktionen, använder 3,57 i stället för
 
 
 \subsection{Första Fresnelzonen}
+\label{sec:fresnel}
 \index{Fresnelzon}
 \index{Fresnelzon!första}
 \index{siktlinje}
@@ -1326,6 +1345,7 @@ bättre. Vinklarna i formeln ska vara i radianer och $R = 6371$\,km:
 \end{align}
 
 \subsection{Antennlängd}
+\label{sec:antennlangd}
 \index{våglängd}
 \index{antenn!längd}
 \index{dipol!längd}
@@ -1344,7 +1364,8 @@ kortare på grund av ändeffekten, cirka $142/f$ till $143/f$. En
 kvartsvågsvertikal är cirka $71/f$. Rör och grova element på VHF har
 mindre ändeffekt än tunn tråd och blir därför något längre än
 tråddipolen.
+% tidigare: som passar en viss väg står i kapitlet om vågutbredning.
 Mer om antennerna finns i avsnitt~\ref{sec:antenner}. Vilken antenn
-som passar en viss väg står i kapitlet om vågutbredning.
+som passar en viss väg står i avsnitt~\ref{sec:antenn-utbredning}.
 
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%

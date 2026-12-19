@@ -7,7 +7,8 @@ kortvågens rymdvåg och på hur rymdvädret ändrar den. Vilken antenn som
 passar vägen tas upp i slutet. Själva bygget står i antennkapitlet,
 avsnitt~\ref{sec:antenner}. Vi går också igenom andra utbredningsformer,
 som sporadiskt E och troposfärutbredning.
-learpage
+
+\clearpage
 
 
 \label{vågutbredning}
@@ -94,7 +95,8 @@ vanlig station, och inte en räckviddsgaranti.}
 Markvågen går längs marken och finns där även när jonosfären inte samarbetar,
 medan NVIS kommer uppifrån och täcker den ring som markvågen inte orkar ut till.
 På 160 och 80\,m har man ofta båda samtidigt, och de kan blandas i mottagaren så
-att signalen fadar. Det tas upp under avsnittet om fädning.
+% tidigare: Det tas upp under avsnittet om fädning.
+att signalen fadar. Det tas upp i avsnitt~\ref{sec:fadning}.
 
 På VHF och uppåt hjälper det mycket med en hög placering av radioutrustningen,
 eller snarare dess antenn. En antenn på taket ser betydligt längre än en
@@ -276,8 +278,9 @@ positivt laddade joner. Det är de lättare elektronerna som böjer av
 radiosignalen genom refraktion.
 
 Protoner i solvinden böjer inte kortvågen. Det gör elektronerna. En skur
-av energirika protoner kan däremot dämpa de låga banden. Det tas upp under
-polarkalottsabsorption (PCA). Även om luften är mycket tunn där uppe räcker elektronerna för att vågen ska brytas i skiktet som är elektriskt ledande.
+av energirika protoner kan däremot dämpa de låga banden. % tidigare: Det tas upp under
+% tidigare: polarkalottsabsorption (PCA).
+Det tas upp i avsnitt~\ref{sec:pca}. Även om luften är mycket tunn där uppe räcker elektronerna för att vågen ska brytas i skiktet som är elektriskt ledande.
 
 Man säger att skiktet speglar radiosignalen, men egentligen böjs den av genom
 refraktion. Det är en liknande process som bryter ljuset när man står vid
@@ -572,8 +575,11 @@ tystare än 160\,m i de flesta tätorter.
 Högsta tillåtna effekt är 15\,W EIRP. NVIS är en kort väg jämfört med DX, så den
 effekten räcker ofta inom Norden när frekvensen ligger rätt. Vad 15\,W EIRP blir
 i radion, ungefär 9\,W i en dipol med kort matarledning, står i teknikkapitlet,
-avsnitt~\ref{sec:eirp}. För SSB rekommenderar bandplanen USB. 60\,m ingår inte i
-instegscertifikatet.
+% tidigare: För SSB rekommenderar bandplanen USB. 60\,m ingår inte i
+% tidigare: instegscertifikatet.
+avsnitt~\ref{sec:eirp}. För SSB rekommenderar bandplanen USB, se
+avsnitt~\ref{sec:bandplan-60m}. 60\,m ingår inte i
+instegscertifikatet, se avsnitt~\ref{sec:instegsband}.
 
 \subsection{Skymningsutbredning, greyline}
 \label{sec:greyline}
@@ -608,7 +614,8 @@ gryning här hör ihop med skymning där borta. 60\,m följer med, fast mindre
 dramatiskt än 80 och 160\,m, och är ofta det användbara bandet om D-skiktet
 redan börjat tätna på morgonen. En tänd lampa i greyline-appen betyder att
 tillfället är inne, inte att bandet är öppet, för absorption, brus och antenn
-avgör resten. Appen beskrivs i bilagan om webbappar, avsnitt~\ref{termin}, och
+% tidigare: Appen beskrivs i bilagan om webbappar, avsnitt~\ref{termin}
+avgör resten. Appen beskrivs i bilaga~\ref{sec:webbappar}, avsnitt~\ref{termin}, och
 ligger på \url{https://termin.avitec.se}.
 
 \subsection{Flera hopp}
@@ -627,6 +634,7 @@ eller tre hopp är vanligt på 20\,m mot DX. Fler hopp går, men signalen
 blir svagare och mer ostadig för varje gång.
 
 \subsection{Fädning}
+\label{sec:fadning}
 \index{fädning}
 \index{QSB}
 \index{vågutbredning!fädning}
@@ -637,7 +645,9 @@ flera vägar i jonosfären eller i en blandning av exempelvis NVIS och
 markvåg. Två vågor som landar i samma mottagare kan därför ligga i fas ena
 stunden och släcka varandra nästa, och hur fort det växlar beror på hur olika
 vägarna är och på hur många som blandas. Styrkan kan sjunka så mycket som 20\,dB
-och sedan komma tillbaka. Det kallas fädning, eller QSB i Q-koden.
+% tidigare: Det kallas fädning, eller QSB i Q-koden.
+och sedan komma tillbaka. Det kallas fädning, eller QSB i Q-koden,
+avsnitt~\ref{sec:q-koder}.
 
 På SSB hörs det som att styrkan ökar och minskar periodiskt och blir svårläst
 och sedan bättre igen. På AM kan bärvågen och sidbanden fada olika, så ljudet
@@ -719,11 +729,14 @@ radiohorisonten, och en antenn på egna taket eller på en höjd räcker längre
 ofta via en repeater som står just på en sådan höjd. En ås i vägen släcker inte
 alltid signalen. Vågen kan böja över kanten, så kallad kniveggsdiffraktion, och
 den kan också dämpas om hindret sticker upp i första Fresnelzonen. Hur
+% tidigare: teknikkapitlet, avsnitt~\ref{sec:radiohorisont}.
 horisonten räknas ur antennhöjden, och hur stor den zonen är, står i
-teknikkapitlet, avsnitt~\ref{sec:radiohorisont}.
+teknikkapitlet, avsnitt~\ref{sec:radiohorisont} och~\ref{sec:fresnel}.
 
 Utöver vardagen finns fyra öppningar som tar 6 och 2\,m långt bortom horisonten.
-De beskrivs var för sig i de följande avsnitten och under norrsken i rymdvädret.
+% tidigare: De beskrivs var för sig i de följande avsnitten och under norrsken i rymdvädret.
+De beskrivs var för sig i de följande avsnitten och i
+avsnitt~\ref{sec:norrsken}.
 
 \begin{table}[H]
 \centering
@@ -802,6 +815,7 @@ går vidare. Ett hopp landar ofta mellan 800 och 2\,000\,km. Höjderna är
 \end{figure}
 
 \section{Troposfärutbredning}
+\label{sec:tropo}
 \index{tropo}
 \index{vågutbredning!tropo}
 \index{inversion}
@@ -899,7 +913,8 @@ kraftigare jonisering kan F-skiktet bära ända upp mot VHF, men oftare
 är det 20--10\,m som öppnar, samtidigt som ett tätt D-skikt dämpar 80
 och 160\,m på dagen. 60\,m dämpas mindre och är ofta fortfarande
 användbart för NVIS. Talen som hör till det här finns i
-Rymdväderappen, bilagan om webbappar, avsnitt~\ref{rymdväderapp},
+% tidigare: Rymdväderappen, bilagan om webbappar, avsnitt~\ref{rymdväderapp},
+Rymdväderappen, bilaga~\ref{sec:webbappar}, avsnitt~\ref{rymdväderapp},
 \url{https://hf.avitec.se}.
 
 \subsection{Solens inverkan}
@@ -1002,6 +1017,7 @@ kan betraktas som räknat i bel.
 \end{table}
 
 \subsubsection{Polarkalottsabsorption, PCA}
+\label{sec:pca}
 \index{PCA}
 \index{polarkalottsabsorption}
 \index{rymdväder!PCA}
@@ -1055,6 +1071,7 @@ Satellitförbindelser kan också störas. Det är en annan mekanism än
 dämpningen på kortvåg, men den kommer ur samma träff.
 
 \subsubsection{Polarsken, Aurora}
+\label{sec:norrsken}
 \index{polarsken} \index{aurora}
 \index{rymdväder!polarsken}
 \index{rymdväder!aurora}
