@@ -1403,8 +1403,10 @@ mobilstationen lyssnar på. Exempel: RV48.
 \centering
 \begin{tabular}{crrlll}
 	\textbf{Band} & \textbf{Startfrekvens} & \textbf{Kanalraster} & \textbf{Duplex} & \textbf{Första kanal} & \textbf{Beräknas}    \\ \hline
-	    6\,m      &            51.000\,MHz &            10.0\,kHz & -600\,kHz       & F00                   & $f=51+k\cdot0,06$    \\
-	              &                        &                      &                 &                       & $k=(f-51)/0,06$      \\ \hline
+	% tidigare: 6\,m      &            51.000\,MHz &            10.0\,kHz & -600\,kHz       & F00                   & $f=51+k\cdot0,06$    \\
+	% tidigare:           &                        &                      &                 &                       & $k=(f-51)/0,06$      \\ \hline
+	    6\,m      &            51.000\,MHz &            10.0\,kHz & -600\,kHz       & F00                   & $f=51+k\cdot0,01$    \\
+	              &                        &                      &                 &                       & $k=(f-51)/0,01$      \\ \hline
 	    2\,m      &           145.000\,MHz &            12.5\,kHz & -600\,kHz       & V00                   & $f=145+k\cdot0,0125$ \\
 	              &                        &                      &                 &                       & $k=(f-145)/0,0125$   \\ \hline
 	   70\,cm     &           430.000\,MHz &            12.5\,kHz & -2000\,kHz      & U000                  & $f=430+k\cdot0,0125$ \\
@@ -1428,8 +1430,28 @@ uppåt.
 bandplanen i IARU region 1.
 \end{itemize}
 
-\textit{OBS!\\ Information om kanalnumreringen för 23\,cm-bandet tas tacksamt
-mot. Maila mig på anders@sikvall.se om du har korrekt information.}
+% tidigare: \textit{OBS!\\ Information om kanalnumreringen för 23\,cm-bandet tas tacksamt
+% tidigare: mot. Maila mig på anders@sikvall.se om du har korrekt information.}
+% uppdaterad 2026-12-22
+% Källa: IARU Region 1 VHF Handbook V10.03 (februari 2026), s. 45-46 och 65
+För 23\,cm-bandet (1240--1300\,MHz) används inte det nyare
+\texttt{F}/\texttt{V}/\texttt{U}-systemet, utan IARU Region 1 rekommenderar
+fortfarande det äldre kanalsystemet med 25\,kHz kanalraster och basfrekvensen
+1297,000\,MHz:\footnote{IARU Region 1, VHF Handbook V10.03, februari 2026,
+s.~45--46 och~65. \href{https://www.iaru-r1.org/wp-content/uploads/2026/02/VHF_Handbook_V10_03_final.pdf}{VHF-handbok (pdf)}. Se \hyperref[sec:lankar-iaru]{Bilaga~C}.}
+
+\begin{itemize}
+\item \textbf{RM0--RM19} (1297,000--1297,475\,MHz): FM- och DV-repeatrar med
+$-6$\,MHz skift (infrekvens 1291,000--1291,475\,MHz). Formel:
+$f = 1297{,}000 + k\cdot 0{,}025$\,MHz.
+\item \textbf{SM20--SM39} (1297,500--1297,975\,MHz): FM- och DV-simplex.
+SM20 (1297,500\,MHz) är FM-anropsfrekvens och SM29 (1297,725\,MHz) är
+anropsfrekvens för digitalt tal (DV).
+\item \textbf{RS1--RS39} (1298,025--1298,975\,MHz): blandad analog och
+digital trafik i 25\,kHz-kanaler. I den nedre delen av bandet förekommer
+dessutom repeaterkanalerna RS1--RS28 (+28\,MHz skift) och R20--R68
+(+35\,MHz skift), se bandplanen för 23\,cm.
+\end{itemize}
 
 \subsection{Införande av 12,5 kHz kanalavstånd}
 \index{kanalavstånd}
@@ -1452,7 +1474,8 @@ för respektive 12,5~kHz steg och 10~kHz för kortvåg.
 	      F &          51,000 &             10,0 &              -100 \\
 	      V &         145,000 &             12,5 &              -600 \\
 	      U &         430,000 &             12,5 &             -2000 \\
-	      M &        1240,000 &               25 &             -6000
+	% tidigare: M &        1240,000 &               25 &             -6000
+	  RM/SM &        1297,000 &               25 &             -6000
 \end{tabular}
 \label{tab:kanalavstand}
 \caption{Kanalavstånd och beteckning olika frekvensband}
@@ -1604,6 +1627,60 @@ aktivitetscenter som det numera kallas).
 
 \normalsize
 
+\subsection{FM-kanaler 23 cm-bandet}
+\index{23 cm!FM}
+\index{FM!23 cm}
+\index{amatörradio!23 cm}
+
+På 23\,cm-bandet används 25\,kHz kanalraster för FM och digitalt tal (DV).
+Simplexkanalerna ligger på 1297,500--1297,975\,MHz (\textbf{SM20--SM39}) och
+repeaterkanalerna på 1297,000--1297,475\,MHz (\textbf{RM0--RM19}) med
+$-6$\,MHz repeaterskift (infrekvens 1291,000--1291,475\,MHz). Ovanför
+simplexsegmentet finns dessutom \textbf{RS1--RS39} (1298,025--1298,975\,MHz)
+för blandad analog och digital trafik i 25\,kHz-kanaler.
+
+\small
+
+% uppdaterad 2026-12-22
+% Källa: IARU Region 1 VHF Handbook V10.03 (februari 2026), s. 45-46
+\begin{longtable}{rrl|rrl}
+\caption{FM-kanaler amatörradion 23\,cm-bandet (simplex)}\\
+\textbf{Frekvens} & \textbf{Kanal} & \textbf{Anm} &
+\textbf{Frekvens} & \textbf{Kanal} & \textbf{Anm} \\ \hline
+
+1297,500 & SM20 & Anrop FM     & 1297,750 & SM30 &              \\
+1297,525 & SM21 &              & 1297,775 & SM31 &              \\
+1297,550 & SM22 &              & 1297,800 & SM32 &              \\
+1297,575 & SM23 &              & 1297,825 & SM33 &              \\
+1297,600 & SM24 &              & 1297,850 & SM34 &              \\
+1297,625 & SM25 &              & 1297,875 & SM35 &              \\
+1297,650 & SM26 &              & 1297,900 & SM36 & Gateway      \\
+1297,675 & SM27 &              & 1297,925 & SM37 & Gateway      \\
+1297,700 & SM28 &              & 1297,950 & SM38 & Gateway      \\
+1297,725 & SM29 & Anrop DV     & 1297,975 & SM39 & Gateway      \\
+\end{longtable}
+
+% uppdaterad 2026-12-22
+% Källa: IARU Region 1 VHF Handbook V10.03 (februari 2026), s. 45-46
+\begin{longtable}{rrl|rrl}
+\caption{Amatörradio repeaterkanaler 23\,cm-bandet ($-6$\,MHz skift)}\\
+\textbf{Ut [MHz]} & \textbf{Kanal} & \textbf{In [MHz]} &
+\textbf{Ut [MHz]} & \textbf{Kanal} & \textbf{In [MHz]} \\ \hline
+
+1297,000 & RM0  & 1291,000 & 1297,250 & RM10 & 1291,250 \\
+1297,025 & RM1  & 1291,025 & 1297,275 & RM11 & 1291,275 \\
+1297,050 & RM2  & 1291,050 & 1297,300 & RM12 & 1291,300 \\
+1297,075 & RM3  & 1291,075 & 1297,325 & RM13 & 1291,325 \\
+1297,100 & RM4  & 1291,100 & 1297,350 & RM14 & 1291,350 \\
+1297,125 & RM5  & 1291,125 & 1297,375 & RM15 & 1291,375 \\
+1297,150 & RM6  & 1291,150 & 1297,400 & RM16 & 1291,400 \\
+1297,175 & RM7  & 1291,175 & 1297,425 & RM17 & 1291,425 \\
+1297,200 & RM8  & 1291,200 & 1297,450 & RM18 & 1291,450 \\
+1297,225 & RM9  & 1291,225 & 1297,475 & RM19 & 1291,475 \\
+\end{longtable}
+
+\normalsize
+
 \clearpage
 
 \begin{landscape}
@@ -1615,6 +1692,8 @@ aktivitetscenter som det numera kallas).
 \index{amatörradio!repeater}
 \footnotetext{SSA, sektion VUSHF, repeater- och fyrkarta. Listorna ändras. \href{https://www.ssa.se/vushf/repeatrar-fyrar/}{Repeatrar och fyrar}. Se \hyperref[sec:lankar-ssa]{Bilaga~C}.}
 
+% uppdaterad 2026-12-22
+% Källa: https://www.ssa.se/vushf/repeatrar-fyrar/
 \begin{longtable}{llllrrlll}
 	\bf Typ  & \bf Mod     & \bf Call & \bf Ort         & \bf Frekvens & \bf Duplex & \bf Access & \bf Lokator & \bf QRV? \\ \hline
 	\endhead
@@ -1629,23 +1708,26 @@ aktivitetscenter som det numera kallas).
 	Repeater & DMR         & SKØQO    & Haninge/Brandb. &     434.5625 &     -2.000 & CC 0       & JO99BE      & QRV      \\
 	Repeater & FM          & SKØQO/R  & Haninge/Brandb. &     145.6875 &     -0.600 & 77.0       & JO99BE      & QRV      \\
 	Repeater & FM          & SKØQO/R  & Haninge/Brandb. &     434.7500 &     -2.000 & 77.0       & JO99BE      & QRV      \\
-	Repeater & FM          & SM5SBI   & Högdalen        &     434.9250 &     -2.000 &            & JO99AG      & Plan     \\
+	% Repeater & FM          & SM5SBI   & Högdalen        &     434.9250 &     -2.000 &            & JO99AG      & Plan     \\
 	Repeater & DMR         & SMØWIU-4 & Högdalen        &     145.5750 &     -0.600 & CC 0       & JO99AF      & QRV      \\
 	Repeater & FM          & SKØMM/R  & Ingarö          &     145.7750 &     -0.600 & 77.0       & JO99GG      & QRV      \\
 	Repeater & FM          & SKØCT/R  & Kista           &    1297.0250 &     -6.000 & Carrier    & JO89XJ      & QRV      \\
 	Repeater & FM          & SKØCT/R  & Kista           &     434.6250 &     -2.000 & 77.0       & JO89XJ      & QRV      \\
-	Link     & FM          & SMØUAO   & Kopparmora      &     434.4875 &            & 91.5       & JO99HI      & QRV      \\
+	% Link     & FM          & SMØUAO   & Kopparmora      &     434.4875 &            & 91.5       & JO99HI      & QRV      \\
 	Repeater & FM          & SKØBJ/R  & Nynäshamn       &     145.7125 &     -0.600 & 123.0      & JO88XV      & QRT      \\
+	Repeater & FM          & SKØMG-2  & Nynäshamn       &     145.7875 &     -0.600 & 77.0       & JO88XV      & QRV      \\
 	Repeater & DMR         & SGØRPF   & Rimbo           &     434.7875 &     -2.000 & CC 0       & JO99BT      & QRV      \\
-	Link     & FM          & SKØMM    & Sandhamn        &     434.3750 &            & 91.5       & JO99KG      & QRV      \\
+	% Link     & FM          & SKØMM    & Sandhamn        &     434.3750 &            & 91.5       & JO99KG      & QRV      \\
 	Repeater & FM/DMR      & SKØRPF   & Sigtuna         &     434.8875 &     -2.000 & 123.0/CC 0 & JO89VP      & QRV      \\
 	Repeater & FM          & SKØNN/R  & Stockholm       &     145.7250 &     -0.600 & 77.0       & JO99AH      & QRV      \\
+	Repeater & FM          & SKØNN    & Stockholm       &     434.9500 &     -2.000 & 77.0       & JO99BG      & QRV      \\
 	Repeater & FM          & SKØRIX   & Stockholm       &     145.6250 &     -0.600 & 77.0       & JO89XJ      & QRV      \\
 	Repeater & DMR         & SKØRYG   & Stockholm c     &     434.9625 &     -2.000 & CC 0       & JO99AI      & QRV      \\
+	Repeater & DMR         & SKØNN-1  & Söder           &     434.9250 &     -2.000 & CC 0       & JO99BH      & QRV      \\
 	Repeater & FM          & SMØYIX/R & Söder           &     434.7250 &     -2.000 & 77.0       & JO99BH      & QRV      \\
 	Repeater & FM          & SKØMG    & Södertälje      &     145.6500 &     -0.600 & 1750/77.0  & JO89TE      & QRV      \\
 	Repeater & DMR         & SMØWIU-2 & Södertälje      &     434.8750 &     -2.000 & CC 0       & JO89TE      & QRV      \\
-	Repeater & DMR         & SKØRMQ   & Tyresö          &     434.5125 &     -2.000 & CC 12      & JO99CH      & QRV      \\
+	% Repeater & DMR         & SKØRMQ   & Tyresö          &     434.5125 &     -2.000 & CC 12      & JO99CH      & QRV      \\
 	Repeater & FM/DMR/C4FM & SKØRMT   & Täby            &     434.7375 &     -2.000 & 77.0       & JO99AK      & QRV      \\
 	Repeater & FM          & SKØRYG   & Uppl. Väsby     &     434.6750 &     -2.000 & 77.0       & JO89XM      & QRV      \\
 	Repeater & DMR         & SKØRYG   & Uppl. Väsby     &     434.7625 &     -2.000 & CC 0       & JO89XM      & QRV      \\
@@ -1666,6 +1748,8 @@ aktivitetscenter som det numera kallas).
 \subsection{Repeatrar distrikt 1}
 \index{repeater!distrikt 1}
 
+% uppdaterad 2026-12-22
+% Källa: https://www.ssa.se/vushf/repeatrar-fyrar/
 \begin{longtable}{llllrrlll}
 	\bf Typ  & \bf Mod & \bf Call & \bf Ort & \bf Frekvens & \bf Duplex & \bf Access & \bf Lokator & \bf QRV? \\ \hline
 	\endhead
@@ -1678,6 +1762,8 @@ aktivitetscenter som det numera kallas).
 \subsection{Repeatrar distrikt 2}
 \index{repeater!distrikt 2}
 
+% uppdaterad 2026-12-22
+% Källa: https://www.ssa.se/vushf/repeatrar-fyrar/
 \begin{longtable}{llllrrlll}
 	\bf Typ  & \bf Mod            & \bf Call  & \bf Ort              & \bf Frekvens & \bf Duplex & \bf Access & \bf Lokator & \bf QRV? \\ \hline
 	\endhead
@@ -1720,14 +1806,16 @@ aktivitetscenter som det numera kallas).
 \subsection{Repeatrar distrikt 3}
 \index{repeater!distrikt 3}
 
+% uppdaterad 2026-12-22
+% Källa: https://www.ssa.se/vushf/repeatrar-fyrar/
 \begin{longtable}{llllrrlll}
 	\bf Typ  & \bf Mod         & \bf Call & \bf Ort               & \bf Frekvens & \bf Duplex & \bf Access         & \bf Lokator & \bf QRV? \\ \hline
 	\endhead
 	Repeater & FM              & SK3RKK   & Alfta                 &     145.7250 &     -0.600 & 1750/127.3         & JP71XF      & QRV      \\
-	Repeater & FM              & SK3RMG   & Bergsjö               &    1297.1000 &     -6.000 & 1750               & JP81MX      & QRV      \\
+	% Repeater & FM              & SK3RMG   & Bergsjö               &    1297.1000 &     -6.000 & 1750               & JP81MX      & QRV      \\
 	Repeater & FM              & SK3RET   & Bollnäs/Arbrå         &     145.6500 &     -0.600 & 1750/127.3/DTMF *5 & JP81CL      & QRV      \\
 	Repeater & FM              & SK3RIN   & Borgsjö               &     145.7000 &     -0.600 & 1750               & JP72WN      & QRV      \\
-	Repeater & FM              & SK3PH/R  & Delsbo                &      29.6900 &     -0.100 &                    & JP81GT      & Plan     \\
+	% Repeater & FM              & SK3PH/R  & Delsbo                &      29.6900 &     -0.100 &                    & JP81GT      & Plan     \\
 	Repeater & FM              & SK3YZ/R  & Forsa                 &     145.6000 &     -0.600 & 127.3              & JP81KQ      & QRV      \\
 	Repeater & FM              & SK3RQE   & Forsa/Storberget      &     145.6750 &     -0.600 & 1750/127.3         & JP81KQ      & QRV      \\
 	Repeater & FM              & SK3RQE   & Forsa/Storberget      &     434.6750 &     -2.000 & 1750/127.3         & JP81KQ      & QRV      \\
@@ -1735,7 +1823,7 @@ aktivitetscenter som det numera kallas).
 	Repeater & DMR             & SK3GK    & Gävle                 &     434.7000 &     -2.000 & CC 3               & JP80NP      & QRV      \\
 	Repeater & FM              & SK3GW    & Gävle                 &     434.8750 &     -2.000 & 1750/127.3/DTMF *  & JP80NP      & QRV      \\
 	Repeater & FM              & SK3RMX   & Hoting/Kyrktåsjö      &     145.6000 &     -0.600 & 1750               & JP74XF      & QRV      \\
-	Hotspot  & D-Star          & SK3GA-B  & Hudiksvall            &     434.4750 &   Duplex 0 & DV Carrier         & JP81NR      & QRT      \\
+	% Hotspot  & D-Star          & SK3GA-B  & Hudiksvall            &     434.4750 &   Duplex 0 & DV Carrier         & JP81NR      & QRT      \\
 	Repeater & FM              & SK3GA/R  & Hudiksvall            &     145.7750 &     -0.600 & 127.3              & JP81NR      & QRT      \\
 	Repeater & FM/DMR          & SK3RHU   & Hudiksvall            &     145.7125 &     -0.600 & 127.3/CC 3         & JP81NR      & QRV      \\
 	Repeater & DMR             & SK3RHU   & Hudiksvall            &     434.5750 &     -2.000 & CC 3               & JP81NR      & QRV      \\
@@ -1754,10 +1842,11 @@ aktivitetscenter som det numera kallas).
 	Repeater & DMR/D-Star      & SK3RFG   & Sundsvall/Klissb.     &     434.8000 &     -2.000 & CC 1               & JP82OJ      & QRV      \\
 	Repeater & D-Star          & SK3RFG-C & Sundsvall/Klissb.     &     145.5875 &     -0.600 & DV Carrier         & JP82OJ      & QRV      \\
 	Repeater & FM              & SK3RYK   & Söderhamn             &     145.7500 &     -0.600 & 1750               & JP81NH      & QRV      \\
-	Repeater & FM              & SK3RYK   & Söderhamn             &     434.7500 &     -1.600 & 1750               & JP81NH      & QRV      \\
+	% Repeater & FM              & SK3RYK   & Söderhamn             &     434.7500 &     -1.600 & 1750               & JP81NH      & QRV      \\
+	Repeater & FM              & SK3RYK   & Söderhamn             &     434.7500 &     -2.000 & 1750               & JP81NH      & QRT      \\
 	Repeater & FM              & SK3RQC   & Vemdalen              &     145.6250 &     -0.600 & 127.3              & JP62XL      & QRV      \\
 	Repeater & FM              & SK3RNJ   & Åre/Åreskutan         &     145.7250 &     -0.600 & 141.3              & JP63MK      & QRV      \\
-	Repeater & FM              & SM3LEI/R & Årsunda               &     434.6500 &     +1.600 & 1750/88.5/DTMF 1   & JP80IM      & QRV      \\
+	% Repeater & FM              & SM3LEI/R & Årsunda               &     434.6500 &     +1.600 & 1750/88.5/DTMF 1   & JP80IM      & QRV      \\
 	Repeater & DMR             & SK3LH    & Örnsköldsvik          &     434.7750 &     -2.000 & CC 3               & JP93IH      & QRV      \\
 	Repeater & FM              & SK3LH/R  & Örnsköldsvik          &     434.8750 &     -2.000 & 1750/110.9/DTMF 3  & JP93IG      & QRV      \\
 	Repeater & FM              & SK3RKL   & Örnsköldsvik          &     145.7750 &     -0.600 & 1750/110.9/DTMF 3  & JP93IH      & QRV      \\
@@ -1765,8 +1854,8 @@ aktivitetscenter som det numera kallas).
 	Repeater & FM/C4FM         & SK3JR/R  & Östersund             &     145.7500 &     -0.600 & 127.3              & JP73JE      & QRV      \\
 	Repeater & FM              & SK3RIA   & Östersund             &     434.7500 &     -2.000 & 127.3              & JP73JE      & QRV      \\
 	Repeater & DMR             & SK3JR    & Östersund/Brattåsen   &     434.5625 &     -2.000 & CC 3               & JP73HC      & QRV      \\
-	Repeater & FM/C4FM         & SK3JR/R2 & Östersund/Brattåsen   &     145.7875 &     -0.600 & 127.3              & JP73HC      & QRV      \\
-	Repeater & FM              & SK3RQE   &                       &     145.6000 &     -0.600 &                    & JP81NV      & QRV     
+	Repeater & FM/C4FM         & SK3JR/R2 & Östersund/Brattåsen   &     145.7875 &     -0.600 & 127.3              & JP73HC      & QRV
+	% Repeater & FM              & SK3RQE   &                       &     145.6000 &     -0.600 &                    & JP81NV      & QRV     
 \end{longtable}
 
 
@@ -1775,6 +1864,8 @@ aktivitetscenter som det numera kallas).
 \subsection{Repeatrar distrikt 4}
 \index{repeater!distrikt 4}
 
+% uppdaterad 2026-12-22
+% Källa: https://www.ssa.se/vushf/repeatrar-fyrar/
 \begin{longtable}{llllrrlll}
 	\bf Typ  & \bf Mod    & \bf Call & \bf Ort                & \bf Frekvens & \bf Duplex & \bf Access       & \bf Lokator & \bf QRV? \\ \hline
 	\endhead
@@ -1783,7 +1874,8 @@ aktivitetscenter som det numera kallas).
 	Repeater & DMR        & SK4BW    & Borlänge               &     434.8500 &     -2.000 & CC 12            & JP70RJ      & QRV      \\
 	Repeater & D-Star     & SK4BW-B  & Borlänge               &     434.9000 &     -2.000 & DV Carrier       & JP70RJ      & QRV      \\
 	Repeater & FM/C4FM    & SK4RVN   & Borlänge               &     434.8000 &     -2.000 & 85.4             & JP70RJ      & QRV      \\
-	Repeater & D-Star     & SG4AXV   & Ekshärad               &     145.6000 &     -0.600 & DV Carrier       & JP60RE      & QRV      \\
+	% Repeater & D-Star     & SG4AXV   & Ekshärad               &     145.6000 &     -0.600 & DV Carrier       & JP60RE      & QRV      \\
+	Repeater & FM         & SA4AXV   & Ekshärad               &     145.7625 &     -0.600 & 74.4             & JP60RE      & QRV      \\
 	Hotspot  & DMR        & SG4AXV   & Ekshärad               &     433.2000 &    Simplex & DV Carrier       & JP60RE      & QRV      \\
 	Repeater & FM         & SK4RGL   & Falun                  &     145.6250 &     -0.600 & 1750/85.4        & JP70UP      & QRV      \\
 	Repeater & DMR        & SK4RGL   & Falun                  &     434.6250 &     -2.000 & CC 1             & JP70UP      & QRV      \\
@@ -1802,7 +1894,7 @@ aktivitetscenter som det numera kallas).
 	Repeater & FM/DMR     & SK4RA/R  & Ludvika                &     145.5750 &     -0.600 & 85.4/CC 4        & JP70NC      & Plan     \\
 	Repeater & FM         & SK4RJM   & Ludvika                &     145.7250 &     -0.600 & 1750/DTMF 1      & JP70NC      & QRV      \\
 	Repeater & FM         & SK4RJM   & Ludvika                &     434.7250 &     -1.600 & 1750/DTMF1       & JP70NC      & QRV      \\
-	Hotspot  & DMR        & SA4ATZ   & Malung                 &     144.8375 &    Simplex & CC 4             & JP60UQ      & QRV      \\
+	% Hotspot  & DMR        & SA4ATZ   & Malung                 &     144.8375 &    Simplex & CC 4             & JP60UQ      & QRV      \\
 	Repeater & D-Star     & SG4TYA   & Mora                   &     145.5750 &     -0.600 & DV Carrier       & JP71GE      & QRV      \\
 	Repeater & FM         & SM4JDP   & Mora                   &     434.7000 &     -2.000 & Carrier          & JP71GA      & QRV      \\
 	Link     & FM         & SM4FBD   & Nybble                 &     145.3000 &    Simplex & Carrier          & JO79BC      & QRV      \\
@@ -1814,7 +1906,8 @@ aktivitetscenter som det numera kallas).
 	Hotspot  & DMR/D-Star & SG4AXQ   & Sunne                  &     432.5000 &   Duplex 0 & CC 1/DV          & JO69NU      & QRV      \\
 	Repeater & FM         & SK4RJJ   & Sunne/Blåbärskullen    &     145.7750 &     -0.600 & 74.4             & JO69KU      & QRV      \\
 	Repeater & FM         & SK4KO    & Sälen/Lindvallen       &     145.6000 &     -0.600 & 1750/85.4        & JP61OD      & QRV      \\
-	Link     & FM         & SK4RJJ   & Torsby/Hovfjället      &     145.2875 &            & 74.4             & JP60LH      & QRV      \\
+	% Link     & FM         & SK4RJJ   & Torsby/Hovfjället      &     145.2875 &            & 74.4             & JP60LH      & QRV      \\
+	Link     & FM         & SK4RJJ   & Torsby/Hovfjället      &     145.2875 &            & 74.4             & JP60LH      & QRT      \\
 	Repeater & FM         & SK4RPK   & Torsby/Valberget       &     434.6250 &     -2.000 & 1750             & JP60LC      & QRV      \\
 	Repeater & FM         & SK4WV    & Vansbro                &     145.6500 &     -0.600 & 1750/85.4        & JP70AM      & QRV      \\
 	Repeater & FM         & SK4WV    & Vansbro                &     434.6500 &     -1.600 & 1750/85.4        & JP70AM      & QRV      \\
@@ -1831,6 +1924,8 @@ aktivitetscenter som det numera kallas).
 \subsection{Repeatrar distrikt 5}
 \index{repeater!distrikt 5}
 
+% uppdaterad 2026-12-22
+% Källa: https://www.ssa.se/vushf/repeatrar-fyrar/
 \begin{longtable}{llllrrlll}
 	\bf Typ  & \bf Mod & \bf Call & \bf Ort              & \bf Frekvens & \bf Duplex & \bf Access        & \bf Lokator & \bf QRV? \\ \hline
 	\endhead
@@ -1844,15 +1939,18 @@ aktivitetscenter som det numera kallas).
 	Repeater & D-Star  & SK5UM-B  & Flen                 &     434.5500 &     -2.000 & DV Carrier        & JO89HB      & QRV      \\
 	Repeater & DMR     & SK5UM/R  & Flen                 &     145.6375 &     -0.600 & 82.5/CC 5         & JO89HB      & QRV      \\
 	Repeater & FM      & SK5UM/R  & Flen                 &     145.7625 &     -0.600 & 103.5             & JO89HB      & QRV      \\
-	Repeater & FM      & SK5UM/R  & Flen/Öja             &     434.7500 &     -2.000 & 1750/91.5         & JO89HB      & Plan     \\
-	Repeater & FM/C4FM & SK5RCQ   & Kisa                 &     145.7000 &     -0.600 & 82.5              & JO77TX      & QRV      \\
+	% Repeater & FM      & SK5UM/R  & Flen/Öja             &     434.7500 &     -2.000 & 1750/91.5         & JO89HB      & Plan     \\
+	Repeater & FM      & SK5UM/R  & Flen/Öja             &     434.7500 &     -2.000 & 1750/91.5         & JO89HB      & QRV      \\
+	% Repeater & FM/C4FM & SK5RCQ   & Kisa                 &     145.7000 &     -0.600 & 82.5              & JO77TX      & QRV      \\
+	Repeater & FM      & SK5RCQ   & Kisa                 &     145.7000 &     -0.600 & 82.5              & JO77TX      & QRV      \\
 	Repeater & FM/DMR  & SG5BCG/R & Knivsta              &     434.5250 &     -2.000 & 82.5/CC 5         & JO89VR      & QRV      \\
 	Repeater & FM      & SK5AS/R  & Linköping            &     145.7250 &     -0.600 & 1750              & JO78SJ      & QRV      \\
 	Repeater & FM      & SK5AS/R  & Linköping            &     145.7875 &     -0.600 & 82.5/DTMF 5       & JO78SN      & QRT      \\
 	Repeater & FM      & SK5LF-2  & Linköping            &     145.6250 &     -0.600 & 82.5/DTMF 5       & JO78SN      & Plan     \\
 	Repeater & FM      & SK5LF/R  & Linköping            &     434.8250 &     -2.000 & 82.5/DTMF 5       & JO78TJ      & QRV      \\
 	Repeater & FM      & SK5RHT   & Linköping            &      29.6600 &     -0.100 & 82.5              & JO78XH      & QRV      \\
-	Repeater & FM      & SM5YMS/R & Linköping            &     434.8000 &     -2.000 & 1750              & JO78SM      & QRT      \\
+	% Repeater & FM      & SM5YMS/R & Linköping            &     434.8000 &     -2.000 & 1750              & JO78SM      & QRT      \\
+	Repeater & FM/DMR  & SM5YMS/R & Linköping            &     434.8000 &     -2.000 & 82.5/CC 5         & JO78SM      & QRV      \\
 	Repeater & FM      & SK5RKM-2 & Mariefred            &     145.7000 &     -0.600 & 82.5              & JO89OG      & QRV      \\
 	Repeater & FM      & SK5WR/R  & Motala               &     145.7375 &     -0.600 & 1750/91.5         & JO78NM      & QRV      \\
 	Repeater &         & SA5OHR   & Norrköping           &     434.5375 &     -2.000 &                   & JO88BO      & QRV      \\
@@ -1861,12 +1959,12 @@ aktivitetscenter som det numera kallas).
 	Link     & FM      & SM5GXQ-L & Norrköping           &     145.2375 &    Simplex & Carrier/DTMF      & JO88CO      & QRV      \\
 	Repeater & FM      & SK5BN/R  & Norrköping/Kolmården &     145.6000 &     -0.600 & 1750/82.5/DTMF 5  & JO88FQ      & QRV      \\
 	Repeater & FM      & SK5BN/R  & Norrköping/Ö. Eneby  &     434.6000 &     -2.000 & 1750/82.5/DTMF 5  & JO88BO      & QRV      \\
-	Repeater & DMR     & SA5UTR   & Nyköping             &     434.6375 &     -2.000 & CC 5              & JO88MS      & Plan     \\
-	Link     & FM      & SM5RVH   & Nyköping             &    1297.5000 &            & Carrier           & JO88LQ      & QRV      \\
+	% Repeater & DMR     & SA5UTR   & Nyköping             &     434.6375 &     -2.000 & CC 5              & JO88MS      & Plan     \\
+	% Link     & FM      & SM5RVH   & Nyköping             &    1297.5000 &            & Carrier           & JO88LQ      & QRV      \\
 	Repeater & FM      & SM5RYI/R & Sala                 &     145.7125 &     -0.600 & 82.5              & JO89HW      & QRV      \\
-	Repeater & FM      & SM5SBI   & Stallarholmen        &     434.9500 &     -2.000 & 82.5              & JO89OI      & QRV      \\
+	% Repeater & FM      & SM5SBI   & Stallarholmen        &     434.9500 &     -2.000 & 82.5              & JO89OI      & QRV      \\
 	Link     & DMR     & SA5KBE   & Stigtomta            &     145.2875 &    Simplex & CC 5              & JO88JT      & QRV      \\
-	Hotspot  & DMR     & SA5HAV   & Uppsala              &     434.3750 &    Simplex & CC 5              & JO89VW      & QRV      \\
+	% Hotspot  & DMR     & SA5HAV   & Uppsala              &     434.3750 &    Simplex & CC 5              & JO89VW      & QRV      \\
 	Hotspot  & D-Star  & SC5SLU-C & Uppsala              &     145.3250 &   Duplex 0 & DV Carrier        & JO89QW      & QRV      \\
 	Repeater & FM      & SG5DV    & Uppsala              &     145.5875 &     -0.600 & 1750/136.5/DTMF * & JO89TU      & QRV      \\
 	Repeater & FM/DMR  & SG5DV    & Uppsala              &     434.5875 &     -2.000 & 82.5/CC 5         & JO89TU      & QRV      \\
@@ -1888,6 +1986,8 @@ aktivitetscenter som det numera kallas).
 \subsection{Repeatrar distrikt 6}
 \index{repeater!distrikt 6}
 
+% uppdaterad 2026-12-22
+% Källa: https://www.ssa.se/vushf/repeatrar-fyrar/
 \begin{longtable}{llllrrlll}
 	\bf Typ  & \bf Mod         & \bf Call & \bf Ort               & \bf Frekvens & \bf Duplex & \bf Access        & \bf Lokator & \bf QRV? \\ \hline
 	\endhead
@@ -1896,7 +1996,8 @@ aktivitetscenter som det numera kallas).
 	Repeater & FM              & SK6RIC   & Alingsås              &    1297.0250 &     -6.000 & Carrier           & JO67GV      & QRV      \\
 	Repeater & FM              & SK6RIC   & Alingsås              &     145.6250 &     -0.600 & 1750/114.8        & JO67GW      & QRV      \\
 	Repeater & FM              & SK6RIC   & Alingsås              &     434.6250 &     -2.000 & 1750/114.8        & JO67GW      & QRV      \\
-	Repeater & FM              & SA6AR/R  & Angered               &     434.9250 &     -2.000 & 1750              & JO67AT      & QRV      \\
+	% Repeater & FM              & SA6AR/R  & Angered               &     434.9250 &     -2.000 & 1750              & JO67AT      & QRV      \\
+	Repeater & FM              & SA6AR/R  & Angered               &     434.9250 &     -2.000 & 1750              & JO67AT      & QRT      \\
 	Repeater & FM/DMR          & SK6RFP   & Bengtsfors            &     145.7000 &     -0.600 & 118.8/CC 6        & JO69CA      & QRV      \\
 	Repeater & FM/DMR          & SL6ZYW/R & Bengtsfors            &     434.6875 &     -2.000 & 114.8/CC 6        & JO69CA      & QRV      \\
 	Repeater & FM              & SK6IF/R  & Bokenäs               &     145.6000 &     -0.600 & 1750/118.8/DTMF 4 & JO58TH      & QRV      \\
@@ -1968,8 +2069,8 @@ aktivitetscenter som det numera kallas).
 	Repeater & FM/DMR          & SK6DW/R  & Trollhättan           &     145.7625 &     -0.600 & 114.8/CC 6        & JO68DG      & QRV      \\
 	Repeater & D-Star          & SK6DW/R  & Trollhättan           &     434.8750 &     -2.000 &                   & JO68DG      & QRV      \\
 	Repeater & FM/DMR          & SL6ZAQ   & Uddevalla             &     145.7375 &     -0.600 & 114.8/CC 6        & JO58WH      & QRV      \\
-	Repeater & FM/C4FM         & SM6UXW/R & Ulricehamn            &     145.6750 &     -0.600 & 118.8             & JO67ST      & QRV      \\
-	Repeater & FM              & SM6UXW/R & Ulricehamn            &     434.6750 &     -2.000 & 118.8             & JO67RT      & QRV      \\
+	% Repeater & FM/C4FM         & SM6UXW/R & Ulricehamn            &     145.6750 &     -0.600 & 118.8             & JO67ST      & QRV      \\
+	% Repeater & FM              & SM6UXW/R & Ulricehamn            &     434.6750 &     -2.000 & 118.8             & JO67RT      & QRV      \\
 	Repeater & FM              & SK6DK/R  & Varberg/Veddige       &     145.7000 &     -0.600 & 1750              & JO67EH      & QRV      \\
 	Repeater & FM              & SK6DK/R  & Varberg/Veddige       &     434.7000 &     -2.000 & 1750              & JO67EH      & QRV      \\
 	Repeater & FM              & SM6WNR/R & Vårgårda              &     434.8500 &     -2.000 & 1750/118.8        & JO68JA      & QRV      \\
@@ -1977,7 +2078,7 @@ aktivitetscenter som det numera kallas).
 	Repeater & FM              & SK6DQ/R  & Älvängen              &     434.7500 &     -2.000 & 114.8             & JO67BW      & QRV      \\
 	Repeater & FM              & SK6RKI   & Öckerö                &     145.7500 &     -0.600 & 1750/114.8        & JO57TR      & QRV      \\
 	Repeater & DMR             & SK6RKI   & Öckerö                &     434.8500 &     -2.000 & CC 6              & JO57TR      & QRV      \\
-	Link     & FM              & SM6TZL/L & Örby                  &     144.8500 &    Simplex & 94.8              & JO67IL      & QRV      \\
+	% Link     & FM              & SM6TZL/L & Örby                  &     144.8500 &    Simplex & 94.8              & JO67IL      & QRV      \\
 	Link     & FM              & SM6TZL/L & Örby                  &     145.2375 &    Simplex & Carrier           & JO67IL      & QRV      \\
 	Link     & FM              & SM6TZL/L & Örby                  &     434.2250 &    Simplex & Carrier           & JO67IL      & QRV     
 \end{longtable}
@@ -1988,6 +2089,8 @@ aktivitetscenter som det numera kallas).
 \subsection{Repeatrar distrikt 7}
 \index{repeater!distrikt 7}
 
+% uppdaterad 2026-12-22
+% Källa: https://www.ssa.se/vushf/repeatrar-fyrar/
 \begin{longtable}{llllrrlll}
 	\bf Typ  & \bf Mod         & \bf Call & \bf Ort              & \bf Frekvens & \bf Duplex & \bf Access        & \bf Lokator & \bf QRV? \\ \hline
 	\endhead
@@ -2250,6 +2353,8 @@ aktivitetscenter som det numera kallas).
 \index{amatörradiofyr!Sverige}
 \index{fyr!Sverige}
 \footnotetext{SSA, sektion VUSHF, \href{https://www.ssa.se/vushf/repeatrar-fyrar/}{repeatrar och fyrar}. Se \hyperref[sec:lankar-ssa]{Bilaga~C}.}
+% uppdaterad 2026-12-22
+% Källa: https://www.ssa.se/vushf/repeatrar-fyrar/
 \begin{longtable}{rlllrlrrl}
 	          \bf Dist & \bf Signal & \bf Mod & \bf Ort                & \bf Frekvens & \bf Lokator & \bf MASL & \bf MAGL & \bf Riktning \\ \hline
 	\endhead
