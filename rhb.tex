@@ -111,7 +111,102 @@ a4paper, twoside]{book}                % De viktigaste inställningarna för dok
 \usepackage{glossaries}
 
 \usepackage[bottom]{footmisc}          % Optioner för fotnoter, sätt alltid på slutet av samma sida
+\usepackage{zref-abspage}              % Absolut sidnummer för automatisk fotnotssammanslagning
 \usepackage{longtable}                 % Tabeller som sidbryter
+
+\makeatletter
+\newcounter{rhb@fn@occ}
+
+% Registrera en återanvändbar fotnotstext
+\newcommand{\definierafotnot}[2]{%
+  \expandafter\def\csname rhb@fn@text@#1\endcsname{#2}%
+}
+
+% Använd i löptext: ny \footnote om första gången på sidan, annars samma siffra
+\newcommand{\fotnot}[1]{%
+  \stepcounter{rhb@fn@occ}%
+  \edef\rhb@occ{\the\c@rhb@fn@occ}%
+  \zref@labelbyprops{rhb@fn@\rhb@occ}{abspage}%
+  \edef\rhb@curpage{\zref@extractdefault{rhb@fn@\rhb@occ}{abspage}{0}}%
+  \edef\rhb@prevpage{%
+    \ifcsname rhb@fn@lastpage@#1\endcsname
+      \csname rhb@fn@lastpage@#1\endcsname
+    \else
+      -1%
+    \fi
+  }%
+  \ifnum\rhb@curpage>0\relax
+    \ifnum\rhb@curpage=\rhb@prevpage\relax
+      \edef\rhb@lbl{\csname rhb@fn@lastlbl@#1\endcsname}%
+      \expandafter\footref\expandafter{\rhb@lbl}%
+    \else
+      \expandafter\xdef\csname rhb@fn@lastpage@#1\endcsname{\rhb@curpage}%
+      \expandafter\xdef\csname rhb@fn@lastlbl@#1\endcsname{rhb@fnlbl@\rhb@occ}%
+      \footnote{\label{rhb@fnlbl@\rhb@occ}\csname rhb@fn@text@#1\endcsname}%
+    \fi
+  \else
+    \expandafter\xdef\csname rhb@fn@lastpage@#1\endcsname{\rhb@curpage}%
+    \expandafter\xdef\csname rhb@fn@lastlbl@#1\endcsname{rhb@fnlbl@\rhb@occ}%
+    \footnote{\label{rhb@fnlbl@\rhb@occ}\csname rhb@fn@text@#1\endcsname}%
+  \fi
+}
+
+% Motsvarande par för \caption i [H]-tabeller:
+% \protect\fotnotmark{nyckel} i \caption + \fotnottext{nyckel} direkt efter \end{table}.
+% \fotnotmark ändrar ingen global status (säker för caption-paketets mätbox).
+\newcommand{\fotnotmark}[1]{%
+  \edef\rhb@nextocc{\the\numexpr\c@rhb@fn@occ+1\relax}%
+  \edef\rhb@curpage{\zref@extractdefault{rhb@fn@\rhb@nextocc}{abspage}{0}}%
+  \edef\rhb@prevpage{%
+    \ifcsname rhb@fn@lastpage@#1\endcsname
+      \csname rhb@fn@lastpage@#1\endcsname
+    \else
+      -1%
+    \fi
+  }%
+  \ifnum\rhb@curpage>0\relax
+    \ifnum\rhb@curpage=\rhb@prevpage\relax
+      \edef\rhb@lbl{\csname rhb@fn@lastlbl@#1\endcsname}%
+      \expandafter\footref\expandafter{\rhb@lbl}%
+    \else
+      \footnotemark
+    \fi
+  \else
+    \footnotemark
+  \fi
+}
+
+\newcommand{\fotnottext}[1]{%
+  \stepcounter{rhb@fn@occ}%
+  \edef\rhb@occ{\the\c@rhb@fn@occ}%
+  \zref@labelbyprops{rhb@fn@\rhb@occ}{abspage}%
+  \edef\rhb@curpage{\zref@extractdefault{rhb@fn@\rhb@occ}{abspage}{0}}%
+  \edef\rhb@prevpage{%
+    \ifcsname rhb@fn@lastpage@#1\endcsname
+      \csname rhb@fn@lastpage@#1\endcsname
+    \else
+      -1%
+    \fi
+  }%
+  \ifnum\rhb@curpage>0\relax
+    \ifnum\rhb@curpage=\rhb@prevpage\relax
+      % Redan utskriven på samma sida -- gör inget
+    \else
+      \expandafter\xdef\csname rhb@fn@lastpage@#1\endcsname{\rhb@curpage}%
+      \expandafter\xdef\csname rhb@fn@lastlbl@#1\endcsname{rhb@fnlbl@\rhb@occ}%
+      \footnotetext{\label{rhb@fnlbl@\rhb@occ}\csname rhb@fn@text@#1\endcsname}%
+    \fi
+  \else
+    \expandafter\xdef\csname rhb@fn@lastpage@#1\endcsname{\rhb@curpage}%
+    \expandafter\xdef\csname rhb@fn@lastlbl@#1\endcsname{rhb@fnlbl@\rhb@occ}%
+    \footnotetext{\label{rhb@fnlbl@\rhb@occ}\csname rhb@fn@text@#1\endcsname}%
+  \fi
+}
+\makeatother
+
+% Återanvändbara fotnoter
+\definierafotnot{ptsfs2025}{PTSFS 2025:1. \href{https://pts.se/contentassets/b05c8a7d01a64783aafc6a19e1b78590/ptsfs-2025-1-foreskrifter-om-undantag-fran-tillstandsplikt-for-anvandning-av-vissa-radiosandare.pdf}{Föreskriften (pdf)} och \href{https://pts.se/regelbibliotek/foreskrifter-ptsfs-20251-om-undantag-fran-tillstandsplikt-for-anvandning-av-vissa-radiosandare/}{översikt hos PTS}. Se \hyperref[sec:lankar-pts]{Bilaga~C}.}
+\definierafotnot{ieee521}{IEEE Std 521-2026, bokstavsbenämningar för radarfrekvensband, publicerad 30 november 2026. \href{https://standards.ieee.org/ieee/521/11683/}{IEEE 521}. Se \hyperref[sec:lankar-ieee]{Bilaga~C}.}
 \newif\iftitlefoot
 \raggedbottom                          % Stretcha inte sidor mer än nödvändigt
 \frenchspacing                         % Anpassa typsättningen till modern standard
