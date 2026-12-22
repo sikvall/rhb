@@ -1465,7 +1465,7 @@ numreringsalternativ för kanalsystemen baserat på en basfrekvens (som ibland
 på svenska band ligger utanför vårt band) och därefter numrerade man i ordning
 för respektive 12,5~kHz steg och 10~kHz för kortvåg.
 
-\begin{table}[h]
+\begin{table}[H]
 \centering
 \begin{tabular}{rrrr}
 	\bf Kod & \bf Basfrekvens & \bf Kanalavstånd & \bf Repeaterskift \\
@@ -1474,8 +1474,7 @@ för respektive 12,5~kHz steg och 10~kHz för kortvåg.
 	      F &          51,000 &             10,0 &              -100 \\
 	      V &         145,000 &             12,5 &              -600 \\
 	      U &         430,000 &             12,5 &             -2000 \\
-	% tidigare: M &        1240,000 &               25 &             -6000
-	  RM/SM &        1297,000 &               25 &             -6000
+	  RM/SM &        1297,000 &             25,0 &             -6000
 \end{tabular}
 \label{tab:kanalavstand}
 \caption{Kanalavstånd och beteckning olika frekvensband}
@@ -2408,13 +2407,32 @@ gemensam hårdvara och synkroniseras mot tidsreferens. Fyrar kan vara offline
 av olika skäl, kontrollera mot IBP:s hemsida\footnote{NCDXF/IARU, \href{https://ncdxf.org/beacon/beaconschedule.html}{IBP-sändningsschema}. Se \hyperref[sec:lankar-ibp]{Bilaga~C}.} om du inte hör en fyr du brukar
 höra.
 
-Tabellen nedan visar anropssignaler och första sändningssloten som fyren
-sänder, dvs SCHED för olika fyrar och frekvenser.
+Tabellen nedan visar anropssignaler, QTH och sändningstider på de fem
+IBP-frekvenserna (angivna i kHz i tabellhuvudet). Alla 18 fyrar sänder i en
+gemensam treminuterscykel som upprepas dygnet runt med start varje hel timme
+UTC (alltså vid minut :00, :03, :06, :09 osv.). Varje fyr sänder i 10 sekunder
+på ett band och hoppar sedan direkt till nästa högre band medan nästa fyr i
+listan tar över.
+
+Klockslagen i tabellen anger \textbf{minuter och sekunder (MM:SS) in i varje
+treminuterscykel}. Som exempel har \texttt{VR2B} (Hong Kong) tiden
+\texttt{01:20} under \texttt{14 100}. Det betyder att fyren sänder på
+14\,100\,kHz med start 1 minut och 20 sekunder in i cykeln, det vill säga
+kl.\ :01:20, :04:20, :07:20 UTC osv.\ (och tio sekunder senare, kl.\ :01:30,
+:04:30 osv., på 18\,110\,kHz).
+
+Under varje 10-sekunderspass sänder fyren sin anropssignal i CW med 100\,W
+följt av fyra entoniga 1-sekundsstreck där uteffekten stegvis sänks:
+\textbf{100\,W, 10\,W, 1\,W och 0,1\,W}. Hör man bara anropssignalen och
+första strecket är vägen nätt och jämnt öppen; hörs även 1\,W- eller
+0,1\,W-strecket finns god marginal på bandet.
 
 \subsection{Lista över IBP-fyrar}
 \index{IBP!fyrlista}
 \index{fyr!IBP}
 
+% uppdaterad 2026-12-22
+% Källa: https://ncdxf.org/beacon/beaconschedule.html
 \begin{table}[H]
 \centering
 \begin{tabular}{llrrrrr}
