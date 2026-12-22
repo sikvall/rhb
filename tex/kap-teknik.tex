@@ -34,10 +34,10 @@ avsnitt~\ref{sec:antenner}.
 \index{effekt!decibel}
 \index{signalkedja}
 
-Decibel är ett grundläggande begrepp inom radiotekniken. Det är en
-logaritmisk skala som bygger på tiologaritmen. Från början användes
-enheten bel, B, efter Alexander Graham Bell. Eftersom bel ofta ger
-decimaltal används i stället decibel. Det går 10\,dB på 1\,B.\footnote{Bel
+Decibel är ett grundläggande begrepp inom radiotekniken och utgör en
+logaritmisk skala som bygger på tiologaritmen. Från början användes enheten
+bel, B, uppkallad efter Alexander Graham Bell, men eftersom bel ofta ger
+decimaltal används i stället decibel, där det går 10\,dB på 1\,B.\footnote{Bel
 och decibel är dimensionslösa förhållanden. Namnet hedrar Alexander
 Graham Bell. Se BIPM, {\it The International System of Units (SI)},
 avsnittet om decibel.
@@ -64,7 +64,7 @@ eftersom effekten är proportionell mot spänningen i kvadrat. En
 fördubbling av spänningen är därför 6\,dB, medan en fördubbling av
 effekten är 3\,dB.
 
-Decibel är alltså ett mått på förhållandet av en signals effekt före och 
+Decibel är alltså ett mått på förhållandet mellan en signals effekt före och 
 efter ett steg i en {\it signalkedja}. Är värdet positivt finns det mer 
 effekt efter steget än före. Är det negativt har effekten minskat jämfört 
 med innan.
@@ -134,7 +134,7 @@ Antennvinsten beskriver antennens riktverkan. En riktantenn fungerar
 bäst i en eller några få riktningar. I övriga riktningar är den sämre
 än en antenn som strålar jämnare.
 
-Ingen antenn skapar energi som inte har matats in eller tagits emot,
+Ingen antenn skapar energi som inte har matats in eller tagits emot;
 den kan däremot samla energin i vissa riktningar genom att känsligheten
 minskar i andra, eller som vi säger \textit{rikta effekten} eller fokusera den. 
 Det är det som menas med antennvinst. En stor
@@ -280,9 +280,9 @@ vanlig trafik. För FM används ofta Carsons regel, som omfattar ungefär
 \begin{tabular}{lrl}
 	\textbf{Modulation} & \textbf{Bandbredd} & \textbf{Kommentarer}                  \\ \hline
 	CW                  &          $<$500 Hz & Smalbandigt                           \\
-	AM                  &              6 kHz & Amplitudmodulering med fullt sidband  \\
-	SSB*                &             <3 kHz & Amplitudmodulering med enkelt sidband \\
-	NFM                 &           7-12 kHz & Smalbandig FM                         \\
+	AM                  &              6 kHz & Amplitudmodulering med bärvåg och dubbla sidband \\
+	SSB                 &           $<$3 kHz & Amplitudmodulering med enkelt sidband \\
+	NFM                 &          7--12 kHz & Smalbandig FM                         \\
 	FM                  &             16 kHz & Normal FM                             \\
 	WFM                 &         ca 180 kHz & Bredbandig FM (rundradio)
 \end{tabular}
@@ -302,17 +302,16 @@ marginal och använd till exempel 3605\,kHz.
 
 Talets användbara omfång begränsas ofta till 300--3000\,Hz. Då blir
 SSB-signalen ungefär 2,7\,kHz bred. Stationer som tar mer plats hörs
-ibland, orsaken kan vara att man vill ha mer modulation, att man inte
-känner till gränsen, eller att sändaren är ändrad. När detta övergår
-till att bli väldigt brett kallar vi det för att sändaren ''splattrar'' 
-vilket var särskilt vanligt vid användning av högre effekter och extra
-slutsteg förr i tiden eftersom det ofta var svårt med bra mätinstrument
-och ibland tog ''mer pulver är bättre'' över från mer sunt förnuft
-hos den som byggde eller använde steget och det överdrevs en del.
+ibland; orsaken kan vara att man vill ha mer modulation, att man inte
+känner till gränsen, eller att sändaren är ändrad. När signalen blir
+väldigt bred kallar vi det för att sändaren ''splattrar'', vilket var
+särskilt vanligt vid högre effekter och extra slutsteg förr i tiden när
+bra mätinstrument ofta saknades och ''mer pulver är bättre'' ibland fick
+gå före sunt förnuft.
 
-När det sker med ett slutsteg sker ofta så kallad ''klippning'' dvs 
-signalen överstyrs och topparna klipps av. När detta sker så skapas
-det mycket övertoner även utanför det önskade spektrat och signalen
+När ett slutsteg överstyrs sker ofta så kallad ''klippning'', det vill säga
+att signaltopparna klipps av. När detta sker skapas
+det mycket intermodulationsprodukter även utanför det önskade spektrumet och signalen
 splattrar och förstör ibland för signalerna på grannfrekvenserna.
 
 \subsection{Telegrafi, CW}
@@ -340,8 +339,8 @@ till några hundratal hertz bred.
 
 Fasbruset sätter en undre gräns, men det är oftast så lågt att det inte
 styr bandbredden. Det som betyder mest är hur mjukt bärvågen slås till
-och från. Mjuk nyckling ger smal signal. Skarp nyckling ger klick och
-bredare spektrum.
+och från. Mjuk nyckling ger en smal signal, medan skarp nyckling orsakar nycklingsklick
+och ett bredare spektrum.
 
 Figur~\ref{fig:cw} visar CW i tiden och i frekvensled. Bärvågen nycklas
 av och på med mjuka flanker. I spektrum samlas energin nära bärvågen,
@@ -436,21 +435,12 @@ smalt kring bärvågen \(f_c\), med nycklingssidband inom bandbredden \(B\).}
 \index{stigtid}
 \index{klick}
 
-Bandbredden kan beräknas om vi känner brantheten på flankerna. Låt därför $t_r$ vara
-stigtiden från 10--90\,\% av signalens maxeffekt så kan man approximera bandbredden som:
+Stigtiden $t_r$ är tiden från 10 till 90\,\% av full amplitud. För ett
+enkelt filter är 3\,dB-bandbredden ungefär
 
 \begin{equation}
 	B \approx 0{,}35/t_r
 \end{equation}
-
-Givet en signal med stigtid 5\,ms får vi alltså en modulationsbandrbredd runt
-140--200\,Hz. Detta är också själva nyckeln till varför morsetelegrafering är så
-framgångsrikt vid störningar, den låga bandbredden fokuserar all radioenergi
-till ett litet spektrum och mottagarens filter kan därför vara smala och stänga
-ute andra störningar på omkringliggande frekvenser.
-
-Stigtiden $t_r$ är tiden från 10 till 90\,\% av full effekt. För ett
-enkelt filter är 3\,dB-bandbredden ungefär
 
 CW nycklas av och på, så samma form finns som sidband på båda sidor om
 bärvågen. Radiobandbredden blir därför ungefär
@@ -481,7 +471,7 @@ stänga ute signaler på närliggande frekvenser.
 
 Amplitudmodulering finns i flera varianter. Vanlig AM är en bärvåg vars
 styrka följer ljudet. Då uppstår två sidband, och det är i dem
-informationen finns. Bärvågen tar en stor del av effekten. Därför
+informationen finns. Eftersom bärvågen tar en stor del av effekten
 används AM betydligt mer sällan än SSB på amatörradiobanden.
 
 Figur~\ref{fig:am} visar samma sak i tiden och i frekvensled. Bärvågens
@@ -543,7 +533,7 @@ bara ett smalt område närmast bärvågen.
 	B=2f_m
 \end{equation}
 
-Där $f_m$ är högsta modulationsfrekvensen.
+där $f_m$ är högsta modulationsfrekvensen.
 
 \subsection{SSB/ESB -- Enkelt sidband, en AM-variant}
 \index{SSB} \index{USB} \index{LSB} \index{ÖSB}
@@ -560,8 +550,8 @@ Enkelt sidband används för att minska bandbredden och lägga effekten
 där informationen finns. Båda sidbanden innehåller samma information.
 Sändaren filtrerar därför bort det ena sidbandet och bärvågen innan
 signalen förstärks. I mottagaren återskapas bärvågen av en
-beat-oscillator, BFO. Ligger avstämningen för långt bort låter talet
-som {\it Kalle Anka}. Ligger den för nära blir det dovt och basigt.
+beat-oscillator, BFO. Stämmer man av för långt från bärvågsfrekvensen låter talet gällt
+som {\it Kalle Anka}, medan avstämning åt andra hållet gör rösten dov och basig.
 
 Enkelt sidband förkortas ESB eller SSB, {\it single sideband}. På
 amatörband under 10\,MHz används LSB, det lägre sidbandet. Över
@@ -634,7 +624,7 @@ medan en SSB-kanal ligger på runt 2,7\,kHz.
 	B = f_{\max} - f_{\min}
 \end{equation}
 
-Där $f_{\max}$ är högsta och $f_{\min}$ är lägsta modulationsfrekvensen.
+där $f_{\max}$ är högsta och $f_{\min}$ är lägsta modulationsfrekvensen.
 Med det vanliga talfiltret 300--3000\,Hz blir bandbredden alltså
 2,7\,kHz (i stället för 3\,kHz om man räknar från 0\,Hz).
 
@@ -651,28 +641,6 @@ Med det vanliga talfiltret 300--3000\,Hz blir bandbredden alltså
 \index{NFM}
 \index{modulationsindex}
 \index{kanalavstånd}
-
-Frekvensmodulering består av att man tar en bärvåg och modulerar den med talet
-genom att skifta dess frekvens. Om skiftet i frekvens är mycket litet kallas
-moduleringen för fasmodulation. FM-modulering indelas i lite olika klasser
-beroende på hur stor deviation som används. På amatörradions VHF- och UHF-band
-talar vi om FM och NFM (Narrow FM, andra namn förekommer också). Ibland talar
-man om bred FM, normal FM och smal FM på svenska.
-
-Normal FM innebär att deviationen (hur mycket signalen avviker från
-grundfrekvensen) är lika stor som den högsta modulationsfrekvensen. Det är
-vanligt att kommunikationsradio använder sig av 3 kHz som högsta
-modulationsfrekvens och 5 kHz deviation. Deviationen är då något bredare och ger
-upphov till en viss modulationsvinst. När man talar om FM-radio på UKV-bandet
-för rundradio så är deviationen ca 75\,kHz och högsta modulationsfrekvens ca
-16\,kHz. Där är alltså svinget betydligt bredare än modulationen och detta är
-bred FM.
-
-Nu för tiden förordas en minskning av bandbredden för FM-sändningar på
-amatörbanden, främst är det väl VHF och UHF där FM-sändning är vanligast
-förekommande och där vill man ha en kanalindelning om 12,5\,kHz i stället för
-som tidigare 25\,kHz. Om man studerar bandbredden hos olika FM-signaler kan
-man använda sig av Carsons bandbreddsbegrepp:
 
 Vid frekvensmodulering, FM, ändras bärvågens frekvens i takt med
 ljudet. Fasmodulering, PM, ändrar i stället fasen. De två hör ihop,
@@ -756,7 +724,7 @@ Bandbredden kan skattas med Carsons regel:
 	B=2(f_M+f_D)
 \end{equation}
 
-Där $B$ är bandbredden, $f_M$ den högsta modulationsfrekvensen och
+där $B$ är bandbredden, $f_M$ den högsta modulationsfrekvensen och
 $f_D$ den största deviationen, också kallad sving. Regeln omfattar
 ungefär 98\,\% av effekten. Resten, omkring 2\,\%, ligger 17\,dB under
 hela signalens effekt. Det är inte samma sak som den nivå grannkanalen
@@ -802,8 +770,8 @@ signal-brusförhållandet anges som brusfaktor. I radiosammanhang anges
 den oftast i decibel. En brusfaktor på 3\,dB betyder att mottagaren
 gör signal-brusförhållandet 3\,dB sämre än en brusfri mottagare.
 
-Bruset beror också på den temperatur antennen ser. Vid räkning inomhus
-används ofta 290--300\,K. Här används 300\,K, ungefär
+Bruset beror också på den temperatur antennen ser. Vid beräkningar
+används ofta rumstemperatur, 290--300\,K. Här används 300\,K, ungefär
 27\,\textdegree C. En antenn som ser kall rymd, eller kall mark en
 vinterdag, tar emot mindre brus. Mottagarens brusfaktor ändras inte
 av det.
@@ -814,7 +782,7 @@ Brusgolvet beräknas med Boltzmanns konstant och temperaturen i kelvin:
 	P=k_BT\Delta f
 \end{equation}
 
-Där:
+där:
 
 \begin{tabular}{lll}
 % tidigare: $k_B$ & Boltzmanns konstant, $1,38065\cdot 10^{-23}$ & [J/K]
@@ -912,7 +880,9 @@ SSA har senare gett ut normen i version 2.5. Toner för en enskild
 repeater kan avvika. Se \hyperref[sec:lankar-ssa]{Bilaga~C}.}
 
 Primärtonens sista siffra är densamma som distriktssiffran, utom i
-distrikt 6. Där finns ingen sådan ton, och primärtonen är 114,8\,Hz.
+distrikt 6, där det inte finns någon lämplig låg ton som slutar på 6
+(233,6\,Hz används som sekundärton i distrikt 1), varför primärtonen är
+114,8\,Hz.
 
 \begin{table}[H]
 \centering
@@ -946,10 +916,10 @@ Samma norm anger 88,5\,Hz för simplex, 136,5\,Hz för APRS och
 \index{signalering}
 \index{repeater!DTMF}
 
-DTMF används för signalering i det hörbara området. Vissa repeatrar
-och länkar styrs med sådana toner. DTMF betyder {\it Dual Tone Multi
-Frequency}. Varje tecken är två toner samtidigt, en låg och en hög.
-Fyra låga och fyra höga frekvenser ger 16 kombinationer.
+DTMF (\textit{Dual Tone Multi Frequency}) används för signalering i det hörbara
+området, till exempel för att styra vissa repeatrar och länkar. Varje tecken
+består av en låg och en hög ton samtidigt, och med fyra låga och fyra höga
+frekvenser får man 16 kombinationer.
 
 Tio av dem är siffrorna 0--9. De övriga är asterisk (*), fyrkant
 (\#) och bokstäverna A--D. Fyrkanten kallas också brädgård.
@@ -1008,12 +978,11 @@ avsnitt~\ref{sec:radioberakningar}.
 \end{figure}
 
 % tidigare: Ett fält är ett stort område. I trafik används därför oftast minst de
-Ett fält är ett stort område. I trafik, kapitel~\ref{sec:trafik},
-används därför oftast minst de
-fyra första tecknen. Då blir rutan ungefär så stor som en kommun.
-Oftast används också smårutan, de två sista tecknen. Den är ungefär
-så stor som en mindre tätort. JP80TM är en sådan ruta vid
-Karlholmsbruk.
+Eftersom ett fält är ett stort område används i trafik
+(kapitel~\ref{sec:trafik}) oftast minst de fyra första tecknen, vilket
+motsvarar ungefär en kommun. Vanligtvis anges även smårutan med de två sista
+tecknen, som är ungefär lika stor som en mindre tätort -- till exempel JP80TM
+vid Karlholmsbruk.
 
 \begin{figure}[H]
 	\centering
@@ -1050,10 +1019,10 @@ reflekterade effekten är än den framåtgående:
 
 där $P_F$ är den framåtgående effekten och $P_R$ den reflekterade.
 
-En RL på 14\,dB motsvarar ungefär VSWR 1:1,5 och brukar räknas som
-godtagbar. Omkring 20\,dB, VSWR 1:1,2, är bra, och 30\,dB, VSWR
-1:1,07, är mycket bra. Många automatiska antennavstämmare börjar
-arbeta först när VSWR är 1:2 eller sämre, alltså omkring 10\,dB RL.
+En RL på 14\,dB motsvarar ungefär VSWR 1,5:1 och brukar räknas som
+godtagbar. Omkring 20\,dB, VSWR 1,2:1, är bra, och 30\,dB, VSWR
+1,07:1, är mycket bra. Många automatiska antennavstämmare börjar
+arbeta först när VSWR är 2:1 eller sämre, alltså omkring 10\,dB RL.
 Sambandet finns i tabell~\ref{tab:vswr-rl}.
 
 
@@ -1066,9 +1035,9 @@ Sambandet finns i tabell~\ref{tab:vswr-rl}.
 
 För att så mycket som möjligt av effekten ska gå från sändaren till
 antennen, eller från antennen till mottagaren, måste delarna vara
-anpassade till varandra. Det gäller radio, matarledning och antenn.
-Radion är oftast en sändtagare. Matarledningen är oftast koaxialkabel
-med den karakteristiska impedansen 50\,$\Omega$.
+anpassade till varandra. Det gäller radio (oftast en sändtagare), antenn och matarledning, där den
+senare vanligtvis är en koaxialkabel med den karakteristiska impedansen
+50\,$\Omega$.
 
 Om impedanserna inte stämmer reflekteras en del av signalen. Det ger
 sämre verkningsgrad. Vid sändning kan den reflekterade effekten värma
@@ -1085,7 +1054,7 @@ ofta större än reflektionsförlusten.
 
 Om anpassningen inte stämmer blir spänningen olika stor längs
 ledningen. Förhållandet mellan högsta och lägsta spänning kallas
-stående vågförhållande, VSWR, {\it voltage standing wave ratio}.
+ståendevågförhållande, VSWR, {\it voltage standing wave ratio}.
 Samma tal kan räknas fram ur framåtgående och reflekterad effekt.
 Definitionen är ändå spänningsförhållandet på ledningen.
 
@@ -1094,9 +1063,9 @@ Definitionen är ändå spänningsförhållandet på ledningen.
 \index{RL}
 \index{missanpassning!return loss}
 
-Return loss säger hur många decibel lägre den reflekterade signalen
-är än den framåtgående. 20\,dB RL betyder att den reflekterade
-signalen är 20\,dB svagare. Då reflekteras 1\,\% av effekten.
+Som nämnts ovan anger return loss hur många decibel lägre den reflekterade
+signalen är än den framåtgående: 20\,dB RL motsvarar att 1\,\% av effekten
+reflekteras.
 
 \subsection{Bra och dålig anpassning}
 \index{anpassning!bra och dålig}
@@ -1104,7 +1073,7 @@ signalen är 20\,dB svagare. Då reflekteras 1\,\% av effekten.
 \index{return loss!gräns}
 
 Anpassningen är bra när return loss är bättre än 20\,dB, och dålig när
-den är sämre än 10\,dB. I VSWR motsvarar det ungefär 1:1,2 och 1:2.
+den är sämre än 10\,dB. I VSWR motsvarar det ungefär 1,2:1 och 2:1.
 
 \subsection{Konvertera mellan VSWR och RL}
 \index{VSWR och RL}
@@ -1117,10 +1086,10 @@ den är sämre än 10\,dB. I VSWR motsvarar det ungefär 1:1,2 och 1:2.
 \end{equation}
 
 \begin{equation}
-	\text{VSWR} = \frac{1+10^\frac{\text{-RL}}{20}}{1-10^\frac{\text{-RL}}{20}}
+	\text{VSWR} = \frac{1+10^{-\mathrm{RL}/20}}{1-10^{-\mathrm{RL}/20}}
 \end{equation}
 
-Där RL är return loss i dB och VSWR är ståendevågförhållandet, exempelvis 1,2.
+där RL är return loss i dB och VSWR är ståendevågförhållandet, exempelvis 1,2.
 
 \subsection{Tabell över stående våg och return loss}
 \index{VSWR!tabell}
@@ -1166,8 +1135,8 @@ avstånd och bäring från lokator, och hur lång en enkel antenn blir.
 
 Radiohorisonten är den sträcka den direkta vågen kan nå när bara
 jordkrökningen begränsar, med den normala refraktionen i atmosfären.
-Tropo och duktning kan ge längre räckvidd. Formeln gäller siktlinjen.
-Markvåg i betydelsen ytvåg hör hemma på längre våglängd.
+Formeln gäller siktlinjen, men tropo och duktning kan ge längre räckvidd
+(markvåg i betydelsen ytvåg hör däremot hemma på längre våglängder).
 
 Med antennhöjder i meter och avstånd i kilometer blir radiohorisonten
 mellan två stationer
@@ -1187,7 +1156,7 @@ Om den andra antennen står vid markytan sätter man $h_2 = 0$ och får
 	r = \sqrt{17 \cdot h}
 \end{equation}
 
-eftersom $\sqrt{17} = 4,12$. Här är $h$ den egna antennhöjden i meter och
+eftersom $\sqrt{17} \approx 4,12$. Här är $h$ den egna antennhöjden i meter och
 $r$ avståndet i kilometer.
 
 Optisk sikt, utan den extra refraktionen, använder 3,57 i stället för
@@ -1296,7 +1265,7 @@ och sträckdämpningen mellan isotropa antenner bortom den är
 
 Höjder, avstånd och våglängd ska vara i meter. $h_s$ och $h_m$ är
 antennhöjderna över den reflekterande ytan. Antennvinsterna ingår inte i
-$PL$. De läggs på i länkbudgeten. Formeln gäller en bit bortom $d_b$, när
+$PL$, utan läggs på i länkbudgeten. Formeln gäller en bit bortom $d_b$, när
 båda antennerna sitter flera våglängder upp och marken kan spegla signalen.
 Verklig mark och vegetation dämpar ofta mer.
 
@@ -1355,8 +1324,8 @@ länkbudgeten, är mindre:
 	L_{\mathrm{miss}} = -10\log_{10}\!\left(1 - 10^{-\mathrm{RL}/10}\right)
 \end{equation}
 
-RL tas positiv, som i tabellen. 14\,dB return loss (VSWR 1,5) ger
-0,2\,dB förlust. 6\,dB (VSWR omkring 3) ger 1,3\,dB. Vid måttlig
+Här anges RL som ett positivt tal, precis som i tabellen: 14\,dB return loss
+(VSWR 1,5:1) ger 0,2\,dB förlust, medan 6\,dB (VSWR omkring 3:1) ger 1,3\,dB. Vid måttlig
 missanpassning är det kabelns egen dämpning och påfrestningen på slutsteget
 som betyder något, inte de här tiondelarna.
 
@@ -1394,7 +1363,7 @@ $300/145 \approx 2,07$\,m och brytpunkten ligger några tiotal meter bort:
 10\,km ligger långt bortom den:
 
 \begin{equation}
-	PL = 40\log_{10}(10\,000) - 20\log_{10}(10) - 20\log_{10}(2) = 134~\mathrm{dB}
+	PL = 40\log_{10}(10\,000) - 20\log_{10}(10) - 20\log_{10}(2) \approx 134~\mathrm{dB}
 \end{equation}
 
 5\,W är 37\,dBm. Med 6\,dBi i båda ändar och 2\,dB sammanlagd kabeldämpning
@@ -1437,7 +1406,7 @@ skillnaderna i grader:
 \end{align}
 
 $d$ blir i kilometer. Bäringen medurs från norr är
-$\operatorname{atan^2}(\Delta E, \Delta N)$.
+$\operatorname{atan2}(\Delta E, \Delta N)$.
 
 En sexställig ruta är 4,6\,km i nord--syd. I öst--väst är den cirka
 5,3\,km i Skåne, 4,6\,km vid 60\textdegree\,N och 3,5\,km i Kiruna.
@@ -1468,8 +1437,8 @@ Våglängden i meter, när frekvensen är i MHz, är
 
 En halvvåg i fri rymd är $150/f$ meter. En tråddipol i praktiken blir kortare på
 grund av ändeffekten, cirka $142/f$ till $143/f$. En kvartsvågsvertikal är cirka
-$71/f$. Rör och grova element på VHF har mindre ändeffekt än tunn tråd och blir
-därför något längre än tråddipolen. Mer om antennerna finns i
+$71/f$. Rör och grova element på VHF har större ändeffekt (högre ändkapacitans) än tunn
+tråd och blir därför något kortare än tråddipolen. Mer om antennerna finns i
 avsnitt~\ref{sec:antenner}. Vilken antenn som passar en viss typ av utbredning
 står i avsnitt~\ref{sec:antenn-utbredning}.
 

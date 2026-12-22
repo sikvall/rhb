@@ -27,10 +27,10 @@ sidan jorden.
 Från 160\,m upp till 2\,m är det ett fåtal vägar som betyder något i
 praktiken. Markvågen följer marken och bär den lokala trafiken på 160 och
 80\,m. Rymdvågen böjs i jonosfären och är det som ger kortvågen möjlighet till
-global kommunikation, och till regional, antingen som ckt hopp.
+global kommunikation, och till regional trafik via kortare hopp eller NVIS.
 
 På 6 och 2\,m är vardagen mer fokuserad på frirumsutbredning ungefär i fri
-sikt och de långa öppningarna kommer som sporadiskt E, troosfärisk utbredning
+sikt och de långa öppningarna kommer som sporadiskt E, troposfärisk utbredning
 (tropo), meteorscatter eller till och med kraftig jonisering vid norrsken,
 något som vanligtvis dödar kortvågen med absorption.
 
@@ -40,8 +40,6 @@ Vilket band som gör vilket jobb samlas i avsnitt~\ref{sec:bandval}.
 \label{sec:markvag}
 \index{markvåg}
 \index{vågutbredning!markvåg}
-\index{gränsvåg}
-\index{markvåg!gränsvåg}
 \index{ytvåg}
 \index{markvåg!vatten}
 \index{direktvåg}
@@ -50,16 +48,14 @@ Vilket band som gör vilket jobb samlas i avsnitt~\ref{sec:bandval}.
 \index{markvåg!sötvatten}
 \index{mellanvåg}
 \index{långvåg}
-\index{160 m!gränsvåg}
-\index{80 m!gränsvåg}
 \index{VHF!fri sikt}
 \index{fri sikt}
 
 Markvåg är det samlingsnamn man ofta använder för den våg som inte tar vägen om
 jonosfären. Den som i stället går den vägen kallas rymdvåg.
 På långvåg, mellanvåg och de lägsta
-kortvågsbanden är den intressanta delen markvågen som ibland benämns som
-ytvågen, som följer jordytan och därför når förbi den optiska horisonten.
+kortvågsbanden är det främst ytvågen som är intressant, eftersom den följer
+jordytan och därför når förbi den optiska horisonten.
 
 På VHF och UHF är det man i dagligt tal kallar markvåg i stället fri
 sikt, på engelska \textit{line of sight}, LOS, alltså direktvågen plus
@@ -274,14 +270,13 @@ respektive skikt är.
 
 Rymdvåg är något som framför allt uppträder på kortvåg men nattetid även på
 mellanvåg. När strålningen från solen träffar de övre lagren i atmosfären slås
-elektroner loss, vilket bildar en plasma av fria negativt laddade elektroner och
+elektroner loss, vilket bildar ett plasma av fria negativt laddade elektroner och
 positivt laddade joner. Det är de lättare elektronerna som böjer av
 radiosignalen genom refraktion.
 
-Protoner i solvinden böjer inte kortvågen. Det gör elektronerna. En skur
-av energirika protoner kan däremot dämpa de låga banden. % tidigare: Det tas upp under
-% tidigare: polarkalottsabsorption (PCA).
-Det tas upp i avsnitt~\ref{sec:pca}. Även om luften är mycket tunn där uppe räcker elektronerna för att vågen ska brytas i skiktet som är elektriskt ledande.
+Protoner i solvinden böjer inte kortvågen -- det gör elektronerna. Däremot kan
+en skur av energirika protoner dämpa de låga banden, vilket tas upp i
+avsnitt~\ref{sec:pca}. Även om luften är mycket tunn där uppe räcker elektronerna för att vågen ska brytas i skiktet som är elektriskt ledande.
 
 Man säger att skiktet speglar radiosignalen, men egentligen böjs den av genom
 refraktion. Det är en liknande process som bryter ljuset när man står vid
@@ -319,7 +314,7 @@ Den delas upp i olika skikt efter höjd, och de beter sig olika beroende på hur
 \subsubsection{D-skiktet}
 
 D-skiktet reflekterar inte kortvåg utan dämpar den,
-mest på 160, 80 och 40\,m och märkbart mindre på 60\,m, eftersom
+mest på 160 och 80\,m och märkbart mindre på 60 och 40\,m, eftersom
 dämpningen avtar när frekvensen stiger. Det finns egentligen bara på
 dagen, kring 60--90\,km, så när solen går ner försvinner D nästan och
 de låga banden vaknar. En solfackla på dagen kan göra D så tätt att
@@ -331,13 +326,13 @@ E-skiktet ligger kring 90--150\,km och bär på dagen mellanvåg och den lägre
 kortvågen, på 160\,m som ett kort hopp. Det vanliga E-skiktet
 är lugnt och förutsägbart. Sporadiskt E, som tas upp i avsnitt~\ref{sec:es}, är
 något annat: täta moln av joniserad gas i samma höjd som kan bära frekvenser ända upp till de
-lägre delarna av VHF, exempelvis 6\,m- och 2\,m-banden, ibland också 10\,m.
+lägre delarna av VHF, exempelvis 10\,m-, 6\,m- och 2\,m-banden.
 
 \subsubsection{F-skiktet}
 
 F-skiktet ligger högre, ofta 250--400\,km, och det är det som bär de högre
 kortvågsbanden via rymdvåg och tillåter ofta interkontinental, ibland global
-trafik. På dagen kan det dela sig i två skikt på lite olika höjd, dessa
+trafik. På dagen kan det dela sig i två skikt på lite olika höjd, som
 betecknas F1 och F2. F2 är det sega skiktet, som finns kvar på natten, fast
 glesare och lägre i frekvens. Den kritiska frekvensen för F2, foF2, är den
 högsta frekvens som kommer tillbaka om man sänder rakt upp, och MUF för en lång
@@ -348,13 +343,13 @@ sträcka räknas sedan upp från det talet.
 \small
 \begin{tabular}{llll}
 \bf Skikt & \bf Höjd & \bf När & \bf Vad det gör med 160--2\,m \\ \hline
-D & 60--90\,km & dagen & dämpar, mest 160, 80 och 40\,m \\
+D & 60--90\,km & dagen & dämpar, mest 160 och 80\,m \\
 E & 90--150\,km & dagen & kortare hopp på MV och lägre KV \\
 Es & samma höjd & främst maj--aug & 10, 6 och ibland 2\,m, 800--2\,000\,km \\
-F1/F2 & 250--400\,km & F2 även natt & kortvåg, någon gång 6\,m \\
+F1/F2 & 150--400\,km (F2: 250--400\,km) & F2 även natt & kortvåg, någon gång 6\,m \\
 \end{tabular}
 \normalsize
-\caption{Jonosfärens skikt sett från banden 160\,m till 2\,m.}
+\caption{Jonosfärens skikt sett från banden 160\,m till 2\,m}
 \label{tab:skikt}
 \end{table}
 
@@ -367,7 +362,7 @@ F1/F2 & 250--400\,km & F2 även natt & kortvåg, någon gång 6\,m \\
 
 Om signalen ligger under en viss frekvens kommer den tillbaka till
 marken, och om den ligger över går den igenom jonosfären och
-om fortfarande kommer
+ut i rymden. Den högsta frekvens som fortfarande kommer
 tillbaka på en given sträcka kallas MUF, \textit{Maximum Usable Frequency}, den högsta användbara frekvensen.
 
 Rakt upp är taket lägre, och det kallas kritisk frekvens, fo. För ett
@@ -380,8 +375,8 @@ det fo som är taket, inte MUF för 3\,000\,km.
 
 Ett exempel från den 8 november 2026 kl 14:00 hade MUF 18,1\,MHz, LUF
 4,7\,MHz och foF2 6,4\,MHz. I amatörradiotermer betyder det att DX fanns
-på 17\,m och nedåt, medan D-skiktet tog över under 60\,m. För NVIS bar
-160, 80 och 60\,m.
+på 17\,m och nedåt, medan D-skiktet tog över under 60\,m. För NVIS låg 160, 80 och 60\,m under foF2, men mitt på dagen var det framför allt
+60\,m som bar utan att dämpas bort av D-skiktet.
 %
 \begin{figure}[H]
 	\centering
@@ -416,7 +411,7 @@ som exempelvis 10\,m blir skipzonen mycket uttalad, och på de lägre banden är
 den kortare för samma vinkel.
 
 NVIS, med brant vinkel från en lågt sittande antenn, täcker en stor del av det
-som annars hade varit död zon, särskilt då på de lägre banden som 160--30\,m.
+som annars hade varit död zon, särskilt då på de lägre banden som 160--40\,m.
 
 
 \begin{figure}[H]
@@ -451,7 +446,7 @@ som annars hade varit död zon, särskilt då på de lägre banden som 160--30\,
   \node[etikett,text=rhbskip] at (87:17.05) {skipzon};
   \node[etikett] at (86.4:20.18) {refraktion};
   \node[etikett,text=rhbgenom,anchor=south] at (93.4:20.95) {över MUF};
-  \node[etikett] at (86.5:16.35) {omkring 3\,000 km};
+  \node[etikett] at (86.5:16.35) {omkring 3\,000\,km};
 \end{tikzpicture}
 \caption{Rymdvåg via F2, vågen går igenom D och E, böjs i F2 och
   kommer ner långt från sändaren}
@@ -521,12 +516,11 @@ foF2 kommer vågen tillbaka runt stationen inom 300--600\,km, skipzonen försvin
 \end{figure}
 
 
-Frekvensen måste ligga under den kritiska foF2. Är den för hög går vågen rakt
+Frekvensen måste ligga under den kritiska frekvensen foF2. Är den för hög går vågen rakt
 igenom även om antennen pekar upp. Samtidigt måste den ligga högt nog för att ta
 sig genom D-skiktet på dagen, och det är där 60\,m kommer in. De band som kan
-bära NVIS är 160, 80, 60 och 40\,m. Vilka av dem som är öppna för
-instegscertifikat står i avsnitt~\ref{sec:instegsband}. 160, 80 och 60\,m ingår
-inte där.
+bära NVIS är 160, 80, 60 och 40\,m; av dessa ingår endast 40\,m i
+instegscertifikatet (se avsnitt~\ref{sec:instegsband}).
 
 \newcolumntype{Y}{>{\raggedright\arraybackslash}X}
 \begin{table}[H]
@@ -534,7 +528,7 @@ inte där.
 \small
 \begin{tabularx}{\textwidth}{lYY}
 	\bf foF2          & \bf NVIS som kommer tillbaka           & \bf På dagen                                     \\ \hline
-	under 4\,MHz      & 160\,m, och 80\,m om foF2 når över 3,5 & D äter ofta upp båda                             \\
+	under 4\,MHz      & 160\,m, och 80\,m om foF2 når över 3,5\,MHz & D äter ofta upp båda                             \\
 	4--5,5\,MHz       & 160 och 80\,m                          & 60\,m ligger över taket                          \\
 	5,5--7\,MHz       & 160, 80 och 60\,m                      & 60\,m är ofta det som både bär och släpps igenom \\
 	över cirka 8\,MHz & även 40\,m                             & hög solaktivitet, 40\,m kan gå brant
@@ -547,8 +541,8 @@ och minst på 40\,m.}
 \end{table}
 
 Nattetid premieras de lägre frekvenserna, eftersom foF2 sjunker och D-skiktets
-dämpande förmåga upphör när solen inte längre belyser det. Detta sker någon
-timme efter solnedgång. Dagtid kan NVIS gå högre, och mitt på dagen är 60\,m
+dämpande förmåga avtar snabbt när solen inte längre belyser det, redan strax
+efter solnedgången. Dagtid kan NVIS gå högre, och mitt på dagen är 60\,m
 ofta det enda av de fyra som varken äts upp eller hoppar över Norden.
 
 Militären har använt NVIS länge just för att täcka ett större område med enkla antenner. Markvågen är kort, och signalen kommer uppifrån, så den är
@@ -579,8 +573,7 @@ i radion, ungefär 9\,W i en dipol med kort matarledning, står i teknikkapitlet
 % tidigare: För SSB rekommenderar bandplanen USB. 60\,m ingår inte i
 % tidigare: instegscertifikatet.
 avsnitt~\ref{sec:eirp}. För SSB rekommenderar bandplanen USB, se
-avsnitt~\ref{sec:bandplan-60m}. 60\,m ingår inte i
-instegscertifikatet, se avsnitt~\ref{sec:instegsband}.
+avsnitt~\ref{sec:bandplan-60m}.
 
 \subsection{Skymningsutbredning, greyline}
 \label{sec:greyline}
@@ -652,7 +645,7 @@ avsnitt~\ref{sec:q-koder}.
 
 På SSB hörs det som att styrkan ökar och minskar periodiskt och blir svårläst
 och sedan bättre igen. På AM kan bärvågen och sidbanden fada olika, så ljudet
-blir tunt och vasst eller mullrigt och svårläst även när S-metern visar annars
+blir tunt och vasst eller mullrigt och svårläst även när S-metern annars visar
 bra signalstyrka. Inte heller FM är immunt, utan får ett vasst brus när det sker.
 
 Korta fädningar på några tiotals sekunder är typiska på kortvåg, medan långa
@@ -692,11 +685,11 @@ inte 160, 80, 60, 30, 17 eller 12\,m.
 	60\,m    & NVIS över Norden när foF2 ligger över cirka 5,5\,MHz & regional NVIS så länge foF2 räcker      & NVIS                           & foF2 för låg, eller en kraftig fackla        \\
 	40\,m    & NVIS vid hög foF2, annars ett hopp i EU              & EU och greyline-DX                      & NVIS eller F2                  & över MUF nattetid vid solminimum             \\
 	30\,m    & EU till DX, ofta det lugna dagsbandet                & kortare, kan stänga                     & F2, ett eller två hopp         & över MUF på natten                           \\
-	20\,m    & DX på dagen när SFI räcker                           & ofta stängt eller bara korta hopp       & F2                             & lågt SFI, eller natt                         \\
+	20\,m    & DX på dagen när SFI räcker                           & ofta stängt, ibland långa DX-hopp       & F2                             & lågt SFI, eller natt                         \\
 	17\,m    & som 20\,m, fast smalare och tystare                  & stänger tidigare än 20\,m               & F2                             & lågt SFI                                     \\
 	15\,m    & DX vid högt SFI, Es på sommaren                      & som regel stängt                        & F2 och Es                      & solminimum utan Es                           \\
 	12\,m    & följer 10\,m, smalare                                & stängt                                  & F2 och Es                      & solminimum utan Es                           \\
-	10\,m    & DX vid solmaximum, Es maj--aug                       & stängt                                  & F2 och Es                      & låg SFI och ingen Es                         \\
+	10\,m    & DX vid solmaximum, Es maj--aug                       & stängt                                  & F2 och Es                      & lågt SFI och ingen Es                         \\
 	6\,m     & fri sikt, Es på sommaren, någon gång F2              & lokal fri sikt                          & fri sikt, Es, meteor, norrsken & ingen öppning utöver horisonten              \\
 	2\,m     & fri sikt och repeater till radiohorisonten           & samma, tropo ibland                     & fri sikt                       & horisonten, om inte Es, tropo eller norrsken
 \end{tabularx}
@@ -706,7 +699,7 @@ inte 160, 80, 60, 30, 17 eller 12\,m.
 \end{table}
 
 30\,m är på dagen ofta bandet mellan NVIS och riktig DX. Det brusar mindre än
-40\,m, det är sällan fullt av tävlingar, och ett hopp räcker till en stor del av
+40\,m, det är ett tävlingsfritt WARC-band, och ett hopp räcker till en stor del av
 Europa medan två hopp räcker längre när F2 bär. 17\,m beter sig som ett smalare
 20\,m och öppnar och stänger med ungefär samma parametrar, fast lite
 tidigare på eftermiddagen. 12\,m följer 10\,m, både när F2 orkar upp vid
@@ -723,7 +716,7 @@ NVIS-band.
 \index{kniveggsdiffraktion}
 \index{repeater!räckvidd}
 
-På 6 och 2\,m-banden är den vanliga förbindelsen fri sikt, inte rymdvåg. En
+På 6- och 2\,m-banden är den vanliga förbindelsen fri sikt, inte rymdvåg. En
 handapparat vid marken når som regel någon eller några kilometer, eftersom man
 står mitt i hus, skog och terräng. En mobilantenn på taket räcker ut mot
 radiohorisonten, och en antenn på egna taket eller på en höjd räcker längre,
@@ -841,9 +834,9 @@ normalt på 6\,m, 2\,m och även 70\,cm. När vågen fångas mellan två skikt o
 leds iväg kallas det duktning, och den kan då komma ner mycket långt bort under
 en stund. Samma sak stör rundradio och teve, så de näten måste planeras för att
 inte störas av sändare på andra sidan Östersjön. Vid duktning kan man nå tiofalt
-den sträcka man når vanligen, och ibland mer. Tropo uppträder främst på
+den sträcka man vanligen når, och ibland mer. Tropo uppträder främst på
 sommarhalvåret vid våra breddgrader, ofta i högtryck och över Östersjön när varm
-luft ligger över kallare vatten, och hösten kan också ge fina gångar.
+luft ligger över kallare vatten, och hösten kan också ge fina öppningar.
 
 \section{Meteorscatter}
 \index{meteorscatter}
@@ -885,12 +878,13 @@ stjärnfall markant, och då kan man köra radio på det.
 \textbf{Orioniderna} & 21--22 okt & $\sim$20 & $\sim$67 km/s & Snabba, från Halley. \\
 \end{tabular}
 \normalsize
-\caption{Bästa meteorskurarna för meteorscatter.}
+\caption{Bästa meteorskurarna för meteorscatter}
 \label{tab:Meteorskurar}
 \end{table}
 
 ZHR betyder \textit{zenithal hourly rate} och är ett mått på hur många spår en
-observatör kan förväntas se under en timme vid en annars mörk himmel. Ett högre
+observatör kan förväntas se under en timme vid en mörk himmel när skurens
+radiant står rakt upp i zenit. Ett högre
 värde ger mer jonisering och är alltså bättre för radio.
 
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
@@ -898,7 +892,6 @@ värde ger mer jonisering och är alltså bättre för radio.
 
 \section{Rymdväder}
 \label{sec:rymdvader}
-\index{Rymdväder}
 \index{rymdväder}
 \index{satellitkommunikation}
 \index{Rymdväderappen}
@@ -940,6 +933,7 @@ eftersom det ofta bär NVIS just på dagen.
 
 Därför är 60\,m ett vanligt band i militär radio, till exempel inom NATO.
 Det bär ofta både dag och natt, även om räckvidden inte är densamma.
+
 Solen roterar ett varv (från jorden sett) på omkring 27 dygn. Ett aktivt område
 kan alltså komma tillbaka efter knappt en månad och ge samma störning en gång
 till. Det är en bra sak att komma ihåg när banden plötsligt varit konstiga en
@@ -962,14 +956,13 @@ orkar F2 ända upp på 6\,m. Vid minimum är 20\,m ofta det högsta band som bä
 pålitligt, och 15\,m och uppåt kan vara stängda i veckor. 80, 60 och 40\,m
 fungerar i båda lägena, fast med mer dämpning på dagen när solen är aktiv.
 
-Solcykel 25 hade sitt maximum runt 2024--2025. Åren efter ett maximum klingar de
-höga banden av sakta. De slocknar inte över en natt. När den här utgåvan skrivs
-är cykeln på väg ned från det maximumet. De höga banden öppnar fortfarande,
-men inte lika ofta som kring toppen. 20\,m är vardagsbandet, och 40 och 80\,m
+Solcykel 25 hade sitt maximum runt 2024--2025, och åren efter ett maximum
+klingar de höga banden av gradvis snarare än att slockna över en natt. När den
+här utgåvan skrivs är cykeln på väg ned från toppen, så de höga banden öppnar
+fortfarande men inte lika ofta som under maximumet. 20\,m är vardagsbandet, och 40 och 80\,m
 blir samtidigt bättre på kvällen och natten.
 
 \subsection{Särskilda fenomen}
-\index{solfenomen}
 \index{solfenomen}
 \index{rymdväder!solfenomen}
 
@@ -984,7 +977,7 @@ Fyra saker ställer till det oftare än andra:
 
 De hänger ihop, men de träffar radion på olika sätt och vid olika tid.
 
-\subsubsection{Solfackla, Flare, Soleruption}
+\subsubsection{Solfackla, flare och soleruption}
 \index{flare} \index{solfackla}
 \index{solstorm}
 \index{rymdväder!flare} \index{rymdväder!fackla}
@@ -997,17 +990,19 @@ De hänger ihop, men de träffar radion på olika sätt och vid olika tid.
 \index{Ångström, Å}
 \index{Å, Ångström}
 
-En flare, solfackla, eller soleruption är alla samma sak och betecknar ett utbrott av röntgen på solen. Klassningen går från A och B, som vi inte märker mycket av, via C, som kan ge lite extra dämpning, till M och X. En M- eller X-fackla kan tysta kortvågen på jordens dagsida, mest under 10\,MHz. Det kallas radioblackout. Den varar minuter till någon timme och går över när facklan ebbat ut. På natten hos oss dämpar samma fackla inte vår väg, för D-skiktet över
+Solfackla, soleruption och engelskans \textit{flare} är olika benämningar på samma fenomen: ett utbrott av röntgenstrålning på solen. Klassningen går från A och B, som vi inte märker mycket av, via C, som kan ge lite extra dämpning, till M och X. En M- eller X-fackla kan orsaka en så kallad radioblackout som tystar kortvågen
+på jordens dagsida, främst under 10\,MHz, i allt från några minuter till någon
+timme tills facklan ebbat ut. På natten hos oss dämpar samma fackla inte vår väg, för D-skiktet över
 stationen är inte solbelyst.
 
-Varje klass är 10 gånger starkare än den tidigare klassen. De brukar
-noteras som exempelvis M3.6. M10 är alltså samma sak som en X1. Det
-kan betraktas som räknat i bel.
+Varje klass är tio gånger starkare än föregående -- skalan är alltså
+logaritmisk, ungefär som bel -- och styrkan anges med en siffra som exempelvis
+M3,6, där M10 motsvarar X1.
 
 \begin{table}[h]
   \centering
   \begin{tabular}{crr}
-    \bf Klass & \bf Flöde [W/m²]    & \bf Faktor \\ \hline
+    \bf Klass & \bf Flöde [W/m$^2$]  & \bf Faktor \\ \hline
     A         & $<10^{-7}$          & 1          \\
     B         & $10^{-7}$--$10^{-6}$ & 10         \\
     C         & $10^{-6}$--$10^{-5}$ & 100        \\
@@ -1027,14 +1022,15 @@ kan betraktas som räknat i bel.
 \index{protonskala}
 \index{protonskala!S1}
 
-Energirika protoner från en fackla är något annat än den vanliga solvinden. De
-kan vara framme inom några timmar, ibland fortare. Från S1 på NOAA:s protonskala
-och uppåt dämpar de 160--40\,m mot norr och nordväst, även på natten. Det kallas
-polarkalottsabsorption {\it polar cap absorption, PCA}. Det kan sitta i några
-timmar eller något dygn. Elektroner i samma prognos, de från omkring 2\,MeV och
-uppåt, laddar satelliter. De dämpar inte kortvåg på samma sätt.
+Energirika protoner från en solfackla är något annat än den vanliga solvinden
+och kan nå jorden inom några timmar, ibland ännu snabbare. Från nivå S1 på
+NOAA:s protonskala och uppåt orsakar de polarkalottsabsorption (\textit{polar
+cap absorption}, PCA), som dämpar 160--40\,m mot norr och nordväst även
+nattetid och kan sitta i från några timmar till något dygn. Energirika
+elektroner i samma prognos, från omkring 2\,MeV och uppåt, laddar i stället upp
+satelliter men dämpar inte kortvåg på samma sätt.
 
-\subsubsection{Koronamassutkastning (CME) och Koronahål}
+\subsubsection{Koronamassutkastning (CME) och koronahål}
 \index{CME}
 \index{coronal mass ejection}
 \index{koronamassutkastning}
@@ -1045,11 +1041,10 @@ uppåt, laddar satelliter. De dämpar inte kortvåg på samma sätt.
 \index{solvind!koronahål}
 \index{magnetfält}
 
-En koronamassutkastning är ett moln av plasma som solen slungar
-iväg. Det är inte framme samma minut som facklan. Resan tar ofta ett
-till tre dygn innan de anländer till jorden och börjar störa det
-jordmagnetiska fältet. När det sker kallas det en geomagnetisk
-storm. NOAA graderar den från G1 till G5, där G1 är Kp 5 och G5 är Kp 9.
+En koronamassutkastning är ett moln av plasma som solen slungar iväg. Till
+skillnad från en solfackla når det inte jorden direkt, utan resan tar ofta ett
+till tre dygn innan molnet träffar och stör jordens magnetfält -- en så kallad
+geomagnetisk storm. NOAA graderar den från G1 till G5, där G1 är Kp 5 och G5 är Kp 9.
 Det är inte en tiopotensskala, till skillnad från röntgenklasserna för facklor.
 
 När molnet träffar jordens magnetfält kan K-index stiga,
@@ -1068,10 +1063,10 @@ Asien, försvinner först. Vid en kraftig storm kan kortvågen vara död i
 timmar eller något dygn, även på 20 meter. När stormen lagt sig blir
 konditionerna ibland bättre än före den.
 
-Satellitförbindelser kan också störas. Det är en annan mekanism än
-dämpningen på kortvåg, men den kommer ur samma träff.
+Även satellitförbindelser kan störas av samma träff, fast genom en annan
+mekanism än dämpningen på kortvåg.
 
-\subsubsection{Polarsken, Aurora}
+\subsubsection{Polarsken, aurora}
 \label{sec:norrsken}
 \index{polarsken} \index{aurora}
 \index{rymdväder!polarsken}
@@ -1086,15 +1081,14 @@ dämpningen på kortvåg, men den kommer ur samma träff.
 \index{Kp-index!aurora}
 
 Norrsken är partiklar som följer magnetfältet ner mot polarområdet och
-joniserar luften där. För kortvåg betyder det absorption. 80 och 40\,m mot
-norr blir svaga eller döda, och DX över polarområdet likaså. Mot söder kan
-20\,m fortfarande gå.
+joniserar luften där. För kortvåg innebär det absorption, vilket gör 80 och 40\,m mot norr samt DX
+över polarområdet svaga eller döda, medan 20\,m mot söder fortfarande kan gå.
 
 För VHF är samma norrsken en reflektoryta. På 6\,m, 2\,m och ibland 70\,cm
 kan man köra aurora. Signalen låter raspig och rå, CW går bättre än SSB,
 och antennen riktas mot norrskenet snarare än rakt på motstationen.
 Avstånd på 2\,m blir ofta uppåt tusen kilometer. Ju högre K-index, desto
-längre söderut når ovalen. Från Mellansverige är det vid Kp kring 5 och
+längre söderut når norrskensovalen. Från Mellansverige är det vid Kp kring 5 och
 uppåt som det brukar börja märkas på allvar.
 
 \subsection{Att förstå rymdväderparametrarna}
@@ -1118,32 +1112,28 @@ uppåt som det brukar börja märkas på allvar.
 \index{geomagnetisk storm}
 \index{SFI!10,7 cm}
 \index{kritisk frekvens!NVIS}
-\index{rymdväder!SFI}
-\index{SFI}
-\index{K-index}
-\index{A-index}
 
-Man behöver inte räkna. Det räcker att kunna läsa de tal som
-solväderplatserna publicerar. Följande är tumregler.
+Man behöver inte räkna själv -- det räcker att kunna tolka de värden som
+rymdvädersidorna publicerar, med hjälp av följande tumregler:
 
 \begin{itemize}
-	\item SFI, {\it solar flux index}, mäts på 10,7\,cm. Ett tyst solvarv
+	\item SFI, {\it solar flux index}, mäts på 10,7\,cm. Ett solminimum
 		ligger kring 70. Över 120 börjar 15 meter vakna. Över 150 är
 		10 meter ofta öppet dagtid. Talet rör sig långsamt, över dygn.
 	\item Solfläckstalet säger ungefär samma sak som SFI. Högre tal,
 		högre MUF.
 	\item K-index är ett tal mellan 0 och 9 för de senaste tre timmarna.
-		0--2 är lugnt och bra för kortvåg. 3 är oroligt. 4 är aktivt,
-		och polarvägarna blir redan då sämre. Från ungefär 5 och uppåt
+		0--2 innebär lugna och bra förhållanden för kortvåg, 3 är oroligt
+		och 4 är aktivt, då polarvägarna redan börjar bli sämre. Från ungefär 5 och uppåt
 		är norrsken möjligt hos oss, tidigare ju längre norrut man bor.
-	\item A-index är samma sak utsmetat över dygnet. Under 7 är lugnt.
-		Över 20 är oroligt. Över 30 är en storm.
+	\item A-index är samma sak utsmetat över dygnet. Under 8 är lugnt,
+		8--15 är oroligt, 16--29 är aktivt och från 30 och uppåt råder storm.
 	\item Bz är magnetfältets riktning i solvinden. Negativt Bz, sydriktat,
 		kopplar in i jordens fält och driver stormen. Positivt Bz är
 		lugnare även om hastigheten är hög.
 \end{itemize}
 
-Tumregeln i en mening: högt SFI och lågt K är bra kortvåg. Högt K är dålig
+Tumregeln i korthet: högt SFI och lågt K är bra kortvåg. Högt K är dålig
 kortvåg men kan ge aurora på VHF. En flare syns på röntgenflödet och slår
 till på minuter. En CME syns på K och A ett eller flera dygn senare.
 
@@ -1157,9 +1147,8 @@ finns samlade i Rymdväderappen (avsnitt~\ref{rymdväderapp}). Den hämtar data
 från Institutet för rymdfysik, som har magnetometrar i Kiruna och på flera andra ställen.
 Även data från Tromsø och norra Tyskland är relevanta för vår breddgrad. NOAA
 i USA och Australien har planetära data som hjälper oss att förutsäga hur det
-kommer att bli med rymdvädret de kommande timmarna.
-
-Rymdväderappen ovan fokuserar på norra Skandinavien.
+kommer att bli med rymdvädret de kommande timmarna. Rymdväderappen fokuserar på
+norra Skandinavien.
 
 \begin{table}[H]
 \centering
@@ -1180,7 +1169,7 @@ Kring 70 är 15 och 10\,m sällan öppna, kring 150 kan de gå på dagen \\
 	Solvind      & kring 400\,km/s är lugnt. Över ungefär 600\,km/s, särskilt om vinden är tät, brukar K stiga inom ett dygn                              & samma varning. Vinden kommer först, K är det som redan hänt
 \end{tabularx}
 \normalsize
-\caption{De tal som räcker för att välja band mellan 160\,m och 2\,m.}
+\caption{De tal som räcker för att välja band mellan 160\,m och 2\,m}
 \label{tab:rymdvader-tal}
 \end{table}
 
@@ -1203,10 +1192,9 @@ avsnitt~\ref{sec:antenner}. Här räcker sambandet.
 En dipol som hänger lågt, under en kvarts våglängd, skickar merparten av
 energin uppåt och blir en NVIS-antenn. Samma dipol kring en halv våglängd
 över marken ger en flackare lob och räcker till DX. En vertikal med bra
-jordplan strålar flackt och hörs runt om. Den tar tyuvärr dock också ofta upp mer av det
-lokala bruset, som ofta är vertikalt polariserat.
+jordplan strålar flackt och hörs runt om. Tyvärr fångar den också ofta upp mer av det
+lokala bruset, som vanligtvis är vertikalt polariserat.
 
 På 2\,m och 70\,cm ska polarisationen stämma med motstationen. Repeatrar
-och FM körs vertikalt, SSB och CW på 2\,m horisontellt. När vardagen är
-fri sikt slår höjd effekt. En antenn på taket når radiohorisonten. En
-handapparat vid marken står mitt i hindren.
+och FM körs vertikalt, SSB och CW på 2\,m horisontellt. Vid fri sikt är antennhöjden viktigare än uteffekten: en antenn på taket når ut
+till radiohorisonten, medan en handapparat vid marken står mitt bland hindren.

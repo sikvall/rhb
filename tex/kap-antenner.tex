@@ -35,10 +35,9 @@ antenner som Yagi-Uda tas upp.
 \index{antenn!längd}
 \index{halvvåg}
 
-Dipolen är den antenn de flesta börjar med, och den som de andra
-jämförs med. En halvvågstråd, matad på mitten. Den strålar mest rakt
-ut från tråden, i ett åttamönster om man ser den ovanifrån. Längs
-tråden är den tyst. En dipol för 40\,m som hänger öst--väst hörs
+Dipolen är den antenn de flesta börjar med och den som andra antenner jämförs
+med: en halvvågstråd matad på mitten. Ovanifrån strålar den i ett åttamönster,
+mest rakt ut från tråden och nästan inget alls längs trådens riktning. En dipol för 40\,m som hänger öst--väst hörs
 alltså bäst i riktningarna nord och syd. Men den strålar också rakt
 uppåt och rakt nedåt.
 
@@ -199,8 +198,9 @@ efter hur den placeras.
 
     \end{tikzpicture}
     \caption{Halvvågsdipolen. Två lika långa ben om ungefär $\lambda/4$ matas i
-    mitten via en strömbalun 1:1. I mitten är strömmen hög och impedansen nära
-    $50\,\Omega$, medan spänningen blir hög i ändarna vid sändning. Ovanifrån
+    mitten via en strömbalun 1:1. I mitten är strömmen hög och impedansen omkring
+    $73\,\Omega$ i fri rymd (närmare $50\,\Omega$ på lägre höjd eller som
+    inverterad V), medan spänningen blir hög i ändarna vid sändning. Ovanifrån
     strålar dipolen i ett åttamönster vinkelrätt mot tråden, och höjden $h$ över
     marken avgör om loben går brant uppåt (NVIS, $h < \lambda/4$) eller flackt
     (DX, $h \approx \lambda/2$).}
@@ -345,13 +345,14 @@ rundstrålande. Ändarna ska hållas fritt över marken.}
 \end{figure}
 
 \subsubsection{Fan dipole, solfjäder}
-\index{fläktdipol}
-\index{antenn!fläktdipol}
-\index{dipol!fläkt}
+\index{fan dipole}
+\index{solfjädersdipol}
+\index{dipol!solfjäder}
 
 En fan dipole är flera dipoler från samma matningspunkt, en tråd per
-band. Varje tråd klipps för sitt band, och de andra hänger bredvid
-utan att matas. Man slipper tuner på de band trådarna är gjorda för,
+band. Alla trådar är elektriskt anslutna till samma matningspunkt och klipps för
+varsitt band; de icke-resonanta trådarna har hög impedans och tar därför knappt
+någon ström. Man slipper tuner på de band trådarna är gjorda för,
 och koaxen kan gå hela vägen till radion. En strömbalun 1:1 hör till,
 som på en vanlig dipol.
 
@@ -505,8 +506,8 @@ och impedansen är flera tusen ohm. Vid en tredjedels längd ligger
 impedansen kring 200\,$\Omega$ både på grundtonen och på de jämna
 övertonerna. En omsättning 4:1 tar ner det mot 50\,$\Omega$. Koaxen
 kan då gå hela vägen till radion med måttlig stående våg. En OCF för
-80\,m går därför bra på 80, 40, 20 och 10\,m. 15\,m och WARC-banden är
-ojämnare och vill ofta ha en tuner. 4:1 ska sitta uppe i
+80\,m fungerar därför bra på 80, 40, 20 och 10\,m, medan 15\,m och WARC-banden
+är ojämnare och ofta kräver en tuner. Transformatorn på 4:1 ska sitta uppe i
 matningspunkten. Sitter den nere vid radion är det koaxen som bär de
 200\,$\Omega$, och då är förlusten tillbaka.
 
@@ -515,8 +516,8 @@ traps som stjäl effekt och gör bandet smalt. På de band den är gjord
 för är den i samma klass som en vanlig dipol. En enda tråd räcker till
 flera av dem, och koaxen värmer inte bort det man just vunnit.
 
-Det som avgör om det blir så i praktiken är balunen. Antennen är
-osymmetrisk. Benen är olika långa, så strömmarna vill inte vara lika.
+Det som avgör om det blir så i praktiken är balunen. Eftersom benen är olika långa är antennen osymmetrisk, och strömmarna i benen
+blir inte lika stora.
 En spänningsbalun, oftast en Ruthroff 4:1, tvingar fram lika
 spänningar och har sämre undertryckning av common mode. Matarledningen
 blir då en del av det som strålar och loben drar snett, bruset ökar
@@ -527,7 +528,7 @@ En strömbalun av Guanella-typ håller emot det. Den är byggd av två
 transmissionsledningar, kopplade så att de ger 4:1, och de släpper i
 praktiken bara igenom ström som går åt motsatt håll i de två
 ledarna. Common mode-ström, ström åt samma håll i både skärmen och
-mittenledaren, möter där ferritens drossel som ett växelströmsmotstånd
+mittledaren, möter där ferritens drossel som ett växelströmsmotstånd
 och undertryckningen är klart bättre än i en spänningsbalun. Därför är
 det helst en Guanella man sätter i matningspunkten. OCF är så pass
 sned att en ensam 4:1 inte alltid räcker. En extra strömbalun 1:1 på
@@ -712,10 +713,10 @@ tunern.
 
 %%%%% UPPDATERAT %%%%%
 En halvmeters skillnad kan räcka för att hamna på en resonans,
-särskilt på 10\,m där bandet är brett. Håll 27,5\,m nära det talet.
-Redan 28\,m blir ungefär en halvvåg på 60\,m. 32,5\,m tål ett par
-decimeter. Längderna för 160\,m tål ungefär en meter, och 13\,m samt
-18,5\,m tål några decimeter.
+särskilt på 10\,m där bandet är brett. Längden 27,5\,m bör hållas ganska exakt
+eftersom redan 28\,m blir ungefär en halvvåg på 60\,m, medan 32,5\,m, 13\,m och
+18,5\,m tål några decimeters avvikelse och längderna för 160\,m ungefär en
+meter.
 %%%%% %%%%%
 
 \begin{table}[H]
@@ -731,6 +732,7 @@ decimeter. Längderna för 160\,m tål ungefär en meter, och 13\,m samt
 	40--6\,m      & 18,5\,m        & En bit under en halv våg på 40\,m.               \\
 \end{tabular}
 \caption{Lämpliga längder för stegmatad doublet}
+\label{tab:doublet-langder}
 \end{table}
 
 Höjden gör samma sak som för en vanlig dipol. Lågt ger NVIS på de låga
@@ -1046,7 +1048,7 @@ ett fiskespö) med radialer/motvikter på marken. Till höger: upphöjd vertikal
 Det finns två sorters ändmatade antenner. EFHW är en resonant
 halvvåg med mycket hög matningsimpedans. Den kräver en unun med högt
 omsättningstal, ofta 49:1, och fungerar på de band där tråden är en
-halvvåg eller en helvåg.
+halvvåg eller en multipel av en halvvåg.
 
 Den andra sorten kallas ibland random wire, men den är inte
 slumpmässig. Längden ska klippas så att tråden inte hamnar i resonans
@@ -1062,9 +1064,9 @@ en motvikt. Ibland räcker koaxens skärm om en strömbalun sitter en bit
 ner på kabeln, annars en kort tråd vid matningspunkten.
 
 Till skillnad från en mittmatad dipol tar den även de jämna
-övertonerna. En halvvåg på 40\,m går alltså också på 20, 15 och
-10\,m. Den är för kort för 80 och 160\,m. 30, 17 och 12\,m ligger
-inte i den kedjan. Där får man ta en annan tråd, eller en tuner. En
+övertonerna. En halvvåg på 40\,m fungerar alltså även på 20, 15 och
+10\,m, men den är för kort för 80 och 160\,m, och 30, 17 och 12\,m ligger
+utanför den harmoniska kedjan så där krävs en annan tråd eller en tuner. En
 tråd som inte ens är en halvvåg på bandet kräver tuner och en
 motvikt. Annars blir radion själv en del av antennen, och det märks
 som radiofrekvens i rummet. För portabelt är den ändmatade halvvågen
@@ -1077,13 +1079,11 @@ unun på 49:1 har en del förluster. Den är svår att linda med grövre
 tråd. Varvtalet på antennsidan är sju gånger varvtalet på radiosidan,
 eftersom 7 i kvadrat är 49.
 
-En variant är EFRW, \textit{end-fed random wire}, som inte är så
-slumpmässig som namnet säger. Väljer man en längd som inte är resonant
-på de band man vill köra, och som ligger kring 40\,\% av en halvvåg på
-det lägsta bandet, sjunker impedansen i änden till några hundra ohm.
-Då räcker ofta 9:1. Ununen blir enklare att linda, tre gånger så
-många varv på antennsidan som på radiosidan, och radions inbyggda
-tuner klarar många band.
+Med en icke-resonant EFRW (\textit{end-fed random wire}) väljer man en längd
+kring 40\,\% av en halvvåg på det lägsta bandet som undviker resonans på de
+band man vill köra. Impedansen i änden sjunker då till några hundra ohm, så en
+9:1-unun räcker ofta; den är enklare att linda med tre gånger så många varv på
+antennsidan som på radiosidan, och radions inbyggda tuner klarar många band.
 
 Att en antenn inte är i resonans betyder inte att den är ineffektiv.
 Det som avgör är längden i förhållande till våglängden. En mittmatad
@@ -1130,7 +1130,7 @@ desto tydligare blir loberna och desto mer pekar de längs tråden.
     \filldraw[fill=rhbjord!85, draw=black!75, line width=0.65pt, rounded corners=1.5pt]
       (-2.35, -0.15) rectangle (-1.45, 0.45);
     \node[etikett, font=\scriptsize\bfseries] at (-1.90, 0.22) {Unun};
-    \node[etikett, font=\scriptsize] at (-1.90, -0.01) {49:1 ($1{:}7$)};
+    \node[etikett, font=\scriptsize] at (-1.90, -0.01) {49:1 ($7{:}1$)};
 
     % Resonant halvvågstråd snett uppåt (hög impedans i änden, ~2500 ohm)
     \draw[antenn] (-1.45, 0.25) -- (2.15, 1.75);
@@ -1180,7 +1180,7 @@ desto tydligare blir loberna och desto mer pekar de längs tråden.
     \filldraw[fill=rhbjord!85, draw=black!75, line width=0.65pt, rounded corners=1.5pt]
       (-2.35, -0.15) rectangle (-1.45, 0.45);
     \node[etikett, font=\scriptsize\bfseries] at (-1.90, 0.22) {Unun};
-    \node[etikett, font=\scriptsize] at (-1.90, -0.01) {9:1 ($1{:}3$)};
+    \node[etikett, font=\scriptsize] at (-1.90, -0.01) {9:1 ($3{:}1$)};
 
     % Icke-resonant tråd snett uppåt (måttlig impedans, några hundra ohm)
     \draw[antenn] (-1.45, 0.25) -- (2.15, 1.75);
@@ -1215,10 +1215,10 @@ desto tydligare blir loberna och desto mer pekar de längs tråden.
 \caption{Två filosofier för ändmatade trådantenner. Till vänster: \textbf{EFHW}
 (ändmatad halvvåg) är avstämd till $\lambda/2$ och dess övertoner. Ändimpedansen
 är mycket hög ($\approx 2\,500\,\Omega$) och transformeras ner med en 49:1-unun
-($1{:}7$ i varvtal) så att den kan köras utan tuner på sina resonansband. Till
+($7{:}1$ i varvtal) så att den kan köras utan tuner på sina resonansband. Till
 höger: \textbf{EFRW} (\textit{random wire}) klipps medvetet till en icke-resonant
 längd där ändimpedansen är några hundra ohm, vilket klarar sig med en enklare
-och förlustsnålare 9:1-unun ($1{:}3$) tillsammans med motvikt och antenntuner.}
+och förlustsnålare 9:1-unun ($3{:}1$) tillsammans med motvikt och antenntuner.}
 \label{fig:efhw-efrw}
 \end{figure}
 
@@ -1235,10 +1235,9 @@ och förlustsnålare 9:1-unun ($1{:}3$) tillsammans med motvikt och antenntuner.
 \index{antennvinst!Yagi}
 
 %%%%% UPPDATERAT %%%%%
-En Yagi-Uda är en dipol med gott sällskap. Bakom den drivna dipolen
-sitter en reflektor, något längre. Framför sitter en eller flera
-direktorer, något kortare. Reflektorn trycker energin framåt.
-Direktorerna samlar den. Fler element ger mer antennvinst och smalare
+En Yagi-Uda är en dipol med gott sällskap: bakom den drivna dipolen sitter en
+något längre reflektor som trycker energin framåt, och framför sitter en eller
+flera något kortare direktorer som samlar strålningen. Fler element ger mer antennvinst och smalare
 % tidigare: Hur vinsten räknas, i dBd och dBi, står i teknikkapitlet.
 lob. Hur vinsten räknas, i dBd och dBi, står i teknikkapitlet,
 avsnitt~\ref{sec:antennvinst}.
@@ -1266,10 +1265,10 @@ riktverkan, och där får den plats på en vanlig mast.
 ]
 
   % ====================================================================
-  % VÄNSTER DEL: 3-ELEMENTS YAGI-UDA OVANIFRÅN (KONSTRUKTION)
+  % VÄNSTER DEL: 4-ELEMENTS YAGI-UDA OVANIFRÅN (KONSTRUKTION)
   % ====================================================================
   \begin{scope}[shift={(-2.65, 0)}]
-    \node[etikett, font=\footnotesize\bfseries] at (0.15, 2.95) {3-elements Yagi-Uda ovanifrån};
+    \node[etikett, font=\footnotesize\bfseries] at (0.15, 2.95) {4-elements Yagi-Uda ovanifrån};
 
     % Bom (horisontellt bärrör) och mastfäste
     \draw[bom] (-2.85, 0) -- (2.95, 0);
@@ -1369,7 +1368,7 @@ samlar strålningen i en smal huvudlob med hög antennvinst (mätt i dBd eller d
 %%%%% UPPDATERAT %%%%%
 En horisontell tråd ger horisontell polarisation. Ett stående spröt
 ger vertikal. På rymdvåg genom jonosfären blandas polarisationen, så
-en dipol och en vertikal kan ändå höra varandra. På markvåg och på fri
+en dipol och en vertikal kan ändå höra varandra. På markvåg och vid fri
 sikt stannar polarisationen kvar. Där ska båda köra samma, annars
 försvinner en stor del av signalen, uppåt 20\,dB i värsta fall.
 %%%%% %%%%%
@@ -1426,12 +1425,12 @@ avsnitt~\ref{sec:instegsband}.
 \index{antenn!J-pole}
 \index{J-pole!VHF}
 
-J-polen är en halvvågsantenn som matas i änden via en kvartsvågsstub.
+J-polen är en halvvågsantenn som matas i änden via en kvartsvågsstubb.
 Den behöver inga radialer och går att hänga i ett träd eller på en
 mast. Den är ett tydligt steg upp från gummiantennen på en
 handapparat.
 
-Den strålande delen är en halv våglängd och stubben en kvarts. Räkna
+Den strålande delen är en halv våglängd och stubben en kvarts våglängd. Räkna
 med samma tumregler som för dipol och vertikal, lämna några
 centimeter extra och korta sedan efter uppmätt stående våg. På
 70\,cm blir stubben kort och måtten kinkiga. Där är en kvartsvåg med
@@ -1473,12 +1472,12 @@ mark, vid en strand eller där träden saknas. Ett spö, och jordplanet
 hänger med. Över salt vatten är den svår att slå.
 
 På VHF och 70\,cm är det en liten yagi, eller en kvartsvåg på samma
-spö. Gummiantennen på handapparaten är vad man har i fickan.
-Räckvidden blir kortare.
+spö. Gummiantennen på handapparaten är visserligen alltid med i fickan, men
+räckvidden blir betydligt kortare.
 
 En rak dipol vill ha två höga fästen. Kortvågsyagi, doublet med stege
 och off-center-dipol med balunen hängande i spannet är tyngre att få
-upp på en kvart. De går att ta med. De är sällan det snabbaste sättet
+upp på en kvart. De går visserligen att ta med, men de är sällan det snabbaste sättet
 att komma i luften. I krislådan är det samma avvägning, se
 avsnitt~\ref{sec:krislada} i bilaga~\ref{sec:prepping}.
 
@@ -1508,9 +1507,8 @@ strålar och loben blir något annat än man räknat med.
 En antenntuner vid radion lugnar slutsteget. Effekten som studsar fram
 och tillbaka i koaxen är kvar som förlust. På kortvåg, med kort och
 grov kabel, är den förlusten ofta måttlig. På VHF växer den fort. Ska
-en och samma dipol köras på flera band är den stegmatade doubletten
-rätt väg.  Den är beskriven ovan. Tunern ska sitta där stegen kommer
-in.
+en och samma dipol köras på flera band är den stegmatade doubleten (beskriven
+ovan) rätt väg, med tunern placerad där stegen kommer in.
 
 % tidigare: står i teknikkapitlet under missanpassning.
 Hur stående våg och return loss hänger ihop, och vad som är en bra
@@ -1545,10 +1543,10 @@ Det som avgör om matarledningen börjar stråla och bete sig är graden
 av common mode-ström som går i den, inte siffran i omsättningen. En
 spänningsbalun av Ruthroff-typ tvingar fram spänningar mot jord. En
 strömbalun av Guanella-typ släpper i praktiken bara igenom ström som
-går åt motsatt håll i de två ledarna, den är ett filter för common
+går åt motsatt håll i de två ledarna; den fungerar som ett filter för common
 mode-ström, på engelska \textit{common mode current}, där strömmen då
 möter ferriten som ett växelströmsmotstånd. Dipolen, den inverterade
-V-dipolen och den stegmatade doubletten vill ha strömbalunen. Den
+V-dipolen och den stegmatade doubleten vill ha strömbalunen. Den
 off-center-matade dipolen vill ha en Guanella 4:1, och den ändmatade
 tråden en unun.
 
@@ -1564,8 +1562,8 @@ tråden en unun.
 %%%%% UPPDATERAT %%%%%
 	Guanella & 4:1  & 200\,$\Omega$ mot 50\,$\Omega$      & OCF, linda på två kärnor, inte en                 \\
 %%%%% %%%%%
-	UNUN     & 9:1  & 450\,$\Omega$ mot 50\,$\Omega$      & Ändmatad icke-resonant tråd, EFRW                 \\
-	UNUN     & 49:1 & ca 2\,500 $\Omega$ mot 50\,$\Omega$ & Ändmatad resonant tråd, EFHW                      \\
+	Unun     & 9:1  & 450\,$\Omega$ mot 50\,$\Omega$      & Ändmatad icke-resonant tråd, EFRW                 \\
+	Unun     & 49:1 & ca 2\,500 $\Omega$ mot 50\,$\Omega$ & Ändmatad resonant tråd, EFHW                      \\
 \end{tabular}
 %%%%% UPPDATERAT %%%%%
 \caption{Översikt över anpassare och var de hör hemma}
@@ -1953,7 +1951,7 @@ föregående avsnitt.
 \index{balun!4:1}
 
 Två lika lindningar på samma kärna räcker för 4:1. Mittledaren och det
-ena antennbenet möts i toppen, skärmen ligger på mittenuttaget och det
+ena antennbenet möts i toppen, skärmen ligger på mittuttaget och det
 andra benet i botten. Spänningen mellan benen blir den dubbla mot den
 koaxen lägger på, och impedansen blir den fyrdubbla, så omkring
 200\,$\Omega$ kommer ner mot 50\,$\Omega$. Denna balun lindas ofta
@@ -2123,14 +2121,14 @@ hemma på koaxen strax under den.
 \index{spänningsbalun!6:1}
 \index{balun!6:1}
 
-6:1 är en Ruthroff den också, men koaxen ligger inte över halva lindningen. Hela
+En 6:1-balun är också av Ruthroff-typ, men koaxen ligger inte över halva lindningen. Hela
 lindningen är omkring 2,45 gånger den del som sitter mellan mittledare
 och skärm. Roten ur sex är det talet, och impedansen följer kvadraten,
 så omkring 300\,$\Omega$ tas mot 50\,$\Omega$. En vikt dipol ligger i
 den trakten, och en bandkabel på 300\,$\Omega$ också.
 
 Den off-center-matade dipolen hör inte hit. Den ligger kring 200\,$\Omega$
-och vill ha 4:1. Doubletten ska inte ha en 6:1 heller, för där är det
+och vill ha 4:1. Doubleten ska inte ha en 6:1 heller, för där är det
 stegen och en strömbalun 1:1 vid tunern som gäller. Jordreferensen sitter
 inte mitt emellan antennbenen, så spänningarna mot jord blir inte lika
 stora, och mantelströmmen är kvar. En strömbalun 1:1 får ta den om
@@ -2548,7 +2546,7 @@ en ensam 4:1 inte håller skärmen tyst.
 \index{transformator}
 
 %%%%% UPPDATERAT %%%%%
-Unun är engelska för \textit{unbalanced to unbalanced}. Båda sidorna
+Unun är en engelsk förkortning för \textit{unbalanced to unbalanced}. Båda sidorna
 har gemensam jord, så det finns ingen symmetrisk port att hålla, och
 omsättningen är hela vitsen. Mantelströmmen stoppas inte här. Den får en
 %%%%% %%%%%
@@ -2940,7 +2938,7 @@ stående våg.
     \caption{Unun 49:1 för ändmatad halvvåg (EFHW). De två första varven lindas
     bifilärt från jord/skärm upp till uttaget för koaxens mittledare vid varv~2,
     varefter antenntrådens lindning fortsätter ytterligare 12~varv (totalt
-    14~varv, spänningsomsättning $1:7$ och impedansomsättning $1:49$). En
+    14~varv, spänningsomsättning $7:1$ och impedansomsättning $49:1$). En
     kondensator på $100\,\text{pF}$ över ingången kompenserar reaktansen på de
     högre banden.}
     \label{fig:unun-491}
