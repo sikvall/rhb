@@ -18,7 +18,6 @@
 I det här kapitlet går vi igenom begrepp som behövs när man räknar på
 en radioförbindelse: decibel, effekt, antennvinst, S-värden, modulation,
 brus, subtoner, lokator och missanpassning. Sist kommer beräkningar för
-% tidigare: står i kapitlet om vågutbredning, och antennerna i
 VHF och UHF, från radiohorisont till länkbudget. Vågutbredningen i sig
 står i kapitel~\ref{vågutbredning}, och antennerna i
 avsnitt~\ref{sec:antenner}.
@@ -42,7 +41,7 @@ decimaltal används i stället decibel. Det går 10\,dB på 1\,B.\footnote{Bel
 och decibel är dimensionslösa förhållanden. Namnet hedrar Alexander
 Graham Bell. Se BIPM, {\it The International System of Units (SI)},
 avsnittet om decibel.
-\href{https://www.bipm.org/en/publications/si-brochure}{SI-broschyren}.}
+\href{https://www.bipm.org/en/publications/si-brochure}{SI-broschyren}. Se \hyperref[sec:lankar-bipm]{Bilaga~C}.}
 
 För ett effektförhållande är definitionen:
 
@@ -141,7 +140,7 @@ minskar i andra, eller som vi säger \textit{rikta effekten} eller fokusera den.
 Det är det som menas med antennvinst. En stor
 antennvinst ger därför samtidigt också en smal öppningsvinkel, och antennen blir då
 känslig för riktningen.
-
+                                                      
 Yagi-Uda-antenner är vanliga riktantenner på VHF och högre frekvenser.
 Från mitten av UHF-bandet blir paraboler vanligare. De kan ha mycket
 hög antennvinst och därmed mycket smal öppningsvinkel. På 1296\,MHz
@@ -173,31 +172,31 @@ Skillnaden mellan måtten är därför
 \index{effekt!EIRP}
 \index{antennvinst!ERP}
 \index{antennvinst!EIRP}
-\index{e.r.p.}
-\index{e.i.r.p.}
 \index{instegscertifikat!ERP}
 \index{60 m!EIRP}
 
+% tidigare: PTS skriver e.r.p.
 När en effektgräns anges som ERP, effektivt utstrålad effekt, jämförs
-strålningen med den från en halvvågsdipol. PTS skriver e.r.p. En dipol
-har 0\,dBd. Har antennen högre vinst än dipolen måste sändareffekten
-sänkas i samma mån. Förlusten i matarkabeln räknas bort, eftersom ERP
-avser det som lämnar antennen.
+strålningen med den från en halvvågsdipol. En dipol har 0\,dBd. Har
+antennen högre vinst än dipolen måste sändareffekten sänkas i samma mån.
+Förlusten i matarkabeln räknas bort, eftersom ERP avser det som lämnar
+antennen.
 
 För instegscertifikatet är gränsen på 144--146\,MHz 25\,W
-e.r.p.\footnote{PTSFS 2025:1, 3 kap.\ 104~\S.
-\href{https://pts.se/contentassets/b05c8a7d01a64783aafc6a19e1b78590/ptsfs-2025-1-foreskrifter-om-undantag-fran-tillstandsplikt-for-anvandning-av-vissa-radiosandare.pdf}{Föreskriften (pdf)}.}
+ERP.\footnote{PTSFS 2025:1, 3 kap.\ 104~\S.
+\href{https://pts.se/contentassets/b05c8a7d01a64783aafc6a19e1b78590/ptsfs-2025-1-foreskrifter-om-undantag-fran-tillstandsplikt-for-anvandning-av-vissa-radiosandare.pdf}{Föreskriften (pdf)}. Se \hyperref[sec:lankar-pts]{Bilaga~C}.}
 Med en dipol och en kort, nästan förlustfri matarledning får radion
 alltså ge 25\,W. Med en yagi som har 6\,dBd måste effekten in i antennen
 sänkas med 6\,dB, till ungefär 6\,W. På de övriga instegsbanden är
-gränsen i stället 25\,W p.e.p.\ tillförd antennsystemet, och där räknas
+gränsen i stället 25\,W PEP tillförd antennsystemet, och där räknas
 antennvinsten inte in.\footnote{PTSFS 2025:1, 3 kap.\ 49~\S\ och
 motsvarande paragrafer för 14, 21, 28 och 50\,MHz. Skillnaden beskrivs
-i avsnitt~\ref{sec:insteg-restriktioner}.}
+i avsnitt~\ref{sec:insteg-restriktioner}. Se \hyperref[sec:lankar-pts]{Bilaga~C}.}
 
+% tidigare: EIRP, eller e.i.r.p., jämför strålningen med en isotrop antenn.
 På 60\,m, 5,3515--5,3665\,MHz, är högsta effekt 15\,W
-e.i.r.p.\footnote{PTSFS 2025:1, 3 kap.\ 46~\S.} EIRP, eller e.i.r.p.,
-jämför strålningen med en isotrop antenn. En sådan antenn strålar lika
+EIRP.\footnote{PTSFS 2025:1, 3 kap.\ 46~\S. Se \hyperref[sec:lankar-pts]{Bilaga~C}.} EIRP jämför strålningen med
+en isotrop antenn. En sådan antenn strålar lika
 mycket åt alla håll, som ytan på en boll, och finns bara som
 räknemodell.
 
@@ -235,7 +234,7 @@ IARU Region 1 rekommenderar att ett S-steg är
 6\,dB.\footnote{IARU Region 1, Technical Recommendation R.1, Brighton
 1981. Vid konferensen i Torremolinos 1990 bekräftades $-93$\,dBm för
 band över 144\,MHz. Nivån mellan 30 och 144\,MHz nämndes inte uttryckligen.
-\href{https://www.iaru-r1.org/wp-content/uploads/2026/02/VHF_Handbook_V10_03_final.pdf}{IARU Region 1 VHF Handbook}.}
+\href{https://www.iaru-r1.org/wp-content/uploads/2026/02/VHF_Handbook_V10_03_final.pdf}{IARU Region 1 VHF Handbook}. Se \hyperref[sec:lankar-iaru]{Bilaga~C}.}
 Under 30\,MHz ska S9 vara $-73$\,dBm, alltså 50\,\textmu V över
 50\,$\Omega$. Över 30\,MHz ska S9 vara $-93$\,dBm, alltså
 5\,\textmu V. Skillnaden är 20\,dB. Tabell~\ref{tab:s-varden} följer
@@ -327,14 +326,13 @@ splattrar och förstör ibland för signalerna på grannfrekvenserna.
 \index{A1A}
 \index{nyckling}
 
-CW står för {\it continuous wave}. Telegrafi med CW är en bärvåg som
-nycklas av och på. I mottagaren blandas den med en lokal oscillator,
-BFO, så att nycklingen blir en hörbar ton. Sändningsklassen är
-A1A.\footnote{Beteckningen A1A betyder amplitudmodulering genom
-till- och frånslag av bärvågen, utan modulerande tonsignal, för
-mottagning på hörsel. ITU, {\it Radio Regulations}, appendix 1.}
-Telegrafi kan också sändas som AM med en ton, till exempel 700\,Hz.
-Det kallas A2A och är mindre vanligt.
+CW står för {\it continuous wave}. Telegrafi med CW är en bärvåg som nycklas av
+och på. I mottagaren blandas den med en lokal oscillator, BFO, så att nycklingen
+blir en hörbar ton. Sändningsklassen är A1A.\footnote{Beteckningen A1A betyder
+	amplitudmodulering genom till- och frånslag av bärvågen, utan modulerande
+	tonsignal, för mottagning på hörsel. ITU, {\it Radio Regulations}, appendix 1.
+	Se \hyperref[sec:lankar-itu]{Bilaga~C}.} Telegrafi kan också sändas som AM med
+en ton, till exempel 700\,Hz. Det kallas A2A och är mindre vanligt.
 
 Bandbredden beror främst på hur fort nyckeln slår till och från, och
 på sändarens frekvensstabilitet. En vanlig CW-signal är några tiotal
@@ -344,6 +342,78 @@ Fasbruset sätter en undre gräns, men det är oftast så lågt att det inte
 styr bandbredden. Det som betyder mest är hur mjukt bärvågen slås till
 och från. Mjuk nyckling ger smal signal. Skarp nyckling ger klick och
 bredare spektrum.
+
+Figur~\ref{fig:cw} visar CW i tiden och i frekvensled. Bärvågen nycklas
+av och på med mjuka flanker. I spektrum samlas energin nära bärvågen,
+med smala nycklingssidband på båda sidor.
+
+{\setlength{\intextsep}{6pt}%
+\begin{figure}[H]
+\centering
+\begin{tikzpicture}[
+  x=1cm,y=1cm,>=Stealth,
+  declare function={
+    ramp(\x,\a,\b) = (\x < \a ? 0 : (\x > \b ? 1 : 0.5*(1 - cos(180*(\x-\a)/(\b-\a)))));
+    puls(\x,\a,\b,\r) = ramp(\x,\a,\a+\r) * (1 - ramp(\x,\b-\r,\b));
+    cwenv(\x) = 0.68*(puls(\x,0.50,1.40,0.18) + puls(\x,2.10,4.10,0.18) + puls(\x,4.80,5.70,0.18));
+  }
+]
+  \node[etikett,font=\footnotesize\bfseries] at (3.05,1.88) {CW, tidsförlopp};
+  \draw[->,black!65,line width=0.5pt] (0,0) -- (6.25,0);
+  \draw[->,black!65,line width=0.5pt] (0,-0.98) -- (0,1.12);
+  \node[etikett,anchor=west] at (6.05,-0.26) {$t$};
+
+  % Baslinje mellan tecknen och nycklad bärvåg
+  \draw[rhbrav,line width=0.65pt] (0.12,0) -- (0.50,0);
+  \draw[rhbrav,line width=0.65pt]
+    plot[domain=0.50:1.40,samples=110,smooth]
+    (\x,{ cwenv(\x) * sin(360*(\x-0.50)/0.22) });
+  \draw[rhbrav,line width=0.65pt] (1.40,0) -- (2.10,0);
+  \draw[rhbrav,line width=0.65pt]
+    plot[domain=2.10:4.10,samples=240,smooth]
+    (\x,{ cwenv(\x) * sin(360*(\x-2.10)/0.22) });
+  \draw[rhbrav,line width=0.65pt] (4.10,0) -- (4.80,0);
+  \draw[rhbrav,line width=0.65pt]
+    plot[domain=4.80:5.70,samples=110,smooth]
+    (\x,{ cwenv(\x) * sin(360*(\x-4.80)/0.22) });
+  \draw[rhbrav,line width=0.65pt] (5.70,0) -- (6.05,0);
+
+  % Mjuk envelopp kring pulserna
+  \draw[rhbes,line width=0.7pt,dash pattern=on 2.2pt off 1.4pt]
+    plot[domain=0.45:5.75,samples=180] (\x,{ cwenv(\x) });
+  \draw[rhbes,line width=0.7pt,dash pattern=on 2.2pt off 1.4pt]
+    plot[domain=0.45:5.75,samples=180] (\x,{ -cwenv(\x) });
+  \node[etikett,text=rhbes,anchor=west] at (4.55,0.92) {Envelopp};
+
+  \begin{scope}[shift={(7.15,0)}]
+    \node[etikett,font=\footnotesize\bfseries] at (2.55,1.88) {CW, spektrum};
+    \draw[->,black!65,line width=0.5pt] (0,0) -- (5.35,0);
+    \draw[->,black!65,line width=0.5pt] (0,0) -- (0,1.68);
+    \node[etikett,anchor=west] at (5.12,-0.26) {$f$};
+
+    % Smalt nycklingsspektrum kring bärvågen
+    \fill[rhbgenom!20]
+      (1.65,0) -- plot[domain=1.65:3.45,samples=80,smooth]
+      (\x,{ 1.18*exp(-(((\x-2.55)/0.34)^2)) }) -- (3.45,0) -- cycle;
+    \draw[rhbgenom,line width=1.1pt]
+      plot[domain=1.65:3.45,samples=80,smooth]
+      (\x,{ 1.18*exp(-(((\x-2.55)/0.34)^2)) });
+
+    % Bärvåg
+    \draw[rhbrav,line width=2.1pt] (2.55,0) -- (2.55,1.28);
+    \node[etikett,anchor=north] at (2.55,-0.08) {Bärvåg};
+    \node[etikett,anchor=south] at (2.55,1.30) {$f_c$};
+    \node[etikett,text=rhbgenom,anchor=west] at (3.08,0.88) {Sidband};
+
+    \draw[<->,black!55,line width=0.5pt] (2.10,-0.52) -- (3.00,-0.52);
+    \node[etikett,anchor=north] at (2.55,-0.56) {$B$};
+  \end{scope}
+\end{tikzpicture}
+\caption{CW. Bärvågen nycklas av och på med mjuk envelopp. Spektrum blir
+smalt kring bärvågen \(f_c\), med nycklingssidband inom bandbredden \(B\).}
+\label{fig:cw}
+\end{figure}%
+}
 
 \subsubsection{Beräkna bandbredden för CW}
 \index{bandbredd!CW}
@@ -355,16 +425,20 @@ bredare spektrum.
 \index{klick}
 
 Bandbredden kan beräknas om vi känner brantheten på flankerna. Låt därför $t_r$ vara
-stigtiden från 10--90\,\% av signalens maxeffekt så kan man approximera bandbredden som
-
-Givet en signal med stigtid 5\,ms får vi alltså en modulationsbandrbredd runt 140--200\,Hz. Detta är också själva nyckeln till varför morsetelegrafering är så framgångsrikt vid störningar, den låga bandbredden fokuserar all radioenergi till ett litet spektrum och mottagarens filter kan därför vara smala och stänga ute andra störningar på omkringliggande frekvenser.
-
-Stigtiden $t_r$ är tiden från 10 till 90\,\% av full effekt. För ett
-enkelt filter är 3\,dB-bandbredden ungefär
+stigtiden från 10--90\,\% av signalens maxeffekt så kan man approximera bandbredden som:
 
 \begin{equation}
 	B \approx 0{,}35/t_r
 \end{equation}
+
+Givet en signal med stigtid 5\,ms får vi alltså en modulationsbandrbredd runt
+140--200\,Hz. Detta är också själva nyckeln till varför morsetelegrafering är så
+framgångsrikt vid störningar, den låga bandbredden fokuserar all radioenergi
+till ett litet spektrum och mottagarens filter kan därför vara smala och stänga
+ute andra störningar på omkringliggande frekvenser.
+
+Stigtiden $t_r$ är tiden från 10 till 90\,\% av full effekt. För ett
+enkelt filter är 3\,dB-bandbredden ungefär
 
 CW nycklas av och på, så samma form finns som sidband på båda sidor om
 bärvågen. Radiobandbredden blir därför ungefär
@@ -390,7 +464,7 @@ stänga ute signaler på närliggande frekvenser.
 \index{sidband}
 \index{AM!sidband}
 \index{bärvåg}
-\index{envelop}
+\index{envelopp}
 \index{sidband!AM}
 
 Amplitudmodulering finns i flera varianter. Vanlig AM är en bärvåg vars
@@ -437,7 +511,7 @@ vardera sidan.
     \node[etikett,anchor=north] at (2.55,-0.56) {$2f_m$};
   \end{scope}
 \end{tikzpicture}
-\caption{AM. Envelopen följer ljudet. Spektrum visar bärvågen, LSB och
+\caption{AM. Enveloppen följer ljudet. Spektrum visar bärvågen, LSB och
 USB. Bandbredden är \(2f_m\).}
 \label{fig:am}
 \end{figure}%
@@ -537,9 +611,6 @@ Där $f_m$ är högsta modulationsfrekvensen. Med ljud upp till 3000\,Hz
 blir det 3\,kHz. Med det vanliga talfiltret 300--3000\,Hz blir det
 2,7\,kHz.
 
-\ifdim\dimexpr\pagegoal-\pagetotal\relax<10cm
-  \newpage
-\fi
 \subsection{Frekvensmodulering, FM}
 \index{frekvensmodulation}
 \index{FM}
@@ -635,14 +706,14 @@ ljud upp till 3\,kHz, alltså högst 3\,kHz
 deviation.\footnote{IARU Region 1, Technical Recommendation FM.1,
 Bryssel 1969 och Scheveningen 1972. För repeatrar gäller samma
 deviation, 12K0F3E, enligt FM.2.
-\href{https://www.iaru-r1.org/wp-content/uploads/2026/02/VHF_Handbook_V10_03_final.pdf}{IARU Region 1 VHF Handbook}.}
+\href{https://www.iaru-r1.org/wp-content/uploads/2026/02/VHF_Handbook_V10_03_final.pdf}{IARU Region 1 VHF Handbook}. Se \hyperref[sec:lankar-iaru]{Bilaga~C}.}
 Äldre kommunikationsradio med 25\,kHz kanal använde ofta 5\,kHz
 deviation och 3\,kHz ljud. Rundradions FM har omkring 75\,kHz
 deviation och 15\,kHz ljud. Det är bred FM.
 
 På 2\,m anger IARU Region 1 numera 12,5\,kHz kanalavstånd och högst
 12\,kHz bandbredd i FM-delen.\footnote{IARU Region 1 bandplan för
-144--146\,MHz, VHF Handbook version 10.03, februari 2026.}
+144--146\,MHz, VHF Handbook version 10.03, februari 2026. Se \hyperref[sec:lankar-iaru]{Bilaga~C}.}
 Bandbredden kan skattas med Carsons regel:
 
 \begin{equation}
@@ -658,7 +729,7 @@ John R.\ Carson tog 1915 patent på enkelt sidband och formulerade
 senare bandbreddsregeln för
 FM.\footnote{J.\ R.\ Carson, amerikanskt patent 1\,449\,382, ansökt
 den 1 december 1915, beviljat den 27 mars 1923.
-\href{https://patents.google.com/patent/US1449382A}{Patentet}.}
+\href{https://patents.google.com/patent/US1449382A}{Patentet}. Se \hyperref[sec:lankar-patent]{Bilaga~C}.}
 
 \begin{table}[H]
   \centering
@@ -725,7 +796,7 @@ P = 1{,}380649\cdot 10^{-23} \cdot 300 \cdot 1 = 4{,}142\cdot 10^{-21}\ \mathrm{
 Omräknat till dBm blir det $-173{,}8$\,dBm/Hz, som brukar avrundas
 till $-174$\,dBm/Hz.\footnote{Boltzmanns konstant är exakt
 $1{,}380649\cdot 10^{-23}$\,J/K sedan SI-systemet ändrades 2019.
-\href{https://physics.nist.gov/cuu/Constants/Value/k.html}{NIST om Boltzmanns konstant}.}
+\href{https://physics.nist.gov/cuu/Constants/Value/k.html}{NIST om Boltzmanns konstant}. Se \hyperref[sec:lankar-nist]{Bilaga~C}.}
 En mottagare med 25\,kHz bandbredd ser 25\,000 gånger mer brus.
 I decibel är det $-174 + 44 = -130$\,dBm.
 
@@ -802,7 +873,7 @@ Rekommendationen är ingen föreskrift.\footnote{SSA repeaternorm,
 CTCSS-toner per distrikt, revision 17 i normen från 2014.
 \href{https://www.ssa.se/wp-content/uploads/2015/01/Repeaternorm-V-2.1-med-toner1.pdf}{Repeaternormen (pdf)}.
 SSA har senare gett ut normen i version 2.5. Toner för en enskild
-repeater kan avvika.}
+repeater kan avvika. Se \hyperref[sec:lankar-ssa]{Bilaga~C}.}
 
 Primärtonens sista siffra är densamma som distriktssiffran, utom i
 distrikt 6. Där finns ingen sådan ton, och primärtonen är 114,8\,Hz.
@@ -875,7 +946,7 @@ sin egen lokator. Telefonappar kan räkna fram bäring och avstånd
 mellan två rutor och, med GPS, visa vilken ruta man befinner sig
 i.\footnote{Systemet antogs av IARU:s VHF-arbetsgrupp i Maidenhead
 1980. IARU rekommenderar stora bokstäver, till exempel JO89VK.
-\href{https://en.wikipedia.org/wiki/Maidenhead_Locator_System}{Maidenhead Locator System}.}
+\href{https://en.wikipedia.org/wiki/Maidenhead_Locator_System}{Maidenhead Locator System}. Se \hyperref[sec:lankar-lokator]{Bilaga~C}.}
 
 Det första paret delar in jorden i $18 \times 18$ fält, 20 grader i
 longitud och 10 grader i latitud. Varje fält delas i $10 \times 10$
@@ -1214,7 +1285,7 @@ $P$ är i dBm, antennvinsterna i dBi och förlusterna samt $PL$ i dB.
 Marginalen är $P_{\mathrm{mott}}$ minus den minsta effekt mottagaren
 behöver. För smalbandig FM med 25\,kHz bandbredd, 3\,dB brusfaktor och
 12\,dB signal till brus ligger den gränsen runt $-115$\,dBm, som i
-avsnitt~\ref{sec:brusgolv}. Använder man dBd och e.r.p.\ ska dipolens 2,15\,dBi inte
+avsnitt~\ref{sec:brusgolv}. Använder man dBd och ERP ska dipolens 2,15\,dBi inte
 läggas till en gång till.
 
 Kabeldämpningen tas ur tillverkarens uppgift i dB per 100\,m:
@@ -1359,13 +1430,11 @@ Våglängden i meter, när frekvensen är i MHz, är
 	\lambda = \frac{300}{f}
 \end{equation}
 
-En halvvåg i fri rymd är $150/f$ meter. En tråddipol i praktiken blir
-kortare på grund av ändeffekten, cirka $142/f$ till $143/f$. En
-kvartsvågsvertikal är cirka $71/f$. Rör och grova element på VHF har
-mindre ändeffekt än tunn tråd och blir därför något längre än
-tråddipolen.
-% tidigare: som passar en viss väg står i kapitlet om vågutbredning.
-Mer om antennerna finns i avsnitt~\ref{sec:antenner}. Vilken antenn
-som passar en viss väg står i avsnitt~\ref{sec:antenn-utbredning}.
+En halvvåg i fri rymd är $150/f$ meter. En tråddipol i praktiken blir kortare på
+grund av ändeffekten, cirka $142/f$ till $143/f$. En kvartsvågsvertikal är cirka
+$71/f$. Rör och grova element på VHF har mindre ändeffekt än tunn tråd och blir
+därför något längre än tråddipolen. Mer om antennerna finns i
+avsnitt~\ref{sec:antenner}. Vilken antenn som passar en viss typ av utbredning
+står i avsnitt~\ref{sec:antenn-utbredning}.
 
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%

@@ -3,9 +3,7 @@
 
 
 \appendix
-
-\renewcommand{\thesection}{\arabic{section}} 
-%\renewcommand{\thesubsection}{\Roman{subsection}}
+\renewcommand{\thesection}{\thechapter.\arabic{section}}
 
 \chapter{Prepping och radio}
 \label{sec:prepping}
@@ -64,7 +62,7 @@ alternativ för mycket korta avstånd, se avsnitt~\ref{446-MHz}.
 Kanalerna är undantagna från tillståndsplikt, men utrustningen ska vara avsedd
 för just den användningen.\footnote{PTSFS 2025:1, 3 kap.\ 109~\S\ för 155\,MHz,
 127~\S\ för 444\,MHz och 128~\S\ för PMR446.
-\href{https://pts.se/contentassets/b05c8a7d01a64783aafc6a19e1b78590/ptsfs-2025-1-foreskrifter-om-undantag-fran-tillstandsplikt-for-anvandning-av-vissa-radiosandare.pdf}{Föreskriften (pdf)} och \href{https://pts.se/regelbibliotek/foreskrifter-ptsfs-20251-om-undantag-fran-tillstandsplikt-for-anvandning-av-vissa-radiosandare/}{översikt hos PTS}.} En amatörradio som går att programmera om till 155 eller 444\,MHz är inte därmed godkänd för de banden. % tidigare: Villkoren står också i kapitlet om reglemente, avsnitt~\ref{sec:undantag}.
+\href{https://pts.se/contentassets/b05c8a7d01a64783aafc6a19e1b78590/ptsfs-2025-1-foreskrifter-om-undantag-fran-tillstandsplikt-for-anvandning-av-vissa-radiosandare.pdf}{Föreskriften (pdf)} och \href{https://pts.se/regelbibliotek/foreskrifter-ptsfs-20251-om-undantag-fran-tillstandsplikt-for-anvandning-av-vissa-radiosandare/}{översikt hos PTS}. Se \hyperref[sec:lankar-pts]{Bilaga~C}.} En amatörradio som går att programmera om till 155 eller 444\,MHz är inte därmed godkänd för de banden. % tidigare: Villkoren står också i kapitlet om reglemente, avsnitt~\ref{sec:undantag}.
 Villkoren står också i kapitel~\ref{sec:reglemente}, avsnitt~\ref{sec:undantag}.
 
 För den som har amatörradiocertifikat är 2-metersbandet och 70-centimetersbandet
@@ -160,7 +158,7 @@ Klockor som tar emot den tyska tidssignalen DCF77 är också ett bra val. Sända
 står i Mainflingen och sänder på 77,5\,kHz.\footnote{Anropssignalen DCF77: D för
 	Deutschland, C för långvågssändare, F för närheten till Frankfurt och 77 för
 	frekvensen 77,5\,kHz. PTB anger att signalen normalt räcker omkring 2\,000\,km.
-	\href{https://www.ptb.de/cms/ptb/fachabteilungen/abt4/fb-44/ag-442/verbreitung-der-gesetzlichen-zeit/dcf77/reichweite/}{PTB om räckvidden}.} Mottagningen fungerar i stora delar av Sverige. Norr om ungefär Luleå blir den osäker, och även längre söderut kan elektronik i närheten störa.
+	\href{https://www.ptb.de/cms/ptb/fachabteilungen/abt4/fb-44/ag-442/verbreitung-der-gesetzlichen-zeit/dcf77/reichweite/}{PTB om räckvidden}. Se \hyperref[sec:lankar-ptb]{Bilaga~C}.} Mottagningen fungerar i stora delar av Sverige. Norr om ungefär Luleå blir den osäker, och även längre söderut kan elektronik i närheten störa.
 
 Den som kan lyssna på utländska rundradiostationer på mellanvåg eller kortvåg
 hör dem ofta identifiera sig varje hel timme. Det finns inte så många
@@ -635,3 +633,723 @@ Loggen slår upp anropssignaler i SM-Callbook från SSA och på QRZ.com.
 Den har också Remsan inbyggd och kan ansluta till ett DX-kluster
 (Webspider). Om QTH eller lokator är ifyllt försöker den beräkna
 avståndet till motstationen.
+
+\chapter{Sammanställning av länkar och referenser}
+\label{sec:lankar}
+\index{länkar}
+\index{referenser}
+\index{källor}
+
+Här är de externa länkar och referenser som boken använder, samlade så att
+de går att hitta när man behöver mer än det som står i kapitlen. Varje post
+säger vad källan är och vad man hittar där. Länkarna leder till myndigheter,
+organisationer, lagar, föreskrifter och tekniska skrifter. Samma källa kan
+förekomma både i brödtext och i fotnoter. Fotnoterna länkar hit, så att
+man i PDF:en kan hoppa från hänvisningen till rätt avsnitt i bilagan.
+
+Sammanställningen är ordnad i svenska källor först, därefter utländska och
+internationella. Under varje del kommer myndigheter, lagar och föreskrifter
+samt organisationer. Sist står tekniska skrifter, uppslagsverk och de
+webbappar som hör till boken.
+
+Villkor och siffror ändras. När en uppgift i boken och en aktuell föreskrift
+skiljer sig åt gäller den gällande föreskriften.
+
+\vfill \minitoc
+\clearpage
+
+\section{Svenska myndigheter}
+\index{myndighet!svensk}
+\index{PTS}
+\index{Post- och telestyrelsen}
+
+\subsection{Post- och telestyrelsen}
+\label{sec:lankar-pts}
+\index{PTS!webbplats}
+\index{undantag från tillståndsplikt}
+\index{amatörradio!tillstånd}
+\index{PTSFS 2025:1}
+
+PTS är den myndighet som i Sverige beslutar om tillstånd för radiosändare
+och om undantag från tillståndsplikten. Här söker man också tillstånd för
+högre amatörradioeffekt och för marin radio.
+
+\begin{itemize}
+\item \href{https://pts.se}{PTS webbplats} är myndighetens startsida. Där
+      finns gällande föreskrifter, tillstånd och information om radio.
+\item \href{https://pts.se/contentassets/b05c8a7d01a64783aafc6a19e1b78590/ptsfs-2025-1-foreskrifter-om-undantag-fran-tillstandsplikt-for-anvandning-av-vissa-radiosandare.pdf}{PTSFS 2025:1 (pdf)}
+      är undantagsföreskriften för vissa radiosändare. Den gäller från
+      17 mars 2025 och tar bland annat upp amatörradio, privatradio,
+      PMR446 och andra tillståndsfria användningar. 3 kap.\ 27~\S\
+      kräver att anropssignalen sänds. Föreskriften innehåller ingen
+      bokstaveringstabell. Se kapitel~\ref{sec:reglemente} och
+      avsnitt~\ref{sec:bokstavering-sv}.
+      % tidigare: är undantagsföreskriften för vissa radiosändare. Den gäller från
+      % tidigare: 17 mars 2025 och tar bland annat upp amatörradio, privatradio,
+      % tidigare: PMR446 och andra tillståndsfria användningar. Se
+      % tidigare: kapitel~\ref{sec:reglemente}.
+\item \href{https://pts.se/regelbibliotek/foreskrifter-ptsfs-20251-om-undantag-fran-tillstandsplikt-for-anvandning-av-vissa-radiosandare/}{Översikt över PTSFS 2025:1}
+      är PTS egen sida om samma föreskrift, med beslut och sammanhang.
+\item \href{https://pts.se/radio/amatorradio/}{PTS om amatörradio med högre effekt}
+      beskriver när högre effekt än undantaget kräver särskilt tillstånd.
+\item \href{https://radiotillstand.pts.se/amateur/create}{PTS e-tjänst för amatörradio}
+      är ansökan om sådant högeffektstillstånd.
+\item \href{https://pts.se/tillstand-och-anmalan/radio/batradio-vhf/}{Båtradio VHF}
+      tar upp tillstånd och kompetensbevis för marin VHF, SRC.
+\item \href{https://pts.se/tillstand-och-anmalan/radio/maritim-radio/}{Maritim radio}
+      tar upp tillstånd för marin radio på MF och HF, LRC.
+\item \href{https://pts.se/radio/auktioner/genomforda-auktioner/}{Genomförda auktioner}
+      visar hur mobiltelefonibanden har tilldelats.
+\item \href{https://pts.se/radio/radiotillstand/beslut-om-tillstand-att-anvanda-radiosandare-i-delar-av-700-mhz-bandet/}{Beslut om 700\,MHz-bandet}
+      gäller tillstånd den 12 oktober 2026, bland annat för MCF och SWEN.
+\item \href{https://pts.se/tillstand-och-anmalan/radio/lokala-tillstand-37-ghz--och-26-ghz-banden/}{Lokala tillstånd i 3,7 och 26\,GHz}
+      beskriver lokala tillstånd, bland annat i de övre delarna av
+      3,5\,GHz-bandet.
+\item \href{https://pts.se/internet-och-telefoni/teknikskifte/}{Teknikskiftet i mobilnäten}
+      tar upp avvecklingen av 3G och 2G och övergången till 4G och 5G.
+\item \href{https://pts.se/globalassets/startpage/dokument/legala-dokument/foreskrifter/radio/beslutade_ptsfs-2018-3-undantagsforeskrifter.pdf}{PTSFS 2018:3 (pdf)}
+      är den tidigare undantagsföreskriften. Frekvenskapitlet hänvisar
+      till den för vissa jaktkanaler på 155\,MHz som inte får användas
+      på svenskt vatten. Gällande regler står i PTSFS 2025:1.
+\item \href{https://web.archive.org/web/20231106154040id_/https://www.pts.se/globalassets/startpage/dokument/legala-dokument/beslut/2023/radio/900-2100-2600/beslut-om-tillstand-att-anvanda-radiosandare.pdf}{PTS beslut 27 september 2023 (pdf)}
+      anger blockkanter för 900\,MHz, 2,1\,GHz och 2,6\,GHz. Länken går
+      till en sparad kopia i Internet Archive.
+\end{itemize}
+
+\subsection{Myndigheten för civilt försvar}
+\label{sec:lankar-mcf}
+\index{Myndigheten för civilt försvar}
+\index{MCF}
+\index{SWEN}
+\index{Rakel}
+\index{MCF0098}
+\index{bokstaveringsalfabet}
+
+Myndigheten för civilt försvar, MCF, ansvarar bland annat för
+myndigheternas radiokommunikation. MSB bytte namn till MCF den
+1 januari 2026. Rakel ska på sikt ersättas av SWEN.
+
+\begin{itemize}
+\item \href{https://www.mcf.se/sv/amnesomraden/samhallsviktiga-kommunikationstjanster/swen--the-swedish-emergency-network/utvecklingen-av-swen/}{Utvecklingen av SWEN}
+      beskriver det nya nätet, tidplanen och MCF:s roll.
+\item \href{https://www.mcf.se/sv/aktuellt/nyheter/2026/september/systemintegration-for-swen-har-paborjats-enligt-plan/}{Nyhet 16 september 2026}
+      meddelar att systemintegrationen för SWEN hade påbörjats.
+\item \href{https://rib.msb.se/filer/pdf/31280.pdf}{Samband, handbok för civilt försvar (pdf)}
+      är MCF0098 från mars 2026. Tabell 19 trycker det svenska
+      bokstaveringsalfabetet med Olof och Caesar. Förordet säger att
+      handboken inte är ett kravställande dokument. Se
+      avsnitt~\ref{sec:bokstavering-sv}.
+      % tidigare: är MCF0098 från mars 2026. Tabell 19 trycker det svenska
+      % tidigare: bokstaveringsalfabetet. Förordet säger att handboken inte är
+      % tidigare: ett kravställande dokument. Se avsnittet om svensk bokstavering
+      % tidigare: i kapitel~\ref{sec:trafik}.
+\item \href{https://www.mcf.se/sv/amnesomraden/beredskap-for-kris-och-krig/ledning-och-samverkan/samband-teknik-och-digitala-verktyg/samband/}{MCF om samband}
+      presenterar handboken och ramverket den ingår i.
+\end{itemize}
+
+\subsection{Transportstyrelsen}
+\label{sec:lankar-transportstyrelsen}
+\index{Transportstyrelsen}
+\index{igenkänningssignal}
+\index{TSFS 2019:36}
+\index{TSFS 2013:46}
+\index{bokstaveringsalfabet}
+
+Transportstyrelsen handlägger bland annat certifikat för luftfartsradio
+och frågor om fartygs igenkänningssignaler. Myndigheten ger också ut
+föreskrifter om luftfartens radiotelefoni.
+
+\begin{itemize}
+\item \href{https://www.transportstyrelsen.se/sv/sjofart/fartyg/rederi-och-fartygsarbete/igenkanningssignal-och-imo-nummer/}{Igenkänningssignal och IMO-nummer}
+      visar hur skepp och båtar identifieras, till exempel SFB-1234.
+      Se avsnittet om svenska signaler i kapitel~\ref{sec:trafik}.
+\item \href{https://www.transportstyrelsen.se/TSFS/TSFS\%202019_36k.pdf}{TSFS 2019:36 (pdf)}
+      är föreskrifterna om radiotelefoni och fraseologi för luftfart,
+      med ändringar till och med TSFS 2025:34. 2 kap.\ 14~\S\ trycker
+      den svenska bokstaveringstabellen för luftfarten, med Olle för O.
+      Se avsnitt~\ref{sec:bokstavering-sv}.
+      % tidigare: Se avsnittet om svensk bokstavering i kapitel~\ref{sec:trafik}.
+\item \href{https://www.transportstyrelsen.se/sv/om-oss/dina-rattigheter-lagar-och-regler/forfattningssamling/ts-foreskrifter-i-nummerordning/2013/details?RuleNumber=2019\%3A36&RulePrefix=TSFS}{TSFS 2019:36 hos Transportstyrelsen}
+      är myndighetens sida om samma föreskrift, med ikraftträdande
+      och ändringar.
+\item \href{https://www.transportstyrelsen.se/TSFS/TSFS\%202013_46.pdf}{TSFS 2013:46 (pdf)}
+      är den tidigare föreskriften om fraseologi och radiotelefoni.
+      2 kap.\ 20~\S\ tryckte samma svenska luftfartstabell med Olle
+      för O. Föreskriften upphävdes den 1 juni 2019 genom
+      TSFS 2019:36. Se avsnitt~\ref{sec:bokstavering-sv}.
+\item \href{https://www.transportstyrelsen.se/sv/om-oss/dina-rattigheter-lagar-och-regler/forfattningssamling/ts-foreskrifter-i-nummerordning/2013/details?RuleNumber=2013\%3A46&ruleprefix=TSFS}{TSFS 2013:46 hos Transportstyrelsen}
+      är myndighetens sida om den upphävda föreskriften.
+\end{itemize}
+
+\subsection{Försvarsmakten}
+\label{sec:lankar-forsvarsmakten}
+\index{Försvarsmakten}
+\index{H SB TFN}
+\index{bokstaveringsalfabet}
+
+Försvarsmakten ger ut handböcker för samband. Vid talad signalering
+på svenska använder myndigheten det svenska bokstaveringsalfabetet.
+
+\begin{itemize}
+\item \href{https://www.forsvarsmakten.se/globalassets/02-om-forsvarsmakten/myndighetsinformation/dokument/handbocker/h-sb-tfn-2021.pdf}{H SB TFN 2021 (pdf)}
+      är \textit{Handbok Samband telefonering}, version 2.0, gällande
+      från 1 november 2021. Avsnitt 1.7 och bilaga 2 trycker alfabetet
+      med Olof, Cesar och Qvintus. Se avsnitt~\ref{sec:bokstavering-sv}.
+      % tidigare: med Olof, Cesar och Qvintus. Se avsnittet om svensk bokstavering
+      % tidigare: i kapitel~\ref{sec:trafik}.
+\end{itemize}
+
+\subsection{Sjöfartsverket}
+\label{sec:lankar-sjofartsverket}
+\index{Sjöfartsverket}
+\index{kustradio}
+
+Sjöfartsverket ansvarar för svensk kustradio och för information om
+sjöfartens radiotrafik.
+
+\begin{itemize}
+\item \href{https://www.sjofartsverket.se/sv/tjanster/transporter-och-farleder2/bygg-och-teknik/svensk-kustradio/}{Svensk kustradio}
+      beskriver kustradion och hur den används.
+\end{itemize}
+
+\subsection{LFV}
+\label{sec:lankar-lfv}
+\index{LFV}
+\index{IAIP}
+\index{flygradio}
+
+LFV publicerar Sveriges luftfartsinformation. Där står flygets
+frekvenser och kanaluppdelning.
+
+\begin{itemize}
+\item \href{https://aro.lfv.se/Editorial/View/IAIP/}{IAIP}
+      är den integrerade luftfartsinformationen, bland annat AIP.
+      Vid bokens kontroll gällde AIRAC AIP AMDT 7/2026 från
+      26 november 2026. Se avsnittet om flyg-VHF i
+      kapitel~\ref{sec:frekvenser}.
+\end{itemize}
+
+\subsection{Institutet för rymdfysik}
+\index{Institutet för rymdfysik}
+\index{IRF}
+\index{magnetometer}
+
+IRF är ett statligt forskningsinstitut med huvudkontor i Kiruna.
+Rymdväderappen hämtar magnetometerdata därifrån.
+
+\begin{itemize}
+\item \href{https://www.irf.se}{IRF:s webbplats} presenterar institutet
+      och dess observatorier, bland annat magnetometrar i Kiruna.
+      Se kapitel~\ref{vågutbredning} och bilagan om webbappar.
+\end{itemize}
+
+\subsection{Institutet för språk och folkminnen}
+\label{sec:lankar-isof}
+\index{Isof}
+\index{Språkrådet}
+\index{Institutet för språk och folkminnen}
+\index{bokstaveringsalfabet}
+
+Institutet för språk och folkminnen, Isof, är den myndighet där
+Språkrådet ingår. Frågelådan svarar på frågor om svenska språket.
+
+\begin{itemize}
+\item \href{https://frageladan.isof.se/faqs/21429}{Isof om bokstavering}
+      beskriver det traditionella svenska bokstaveringsalfabetet,
+      med Olof, Cesar och Qvintus. Se avsnitt~\ref{sec:bokstavering-sv}.
+      % tidigare: med Olof, Cesar och Qvintus. Se avsnittet om svensk bokstavering
+      % tidigare: i kapitel~\ref{sec:trafik}.
+\end{itemize}
+
+\section{Svenska lagar och föreskrifter}
+\index{lag}
+\index{förordning}
+\index{föreskrift}
+\index{Svensk författningssamling}
+
+Lagar och förordningar finns hos Riksdagen. PTS föreskrifter står under
+PTS ovan. Här är de författningar som boken hänvisar till.
+
+\subsection{Lagar och förordningar}
+\label{sec:lankar-lagar}
+\index{elektronisk kommunikation}
+\index{radioutrustningslagen}
+\index{RED}
+
+\begin{itemize}
+\item \href{https://www.riksdagen.se/sv/dokument-och-lagar/dokument/svensk-forfattningssamling/lag-2022482-om-elektronisk-kommunikation_sfs-2022-482/}{Lagen (2022:482) om elektronisk kommunikation}
+      är grunden för tillståndsplikt för radiosändare. 3 kap.\ 4~\S\
+      säger att användning normalt kräver tillstånd.
+\item \href{https://www.riksdagen.se/sv/dokument-och-lagar/dokument/svensk-forfattningssamling/forordning-2022511-om-elektronisk-kommunikation_sfs-2022-511/}{Förordningen (2022:511) om elektronisk kommunikation}
+      kompletterar lagen. 3 kap.\ 26~\S\ ger PTS rätt att meddela
+      undantag från tillståndsplikten.
+\item \href{https://www.riksdagen.se/sv/dokument-och-lagar/dokument/svensk-forfattningssamling/radioutrustningslag-2016392_sfs-2016-392/}{Radioutrustningslag (2016:392)}
+      gäller utrustning som släpps ut på marknaden och genomför EU:s
+      radioutrustningsdirektiv. Radioamatörers egen utrustning har ett
+      särskilt undantag när den inte tillhandahålls på marknaden.
+\item \href{https://www.riksdagen.se/sv/dokument-och-lagar/dokument/svensk-forfattningssamling/forordning-1975929-med-vissa-bestammelser-om_sfs-1975-929/}{Förordning (1975:929)}
+      innehåller bestämmelser om bland annat igenkänningssignaler för
+      fartyg.
+\end{itemize}
+
+\subsection{EU-direktiv}
+\label{sec:lankar-eu}
+\index{radioutrustningsdirektivet}
+\index{EUR-Lex}
+
+\begin{itemize}
+\item \href{https://eur-lex.europa.eu/legal-content/SV/TXT/?uri=CELEX:32014L0053}{Direktiv 2014/53/EU}
+      är radioutrustningsdirektivet, RED, som den svenska
+      radioutrustningslagen genomför.
+\end{itemize}
+
+\section{Svenska organisationer}
+\index{organisation!svensk}
+
+\subsection{Sveriges Sändareamatörer}
+\label{sec:lankar-ssa}
+\index{SSA}
+\index{Sveriges Sändareamatörer}
+\index{SM-Callbook}
+\index{bandplan!SSA}
+
+SSA är den största svenska amatörradioorganisationen. PTS har delegerat
+prov, certifikat och anropssignaler till SSA.
+
+\begin{itemize}
+\item \href{https://www.ssa.se}{SSA:s webbplats} är föreningens startsida.
+      Där finns också utbildningsböcker och KonCEPT. Samma webbplats
+      nås också via \href{https://ssa.se}{ssa.se}.
+\item \href{https://www.ssa.se/amatorradio/amatorradiocertifikat/}{Amatörradiocertifikat}
+      beskriver SSA:s uppdrag att anordna prov och utfärda certifikat.
+\item \href{https://www.ssa.se/sverige-vi-har-ett-instegscertifikat/}{Instegscertifikatet}
+      sammanfattar instegets villkor, bland annat att certifikatet är
+      nationellt och står utanför T/R 61-01.
+\item \href{https://github.com/SverigesSandareamatorer/SSA-Akademin}{KonCEPT hos SSA Akademin}
+      är läromedlet för det fulla amatörradiocertifikatet.
+\item \href{https://www.ssa.se/wp-content/uploads/2026/04/Bilaga-C.pdf}{Bilaga C (pdf)}
+      är PTS anvisningar om tilldelning av anropssignaler, 31 mars 2026.
+\item \href{https://www.ssa.se/nya-regler-for-anropssignaler/}{Nya regler för anropssignaler}
+      är SSA:s sammanfattning av samma anvisningar.
+\item \href{https://www.ssa.se/ssa/extrasignaler/}{Extra anropssignaler}
+      beskriver hur extra signaler söks och vad de kostar.
+\item \href{https://www.ssa.se/ssa/smcb/}{SM-Callbook}
+      är sökningen bland svenska anropssignaler.
+\item \href{https://www.ssa.se/ssa/adressandra/fritidsadress/}{Registrering av fritidsadress}
+      används när en fritidsadress ska synas i SM-Callbook.
+\item \href{https://www.ssa.se/ssa/dokument/bandplaner/}{HF-bandplaner}
+      är SSA:s bandplaner för kortvåg.
+\item \href{https://www.ssa.se/ssa/dokument/bandplaner-vhf-shf/}{Bandplaner VHF--SHF}
+      är SSA:s bandplaner från VHF och uppåt.
+\item \href{https://www.ssa.se/vushf/repeatrar-fyrar/}{Repeatrar och fyrar}
+      är SSA VUSHF:s listor och karta. Listorna ändras.
+\item \href{https://www.ssa.se/wp-content/uploads/2015/01/Repeaternorm-V-2.1-med-toner1.pdf}{Repeaternormen (pdf)}
+      är SSA:s rekommendation om bland annat CTCSS-toner per distrikt.
+      Den       länkade utgåvan är version 2.1. SSA har senare gett ut
+      version 2.5. Normen är en rekommendation från SSA.
+\end{itemize}
+
+\subsection{Stockholm Radio}
+\label{sec:lankar-stockholmradio}
+\index{Stockholm Radio}
+\index{STORADIO}
+\index{marinradio}
+
+Stockholm Radio sköter svensk kustradiotrafik och publicerar
+frekvenstabeller för sjöfarten. STORADIO är samma stations
+kortvågstjänst för flyg.
+
+\begin{itemize}
+\item \href{https://stockholmradio.se/frekvenstabeller/}{Frekvenstabeller}
+      listar marina VHF-kanaler och annan trafik i svenska farvatten.
+\item \href{https://stockholmradio.se/gransvag-mf/}{Gränsvåg MF}
+      tar upp Stockholm Radios passning på gränsvåg.
+\item \href{https://storadio.aero/propagation/}{STORADIO, frekvenser och prognoser}
+      ger HF-frekvenser och utbredningsprognoser för flygradio.
+\end{itemize}
+
+\subsection{Båtliv och SRC}
+\label{sec:lankar-src}
+\index{SRC}
+\index{Nämnden för båtlivsutbildning}
+\index{NFB}
+\index{bokstaveringsalfabet}
+
+För marin VHF krävs kompetensbeviset SRC. Provet anordnas av Nämnden
+för båtlivsutbildning.
+
+\begin{itemize}
+\item \href{https://batlivsutbildning.se/product/src-intyg/}{SRC-intyg}
+      beskriver kurs och examinering för kompetensbeviset.
+\item \href{https://batlivsutbildning.se/wp-content/uploads/2025/04/Kunskapsfordringar-gallande-SRC-intyg-redigerad-2025-02-07-1.pdf}{Kunskapsfordringar för SRC (pdf)}
+      gäller från 7 februari 2025. Punkt D1.5 tar upp det
+      internationella bokstaveringsalfabetet. Se
+      avsnitt~\ref{sec:bokstavering-sv}.
+      % tidigare: internationella bokstaveringsalfabetet.
+\end{itemize}
+
+\subsection{Scouterna}
+\label{sec:lankar-scouterna}
+\index{Scouterna}
+\index{JOTA}
+\index{Jamboree on the Air}
+
+Scouterna publicerar de nordiska frekvenser som används under
+Jamboree on the Air.
+
+\begin{itemize}
+\item \href{https://www.scouterna.se/scout-ledare-kar/internationellt/lager/jota-joti/}{JOTA-JOTI hos Scouterna}
+      tar upp scouternas radioaktivitet och de nordiska frekvenserna.
+\end{itemize}
+
+\section{Utländska myndigheter}
+\index{myndighet!utländsk}
+
+\subsection{NOAA och rymdväder}
+\index{NOAA}
+\index{SWPC}
+\index{rymdväder}
+
+NOAA:s Space Weather Prediction Center publicerar de planetära
+rymdvädertal som boken använder, till exempel SFI, Kp och
+solfläckstal.
+
+\begin{itemize}
+\item \href{https://www.swpc.noaa.gov}{NOAA SWPC} är den amerikanska
+      rymdvädertjänsten. Aktuella värden och prognoser finns där.
+      Se kapitel~\ref{vågutbredning}.
+\end{itemize}
+
+\subsection{PTB och tidssignalen DCF77}
+\label{sec:lankar-ptb}
+\index{PTB}
+\index{DCF77}
+
+PTB är Tysklands nationella metrologiinstitut och driver
+tidssignalen DCF77 på 77,5\,kHz från Mainflingen.
+
+\begin{itemize}
+\item \href{https://www.ptb.de/cms/ptb/fachabteilungen/abt4/fb-44/ag-442/verbreitung-der-gesetzlichen-zeit/dcf77/reichweite/}{PTB om DCF77:s räckvidd}
+      anger att signalen normalt räcker omkring 2\,000\,km. Se
+      bilagan om prepping, avsnittet om tid.
+\end{itemize}
+
+\subsection{NIST}
+\label{sec:lankar-nist}
+\index{NIST}
+\index{Boltzmanns konstant}
+
+NIST publicerar värden för fysikaliska konstanter.
+
+\begin{itemize}
+\item \href{https://physics.nist.gov/cuu/Constants/Value/k.html}{NIST om Boltzmanns konstant}
+      anger konstanten \(k\), som används när brusgolvet räknas.
+      Se avsnittet om termiskt brus i kapitel~\ref{sec:teknik}.
+\end{itemize}
+
+\subsection{FAA och NAV CANADA}
+\label{sec:lankar-faa}
+\index{FAA}
+\index{NAV CANADA}
+\index{VOLMET}
+
+De här källorna används i bokens avsnitt om flygets kortvåg.
+
+\begin{itemize}
+\item \href{https://www.faa.gov/air_traffic/publications/media/AIP_Basic_w_Amd_1_dtd_7-9-26.pdf}{FAA AIP (pdf)}
+      är USA:s luftfartspublikation. Den anger bland annat att USA
+      inte sänder HF-VOLMET.
+\item \href{https://www.navcanada.ca/en/flight-planning/service-notices/2025-06-12-gander.aspx}{NAV CANADA, 12 juni 2025}
+      meddelar att Gander VOLMET lades ned det datumet.
+\end{itemize}
+
+\section{Internationella organ}
+\index{internationellt organ}
+
+\subsection{ITU}
+\label{sec:lankar-itu}
+\index{ITU}
+\index{Radioreglementet}
+\index{Radio Regulations}
+\index{bokstaveringsalfabet}
+
+ITU, Internationella teleunionen, ger ut radioreglementet och
+rekommendationer för radio. Sverige tillhör ITU-region 1.
+
+\begin{itemize}
+\item \href{https://www.itu.int/pub/R-REG-RR}{Radioreglementet}
+      är ITU:s Radio Regulations. Boken hänvisar bland annat till
+      artikel 25 om amatörradiotrafik och till artikel 57.7 och
+      bilaga 14 om bokstavering i marin radiotelefoni. Se
+      avsnitt~\ref{sec:bokstavering-sv} och~\ref{sec:bokstavering-itu}.
+      % tidigare: artikel 25 om amatörradiotrafik och till bilaga 14 om
+      % tidigare: bokstavering.
+\item \href{https://search.itu.int/history/HistoryDigitalCollectionDocLibrary/1.49.48.en.102.pdf}{Radio Regulations 2024, bilagorna (pdf)}
+      innehåller bland annat Appendix 14 om bokstavering,
+      Appendix 15 om nödtrafik, Appendix 17 om simplexfrekvenser
+      till sjöss och Appendix 18 om marin VHF.
+      % tidigare: innehåller bland annat Appendix 15 om nödtrafik, Appendix 17
+      % tidigare: om simplexfrekvenser till sjöss och Appendix 18 om marin VHF.
+\item \href{https://www.itu.int/en/ITU-R/terrestrial/fmd/Pages/call_sign_series.aspx}{ITU:s tabell över signalserier}
+      visar vilka anropssignalserier varje land disponerar.
+\item \href{https://www.itu.int/en/ITU-R/terrestrial/broadcast/Pages/Bands.aspx}{ITU, rundradioband}
+      listar frekvensband för marksänd rundradio.
+\item \href{https://www.itu.int/dms_pubrec/itu-r/rec/v/R-REC-V.431-9-202510-I!!PDF-E.pdf}{ITU-R V.431-9 (pdf)}
+      är nomenklaturen för frekvens- och våglängdsband, till exempel
+      HF, MF och LF.
+\item \href{https://www.itu.int/rec/R-REC-M.1172}{ITU-R M.1172}
+      är förteckningen över Q-koder.
+\item \href{https://www.itu.int/rec/R-REC-M.1677}{ITU-R M.1677}
+      beskriver den internationella morsekoden.
+\item \href{https://www.itu.int/dms_pubrec/itu-r/rec/m/R-REC-M.1084-5-201203-I!!PDF-E.pdf}{ITU-R M.1084-5 (pdf)}
+      gäller digitala kanaler i marin VHF.
+\item \href{https://www.itu.int/dms_pubrec/itu-r/rec/m/R-REC-M.1371-6-202602-I!!PDF-E.pdf}{ITU-R M.1371-6 (pdf)}
+      är den tekniska specifikationen för AIS.
+\item \href{https://www.itu.int/dms_pubrec/itu-r/rec/m/R-REC-M.2092-2-202602-I!!PDF-E.pdf}{ITU-R M.2092-2 (pdf)}
+      beskriver VDES, nästa system efter AIS.
+\item \href{https://www.itu.int/net/ITU-R/terrestrial/docs/fixedmobile/fxm-ap27.pdf}{Appendix 27 (pdf)}
+      är frekvensplanen för flygets kortvåg.
+\end{itemize}
+
+\subsection{CEPT och ECO}
+\label{sec:lankar-cept}
+\index{CEPT}
+\index{ECO}
+\index{HAREC}
+\index{T/R 61-01}
+\index{T/R 61-02}
+\index{ECC Report 89}
+\index{bokstaveringsalfabet}
+
+CEPT samordnar europeiska telemyndigheter. ECC är CEPT:s
+radiokommitté. ECO är CEPT:s kontor i Köpenhamn.
+
+\begin{itemize}
+\item \href{https://cept.org/ecc/topics/radio-amateurs}{CEPT om radioamatörer}
+      samlar CEPT:s sidor om amatörradio, bland annat T/R 61-01 om
+      tillfällig användning utomlands och T/R 61-02 om HAREC.
+\item \href{https://docdb.cept.org/download/4424}{T/R 61-02}
+      är rekommendationen om HAREC, det harmoniserade
+      amatörradiocertifikatet. Bilaga 6 trycker det internationella
+      bokstaveringsalfabetet. Se avsnitt~\ref{sec:bokstavering-sv}.
+      % tidigare: amatörradiocertifikatet.
+\item \href{https://docdb.cept.org/download/1fb80ac7-f573/ECCREP089.PDF}{ECC Report 89 (pdf)}
+      beskriver kunskapskraven för ett instegscertifikat.
+\item \href{https://docdb.cept.org/download/4989}{ECO Report 03}
+      från 24 augusti 2026 redovisar block för bland annat 700, 800,
+      1800 och 3500\,MHz.
+\end{itemize}
+
+\subsection{IMO, ICAO och IALA}
+\label{sec:lankar-imo}
+\index{IMO}
+\index{ICAO}
+\index{IALA}
+\index{GMDSS}
+\index{VDES}
+
+De här organen ger ut regler och vägledning för sjöfart och luftfart.
+
+\begin{itemize}
+\item \href{https://wwwcdn.imo.org/localresources/en/OurWork/Safety/Documents/Documents\%20relevant\%20to\%20SAR/MSC.1-Circ.1656.pdf}{IMO MSC.1/Circ.1656 (pdf)}
+      listar GMDSS-nödfrekvenser.
+\item \href{https://www.icao.int/sites/default/files/EURNAT/Documents/EUR\%20and\%20Nat\%20Docs/NAT\%20Documents/NAT\%20Documents/NAT\%20Doc\%20003/NAT-Doc-003-HF-Guidance-EN-Edition-4.1-Amd-1.pdf}{ICAO NAT Doc 003 (pdf)}
+      är vägledningen för kortvågsradio över Nordatlanten, bland annat
+      frekvenser för VOLMET.
+\item \href{https://www.iala.int/technical/connectivity/vdes-vhf-data-exchange-system/}{IALA om VDES}
+      beskriver VHF Data Exchange System.
+\end{itemize}
+
+\subsection{BIPM}
+\label{sec:lankar-bipm}
+\index{BIPM}
+\index{SI}
+\index{decibel}
+
+BIPM ansvarar för SI-systemet.
+
+\begin{itemize}
+\item \href{https://www.bipm.org/en/publications/si-brochure}{SI-broschyren}
+      beskriver SI-enheterna. Boken hänvisar till avsnittet om
+      decibel.
+\end{itemize}
+
+\section{Internationella organisationer}
+\index{organisation!internationell}
+
+\subsection{IARU Region 1}
+\label{sec:lankar-iaru}
+\index{IARU}
+\index{IARU Region 1}
+\index{bandplan!IARU}
+
+IARU är den internationella amatörradiounionen. Sverige hör till
+Region 1. IARU ger ut bandplaner, tekniska rekommendationer och
+trafikregler.
+
+\begin{itemize}
+\item \href{https://www.iaru-r1.org/on-the-air/eop/}{Etik och trafikregler}
+      är IARU Region 1:s sammanställning {\it Ethics and Operating
+      Procedures for the Radio Amateur}. Se kapitel~\ref{sec:trafik}.
+\item \href{https://www.iaru-r1.org/reference/band-plans/}{IARU Region 1 bandplaner}
+      är ingången till regionens bandplaner.
+\item \href{https://www.iaru-r1.org/wp-content/uploads/2021/06/hf_r1_bandplan.pdf}{HF-bandplan (pdf)}
+      är HF-bandplanen som gäller från 16 oktober 2020.
+\item \href{https://www.iaru-r1.org/wp-content/uploads/2026/02/VHF_Handbook_V10_03_final.pdf}{VHF-handbok (pdf)}
+      är VHF Handbook version 10.03 från februari 2026. Där står
+      bland annat bandplaner för VHF och uppåt, S-meterstandarden
+      R.1 och FM-rekommendationerna.
+\end{itemize}
+
+\subsection{IEEE}
+\label{sec:lankar-ieee}
+\index{IEEE}
+\index{IEEE 521}
+
+IEEE ger ut standarder för bland annat frekvensbandens
+bokstavsbenämningar.
+
+\begin{itemize}
+\item \href{https://standards.ieee.org/ieee/521/11683/}{IEEE 521}
+      är standarden för bokstavsbenämningar på radar- och
+      frekvensband. Se kapitel~\ref{sec:frekvenser}.
+\end{itemize}
+
+\subsection{NCDXF och IBP}
+\label{sec:lankar-ibp}
+\index{NCDXF}
+\index{IBP}
+\index{International Beacon Project}
+
+NCDXF driver tillsammans med IARU International Beacon Project,
+ett nät av kortvågsfyrar.
+
+\begin{itemize}
+\item \href{https://ncdxf.org/beacon/beaconschedule.html}{IBP-sändningsschema}
+      visar när varje fyr sänder. Kontrollera schemat om en fyr
+      som brukar höras saknas.
+\end{itemize}
+
+\subsection{JOTA-JOTI}
+\label{sec:lankar-jota}
+\index{JOTA-JOTI}
+\index{World Scout Bureau}
+
+Jamboree on the Air är scouternas internationella radiohelg.
+
+\begin{itemize}
+\item \href{https://jotajoti.info/jota}{Jamboree on the Air}
+      är evenemangets internationella sida.
+\item \href{https://www.scout.or.jp/wp-content/uploads/2025/05/2024-Jota-Joti-Manual-for-amateur-radio-activity-ENG.pdf}{Manual för amatörradioaktivitet (pdf)}
+      är World Scout Bureaus manual från 2024.
+\end{itemize}
+
+\section{Tekniska skrifter och verktyg}
+\index{teknisk skrift}
+\index{verktyg}
+
+\subsection{Lokator}
+\label{sec:lankar-lokator}
+\index{lokator}
+\index{Maidenhead}
+\index{F5LEN}
+
+\begin{itemize}
+\item \href{https://en.wikipedia.org/wiki/Maidenhead_Locator_System}{Maidenhead Locator System}
+      beskriver lokatorsystemet, som IARU antog 1980.
+\item \href{https://f5len.org/tools/locator}{Lokatorkartan hos F5LEN}
+      slår upp en lokator på karta med OpenStreetMap.
+\end{itemize}
+
+\subsection{Patent och historik}
+\label{sec:lankar-patent}
+\index{Carson}
+\index{patent}
+
+\begin{itemize}
+\item \href{https://patents.google.com/patent/US1449382A}{US-patent 1\,449\,382}
+      är John R.\ Carsons patent från 1923 om enkelt sidband.
+      Boken nämner det i samband med bandbredd för FM.
+\end{itemize}
+
+\subsection{Rymdväder utanför NOAA}
+\index{SpaceWeatherLive}
+
+\begin{itemize}
+\item \href{https://www.spaceweatherlive.com}{SpaceWeatherLive}
+      visar aktuella rymdväderdata i en mer lättläst form.
+      Se kapitel~\ref{vågutbredning}.
+\end{itemize}
+
+\section{Uppslagsverk och webbappar}
+\index{uppslagsverk}
+\index{webbapp}
+
+\subsection{Anropssignaler}
+\index{QRZ.com}
+\index{SM-Callbook}
+
+\begin{itemize}
+\item \href{https://www.ssa.se/ssa/smcb/}{SM-Callbook}
+      söker svenska anropssignaler hos SSA.
+\item \href{https://www.qrz.com}{QRZ.com}
+      är ett internationellt uppslagsverk för anropssignaler.
+      QSO-loggen i bilagan slår upp signaler både där och i
+      SM-Callbook.
+\end{itemize}
+
+\subsection{Handbokens webbappar}
+\index{avitec}
+\index{Rymdväderappen}
+\index{Greyline}
+\index{Tempus}
+\index{Tut}
+\index{Remsan}
+\index{QSO-logg}
+
+Apparna beskrivs i bilagan \emph{Användbara webbappar}.
+Här står bara adresserna.
+
+\begin{itemize}
+\item \href{https://hf.avitec.se/}{Rymdväderappen} visar
+      kortvågsutbredning och rymdväder.
+\item \href{https://termin.avitec.se/}{Greylineappen} visar
+      skymningszonen från det egna QTH:t.
+\item \href{https://tempus.avitec.se}{Tempus} är en klocka för
+      UTC och lokal tid.
+\item \href{https://tut.avitec.se}{Tut} övar mottagning av
+      radiotelegrafi.
+\item \href{https://remsa.avitec.se}{Remsan} visar bandplanen
+      för amatörradio i Sverige.
+\item \href{https://qso.avitec.se}{QSO-logg} är ett loggprogram
+      för amatörradioförbindelser.
+\end{itemize}
+
+\section{Övrigt}
+\label{sec:lankar-ovrigt}
+\index{licens}
+\index{Creative Commons}
+\index{Sveriges Radio}
+\index{ESR}
+\index{bokstaveringsalfabet}
+
+\begin{itemize}
+\item \href{https://creativecommons.org/licenses/by-nc-sa/4.0/deed.sv}{CC BY-NC-SA 4.0}
+      är licensen för radiohandboken. Se förordet.
+\item \href{https://sikvall.se}{sikvall.se} är författarens
+      webbplats.
+\item \href{https://www.sverigesradio.se/artikel/7052578}{Språkrådet om bokstaveringsalfabetet}
+      är Sveriges Radios inslag från 27 september 2018. Där säger
+      Språkrådet att ingen myndighet eller organisation äger
+      alfabetet. Se avsnitt~\ref{sec:bokstavering-sv}.
+\item \href{https://www.sverigesradio.se/artikel/6165395}{Polisen och bokstaveringen}
+      är Sveriges Radios inslag från 15 maj 2015 om polisens övergång
+      till det internationella alfabetet. Se
+      avsnitt~\ref{sec:bokstavering-sv}.
+\item \href{https://www.esr.se/index.php/amatoerradiotrafik/279-bokstavering}{ESR om bokstavering}
+      återger en äldre nationell tabell med Caesar, Quintus och Olof
+      och anger Telestyrelsens kompetensfordringar som källa. Se
+      avsnitt~\ref{sec:bokstavering-sv}.
+\end{itemize}
+
+
