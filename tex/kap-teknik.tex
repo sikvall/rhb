@@ -350,39 +350,54 @@ med smala nycklingssidband på båda sidor.
 {\setlength{\intextsep}{6pt}%
 \begin{figure}[H]
 \centering
-\begin{tikzpicture}[
-  x=1cm,y=1cm,>=Stealth,
-  declare function={
-    ramp(\x,\a,\b) = (\x < \a ? 0 : (\x > \b ? 1 : 0.5*(1 - cos(180*(\x-\a)/(\b-\a)))));
-    puls(\x,\a,\b,\r) = ramp(\x,\a,\a+\r) * (1 - ramp(\x,\b-\r,\b));
-    cwenv(\x) = 0.68*(puls(\x,0.50,1.40,0.18) + puls(\x,2.10,4.10,0.18) + puls(\x,4.80,5.70,0.18));
-  }
-]
+\begin{tikzpicture}[x=1cm,y=1cm,>=Stealth]
   \node[etikett,font=\footnotesize\bfseries] at (3.05,1.88) {CW, tidsförlopp};
   \draw[->,black!65,line width=0.5pt] (0,0) -- (6.25,0);
   \draw[->,black!65,line width=0.5pt] (0,-0.98) -- (0,1.12);
   \node[etikett,anchor=west] at (6.05,-0.26) {$t$};
 
   % Baslinje mellan tecknen och nycklad bärvåg
-  \draw[rhbrav,line width=0.65pt] (0.12,0) -- (0.50,0);
   \draw[rhbrav,line width=0.65pt]
-    plot[domain=0.50:1.40,samples=110,smooth]
-    (\x,{ cwenv(\x) * sin(360*(\x-0.50)/0.22) });
-  \draw[rhbrav,line width=0.65pt] (1.40,0) -- (2.10,0);
-  \draw[rhbrav,line width=0.65pt]
-    plot[domain=2.10:4.10,samples=240,smooth]
-    (\x,{ cwenv(\x) * sin(360*(\x-2.10)/0.22) });
-  \draw[rhbrav,line width=0.65pt] (4.10,0) -- (4.80,0);
-  \draw[rhbrav,line width=0.65pt]
-    plot[domain=4.80:5.70,samples=110,smooth]
-    (\x,{ cwenv(\x) * sin(360*(\x-4.80)/0.22) });
-  \draw[rhbrav,line width=0.65pt] (5.70,0) -- (6.05,0);
+    (0.12,0) -- (0.50,0)
+    -- plot[domain=0.50:0.68,samples=12,smooth]
+       (\x,{ 0.34*(1 - cos(1000*(\x-0.50))) * sin(360*(\x-0.50)/0.22) })
+    -- plot[domain=0.68:1.22,samples=30,smooth]
+       (\x,{ 0.68 * sin(360*(\x-0.50)/0.22) })
+    -- plot[domain=1.22:1.40,samples=12,smooth]
+       (\x,{ 0.34*(1 + cos(1000*(\x-1.22))) * sin(360*(\x-0.50)/0.22) })
+    -- (2.10,0)
+    -- plot[domain=2.10:2.28,samples=12,smooth]
+       (\x,{ 0.34*(1 - cos(1000*(\x-2.10))) * sin(360*(\x-2.10)/0.22) })
+    -- plot[domain=2.28:3.92,samples=90,smooth]
+       (\x,{ 0.68 * sin(360*(\x-2.10)/0.22) })
+    -- plot[domain=3.92:4.10,samples=12,smooth]
+       (\x,{ 0.34*(1 + cos(1000*(\x-3.92))) * sin(360*(\x-2.10)/0.22) })
+    -- (4.80,0)
+    -- plot[domain=4.80:4.98,samples=12,smooth]
+       (\x,{ 0.34*(1 - cos(1000*(\x-4.80))) * sin(360*(\x-4.80)/0.22) })
+    -- plot[domain=4.98:5.52,samples=30,smooth]
+       (\x,{ 0.68 * sin(360*(\x-4.80)/0.22) })
+    -- plot[domain=5.52:5.70,samples=12,smooth]
+       (\x,{ 0.34*(1 + cos(1000*(\x-5.52))) * sin(360*(\x-4.80)/0.22) })
+    -- (6.05,0);
 
-  % Mjuk envelopp kring pulserna
+  % Mjuk envelopp kring pulserna (kubisk Bézier-approximation av cosinusramp)
   \draw[rhbes,line width=0.7pt,dash pattern=on 2.2pt off 1.4pt]
-    plot[domain=0.45:5.75,samples=180] (\x,{ cwenv(\x) });
+    (0.45,0) -- (0.50,0)
+    .. controls (0.566,0) and (0.614,0.68) .. (0.68,0.68) -- (1.22,0.68)
+    .. controls (1.286,0.68) and (1.334,0) .. (1.40,0) -- (2.10,0)
+    .. controls (2.166,0) and (2.214,0.68) .. (2.28,0.68) -- (3.92,0.68)
+    .. controls (3.986,0.68) and (4.034,0) .. (4.10,0) -- (4.80,0)
+    .. controls (4.866,0) and (4.914,0.68) .. (4.98,0.68) -- (5.52,0.68)
+    .. controls (5.586,0.68) and (5.634,0) .. (5.70,0) -- (5.75,0);
   \draw[rhbes,line width=0.7pt,dash pattern=on 2.2pt off 1.4pt]
-    plot[domain=0.45:5.75,samples=180] (\x,{ -cwenv(\x) });
+    (0.45,0) -- (0.50,0)
+    .. controls (0.566,0) and (0.614,-0.68) .. (0.68,-0.68) -- (1.22,-0.68)
+    .. controls (1.286,-0.68) and (1.334,0) .. (1.40,0) -- (2.10,0)
+    .. controls (2.166,0) and (2.214,-0.68) .. (2.28,-0.68) -- (3.92,-0.68)
+    .. controls (3.986,-0.68) and (4.034,0) .. (4.10,0) -- (4.80,0)
+    .. controls (4.866,0) and (4.914,-0.68) .. (4.98,-0.68) -- (5.52,-0.68)
+    .. controls (5.586,-0.68) and (5.634,0) .. (5.70,0) -- (5.75,0);
   \node[etikett,text=rhbes,anchor=west] at (4.55,0.92) {Envelopp};
 
   \begin{scope}[shift={(7.15,0)}]
@@ -392,11 +407,8 @@ med smala nycklingssidband på båda sidor.
     \node[etikett,anchor=west] at (5.12,-0.26) {$f$};
 
     % Smalt nycklingsspektrum kring bärvågen
-    \fill[rhbgenom!20]
-      (1.65,0) -- plot[domain=1.65:3.45,samples=80,smooth]
-      (\x,{ 1.18*exp(-(((\x-2.55)/0.34)^2)) }) -- (3.45,0) -- cycle;
-    \draw[rhbgenom,line width=1.1pt]
-      plot[domain=1.65:3.45,samples=80,smooth]
+    \filldraw[fill=rhbgenom!20,draw=rhbgenom,line width=1.1pt]
+      plot[domain=1.65:3.45,samples=35,smooth]
       (\x,{ 1.18*exp(-(((\x-2.55)/0.34)^2)) });
 
     % Bärvåg
@@ -485,13 +497,13 @@ vardera sidan.
   \draw[->,black!65,line width=0.5pt] (0,-0.98) -- (0,1.12);
   \node[etikett,anchor=west] at (6.05,-0.26) {$t$};
   \draw[rhbrav,line width=0.65pt]
-    plot[domain=0.12:6.05,samples=420,smooth]
+    plot[domain=0.12:6.05,samples=200,smooth]
     (\x,{ (0.40+0.26*sin(360*(\x-0.12)/2.55)) * sin(360*(\x-0.12)/0.30) });
   \draw[rhbes,line width=0.7pt,dash pattern=on 2.2pt off 1.4pt]
-    plot[domain=0.12:6.05,samples=90,smooth]
+    plot[domain=0.12:6.05,samples=35,smooth]
     (\x,{0.40+0.26*sin(360*(\x-0.12)/2.55)});
   \draw[rhbes,line width=0.7pt,dash pattern=on 2.2pt off 1.4pt]
-    plot[domain=0.12:6.05,samples=90,smooth]
+    plot[domain=0.12:6.05,samples=35,smooth]
     (\x,{-(0.40+0.26*sin(360*(\x-0.12)/2.55))});
   \node[etikett,text=rhbes,anchor=west] at (4.62,0.88) {Envelopp};
 
@@ -502,10 +514,10 @@ vardera sidan.
     \node[etikett,anchor=west] at (5.12,-0.26) {$f$};
     % LSB och USB som tightare gaussiska pucklar kring f_c
     \filldraw[fill=rhbgenom!25,draw=rhbgenom,line width=1.1pt]
-      (1.05,0) -- plot[domain=1.05:2.45,samples=50,smooth]
+      (1.05,0) -- plot[domain=1.05:2.45,samples=25,smooth]
       (\x,{0.88*(exp(-(((\x-1.75)/0.39)^2)) - 0.040)/0.960}) -- (2.45,0) -- cycle;
     \filldraw[fill=rhbgenom!25,draw=rhbgenom,line width=1.1pt]
-      (2.65,0) -- plot[domain=2.65:4.05,samples=50,smooth]
+      (2.65,0) -- plot[domain=2.65:4.05,samples=25,smooth]
       (\x,{0.88*(exp(-(((\x-3.35)/0.39)^2)) - 0.040)/0.960}) -- (4.05,0) -- cycle;
     \draw[rhbrav,line width=2.1pt] (2.55,0) -- (2.55,1.28);
     \node[etikett,anchor=north] at (1.75,-0.08) {LSB};
@@ -574,11 +586,11 @@ inställda frekvensen, vid USB över den.
     \draw[->,black!65,line width=0.5pt] (0,0) -- (0,2.15);
     \node[etikett,anchor=west] at (5.12,-0.26) {$f$};
     \filldraw[fill=rhbgenom!25,draw=rhbgenom,line width=1.2pt]
-      (1.05,0) -- plot[domain=1.05:2.45,samples=50,smooth]
+      (1.05,0) -- plot[domain=1.05:2.45,samples=25,smooth]
       (\x,{1.22*(exp(-(((\x-1.75)/0.39)^2)) - 0.040)/0.960}) -- (2.45,0) -- cycle;
     \draw[black!45,line width=1.1pt,dash pattern=on 2pt off 1.4pt] (2.55,0) -- (2.55,1.72);
     \draw[black!35,line width=1.0pt,dash pattern=on 2pt off 1.4pt]
-      plot[domain=2.65:4.05,samples=50,smooth]
+      plot[domain=2.65:4.05,samples=25,smooth]
       (\x,{1.22*(exp(-(((\x-3.35)/0.39)^2)) - 0.040)/0.960});
     \node[etikett,anchor=north] at (1.75,-0.08) {LSB};
     \node[etikett,anchor=north] at (2.55,-0.08) {Bärvåg};
@@ -593,11 +605,11 @@ inställda frekvensen, vid USB över den.
     \draw[->,black!65,line width=0.5pt] (0,0) -- (0,2.15);
     \node[etikett,anchor=west] at (5.12,-0.26) {$f$};
     \draw[black!35,line width=1.0pt,dash pattern=on 2pt off 1.4pt]
-      plot[domain=1.05:2.45,samples=50,smooth]
+      plot[domain=1.05:2.45,samples=25,smooth]
       (\x,{1.22*(exp(-(((\x-1.75)/0.39)^2)) - 0.040)/0.960});
     \draw[black!45,line width=1.1pt,dash pattern=on 2pt off 1.4pt] (2.55,0) -- (2.55,1.72);
     \filldraw[fill=rhbgenom!25,draw=rhbgenom,line width=1.2pt]
-      (2.65,0) -- plot[domain=2.65:4.05,samples=50,smooth]
+      (2.65,0) -- plot[domain=2.65:4.05,samples=25,smooth]
       (\x,{1.22*(exp(-(((\x-3.35)/0.39)^2)) - 0.040)/0.960}) -- (4.05,0) -- cycle;
     \node[etikett,anchor=north,text=black!45] at (1.75,-0.08) {LSB};
     \node[etikett,anchor=north] at (2.55,-0.08) {Bärvåg};
@@ -680,13 +692,13 @@ sidband kring bärvågen.
   \node[etikett,anchor=west] at (0.05,2.72) {Ljud};
   \draw[->,black!65,line width=0.5pt] (0,2.15) -- (6.25,2.15);
   \draw[rhbes,line width=0.8pt]
-    plot[domain=0.12:6.05,samples=90,smooth]
+    plot[domain=0.12:6.05,samples=35,smooth]
     (\x,{2.15+0.38*cos(360*(\x-0.12)/2.55)});
   \draw[->,black!65,line width=0.5pt] (0,0) -- (6.25,0);
   \draw[->,black!65,line width=0.5pt] (0,-1.05) -- (0,1.15);
   \node[etikett,anchor=west] at (6.05,-0.26) {$t$};
   \draw[rhbrav,line width=0.65pt]
-    plot[domain=0.12:6.05,samples=760,smooth]
+    plot[domain=0.12:6.05,samples=240,smooth]
     (\x,{0.72*sin(360*(\x-0.12)/0.34 + 125*sin(360*(\x-0.12)/2.55))});
   \node[etikett,anchor=west] at (0.08,0.95) {FM};
 
